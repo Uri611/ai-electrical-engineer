@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "scope": "TM5/TM7 bus bases, terminals and power accessories shortlist.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. Check fieldbus and firmware. Configurable digital channels are shared, not additive."
+  ],
+  "products": [
+    {
+      "ref": "TM5ACBM11",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "TM5 bus base",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5ACBM11/"
+    },
+    {
+      "ref": "TM5ACBM15",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "TM5 bus base address setting",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5ACBM15/"
+    },
+    {
+      "ref": "TM5ACTB06",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "Terminal block 6",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5ACTB06/"
+    },
+    {
+      "ref": "TM5ACTB12",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "Terminal block 12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5ACTB12/"
+    },
+    {
+      "ref": "TM5ACTB16",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "Terminal block 16",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5ACTB16/"
+    },
+    {
+      "ref": "TM5SBET7",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "accessori-plc",
+      "model": "TM7 bus transmitter",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SBET7/"
+    },
+    {
+      "ref": "TM7SPS1A",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "accessori-plc",
+      "model": "TM7 power distribution",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7SPS1A/"
+    }
+  ]
+}
