@@ -1430,6 +1430,29 @@
         "checkedOn": "2026-12-25"
       },
       "productUrl": "https://www.ia.omron.com/products/family/3184/specification.html"
+    },
+    {
+      "ref": "NX-EIC202",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "accessori-plc",
+      "model": "NX-EIC202",
+      "network": "EtherNet/IP",
+      "maxModules": 63,
+      "nxBusPowerW": 10,
+      "ioPowerA": 10,
+      "ownPowerW": 1.6,
+      "supplyVDC": 24,
+      "ioPowerVoltageVDC": "5–24",
+      "maxInputBytes": 504,
+      "maxOutputBytes": 504,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3412/specification.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3412/specification.html"
     }
   ]
 }
