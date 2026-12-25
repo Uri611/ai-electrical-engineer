@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "scope": "G9SE, G9SB, G9SP safety controls and G7SA force-guided relays.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. No safety design certification."
+  ],
+  "products": [
+    {
+      "ref": "G9SE-201",
+      "manufacturer": "Omron",
+      "family": "G9SE",
+      "category": "rele-seguretat",
+      "model": "G9SE-201",
+      "supply": "24VDC",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 0,
+      "offDelaySeconds": null,
+      "signalOutputs": 1,
+      "signalType": "PNP",
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9se",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9se"
+    },
+    {
+      "ref": "G9SE-401",
+      "manufacturer": "Omron",
+      "family": "G9SE",
+      "category": "rele-seguretat",
+      "model": "G9SE-401",
+      "supply": "24VDC",
+      "instantaneousSafetyOutputs": 4,
+      "delayedSafetyOutputs": 0,
+      "offDelaySeconds": null,
+      "signalOutputs": 1,
+      "signalType": "PNP",
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9se",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9se"
+    },
+    {
+      "ref": "G9SE-221-T05",
+      "manufacturer": "Omron",
+      "family": "G9SE",
+      "category": "rele-seguretat",
+      "model": "G9SE-221-T05",
+      "supply": "24VDC",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "offDelaySeconds": "0–5",
+      "signalOutputs": 1,
+      "signalType": "PNP",
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9se",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9se"
+    },
+    {
+      "ref": "G9SE-221-T30",
+      "manufacturer": "Omron",
+      "family": "G9SE",
+      "category": "rele-seguretat",
+      "model": "G9SE-221-T30",
+      "supply": "24VDC",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "offDelaySeconds": "0–30",
+      "signalOutputs": 1,
+      "signalType": "PNP",
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9se",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9se"
+    },
+    {
+      "ref": "G9SB-2002-A",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-2002-A",
+      "safetyNO": 2,
+      "auxNC": 0,
+      "input": "2 channel",
+      "reset": "auto",
+      "supply": "24VAC/DC",
+      "widthMm": 17.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-200-B",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-200-B",
+      "safetyNO": 2,
+      "auxNC": 0,
+      "input": "1/2 channel",
+      "reset": "auto",
+      "supply": "24VAC/DC",
+      "widthMm": 17.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-2002-C",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-2002-C",
+      "safetyNO": 2,
+      "auxNC": 0,
+      "input": "2 channel",
+      "reset": "manual",
+      "supply": "24VAC/DC",
+      "widthMm": 17.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-200-D",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-200-D",
+      "safetyNO": 2,
+      "auxNC": 0,
+      "input": "1/2 channel",
+      "reset": "manual",
+      "supply": "24VAC/DC",
+      "widthMm": 17.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-3010",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-3010",
+      "safetyNO": 3,
+      "auxNC": 1,
+      "input": "direct-breaking",
+      "reset": "auto",
+      "supply": "24VDC",
+      "widthMm": 17.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-3012-A",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-3012-A",
+      "safetyNO": 3,
+      "auxNC": 1,
+      "input": "2 channel",
+      "reset": "auto",
+      "supply": "24VAC/DC",
+      "widthMm": 22.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-301-B",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-301-B",
+      "safetyNO": 3,
+      "auxNC": 1,
+      "input": "1/2 channel",
+      "reset": "auto",
+      "supply": "24VAC/DC",
+      "widthMm": 22.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-3012-C",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-3012-C",
+      "safetyNO": 3,
+      "auxNC": 1,
+      "input": "2 channel",
+      "reset": "manual",
+      "supply": "24VAC/DC",
+      "widthMm": 22.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SB-301-D",
+      "manufacturer": "Omron",
+      "family": "G9SB",
+      "category": "rele-seguretat",
+      "model": "G9SB-301-D",
+      "safetyNO": 3,
+      "auxNC": 1,
+      "input": "1/2 channel",
+      "reset": "manual",
+      "supply": "24VAC/DC",
+      "widthMm": 22.5,
+      "resistiveContactA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sb",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sb"
+    },
+    {
+      "ref": "G9SP-N10S",
+      "manufacturer": "Omron",
+      "family": "G9SP",
+      "category": "rele-seguretat",
+      "model": "G9SP-N10S",
+      "supply": "24VDC",
+      "fdi": 10,
+      "fdq": 4,
+      "testOutputs": 4,
+      "standardOutputs": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sp-n",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sp-n"
+    },
+    {
+      "ref": "G9SP-N10D",
+      "manufacturer": "Omron",
+      "family": "G9SP",
+      "category": "rele-seguretat",
+      "model": "G9SP-N10D",
+      "supply": "24VDC",
+      "fdi": 10,
+      "fdq": 16,
+      "testOutputs": 6,
+      "standardOutputs": 0,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sp-n",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sp-n"
+    },
+    {
+      "ref": "G9SP-N20S",
+      "manufacturer": "Omron",
+      "family": "G9SP",
+      "category": "rele-seguretat",
+      "model": "G9SP-N20S",
+      "supply": "24VDC",
+      "fdi": 20,
+      "fdq": 8,
+      "testOutputs": 6,
+      "standardOutputs": 0,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g9sp-n",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g9sp-n"
+    },
+    {
+      "ref": "G7SA-2A2B DC24",
+      "manufacturer": "Omron",
+      "family": "G7SA force-guided",
+      "category": "rele-seguretat",
+      "model": "G7SA-2A2B DC24",
+      "coilType": "24VDC",
+      "no": 2,
+      "nc": 2,
+      "ratedCarryA": 6,
+      "componentOnly": true,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g7sa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g7sa"
+    },
+    {
+      "ref": "G7SA-3A1B DC24",
+      "manufacturer": "Omron",
+      "family": "G7SA force-guided",
+      "category": "rele-seguretat",
+      "model": "G7SA-3A1B DC24",
+      "coilType": "24VDC",
+      "no": 3,
+      "nc": 1,
+      "ratedCarryA": 6,
+      "componentOnly": true,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g7sa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g7sa"
+    },
+    {
+      "ref": "G7SA-3A3B DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "G7SA force-guided",
+      "category": "rele-seguretat",
+      "model": "G7SA-3A3B DC24 BY OMZ",
+      "coilType": "24VDC",
+      "no": 3,
+      "nc": 3,
+      "ratedCarryA": 6,
+      "componentOnly": true,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g7sa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g7sa"
+    },
+    {
+      "ref": "G7SA-4A2B DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "G7SA force-guided",
+      "category": "rele-seguretat",
+      "model": "G7SA-4A2B DC24 BY OMZ",
+      "coilType": "24VDC",
+      "no": 4,
+      "nc": 2,
+      "ratedCarryA": 6,
+      "componentOnly": true,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g7sa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g7sa"
+    },
+    {
+      "ref": "G7SA-5A1B DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "G7SA force-guided",
+      "category": "rele-seguretat",
+      "model": "G7SA-5A1B DC24 BY OMZ",
+      "coilType": "24VDC",
+      "no": 5,
+      "nc": 1,
+      "ratedCarryA": 6,
+      "componentOnly": true,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/g7sa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/g7sa"
+    }
+  ]
+}
