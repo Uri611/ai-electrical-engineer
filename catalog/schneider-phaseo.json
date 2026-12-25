@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "scope": "Phaseo ABL8, ABLU, ABLS and ABL2REM 24 VDC supplies.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+  ],
+  "products": [
+    {
+      "ref": "ABL8RPS24030",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 3,
+      "outputW": 72,
+      "input": "100–120/200–500 VAC (split ranges)",
+      "lifecycle": null,
+      "successor": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8RPS24030/"
+    },
+    {
+      "ref": "ABL8RPS24050",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 5,
+      "outputW": 120,
+      "input": "100–120/200–500 VAC (split ranges)",
+      "lifecycle": null,
+      "successor": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8RPS24050/"
+    },
+    {
+      "ref": "ABL8RPS24100",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "input": "100–120/200–500 VAC (split ranges)",
+      "lifecycle": null,
+      "successor": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8RPS24100/"
+    },
+    {
+      "ref": "ABL8RPM24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "input": "100–120/200–240 VAC (split ranges)",
+      "lifecycle": null,
+      "successor": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8RPM24200/"
+    },
+    {
+      "ref": "ABL8WPS24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "input": "3-phase 380–500 VAC",
+      "lifecycle": "end commercialization",
+      "successor": "ABLU3A24200",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8WPS24200/"
+    },
+    {
+      "ref": "ABL8WPS24400",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon Phaseo ABL8",
+      "category": "font",
+      "outputVDC": 24,
+      "outputA": 40,
+      "outputW": 960,
+      "input": "3-phase 380–500 VAC",
+      "lifecycle": "end commercialization",
+      "successor": "ABLU3A24400",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL8WPS24400/"
+    },
+    {
+      "ref": "ABLU3A24050",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLU",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 5,
+      "outputW": 120,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLU3A24050/"
+    },
+    {
+      "ref": "ABLU3A24100",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLU",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLU3A24100/"
+    },
+    {
+      "ref": "ABLU3A24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLU",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLU3A24200/"
+    },
+    {
+      "ref": "ABLU3A24400",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLU",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 40,
+      "outputW": 960,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLU3A24400/"
+    },
+    {
+      "ref": "ABLS1A24021",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 2.1,
+      "outputW": 50,
+      "nominalDCmin": null,
+      "nominalDCmax": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24021/"
+    },
+    {
+      "ref": "ABLS1A24031",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 3.13,
+      "outputW": 75,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24031/"
+    },
+    {
+      "ref": "ABLS1A24038",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 3.8,
+      "outputW": 91.2,
+      "nominalDCmin": null,
+      "nominalDCmax": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24038/"
+    },
+    {
+      "ref": "ABLS1A24050",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 5,
+      "outputW": 120,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24050/"
+    },
+    {
+      "ref": "ABLS1A24100",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24100/"
+    },
+    {
+      "ref": "ABLS1A24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24200/"
+    },
+    {
+      "ref": "ABL2REM24015K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–240VAC auto",
+      "outputVDC": 24,
+      "outputA": 1.5,
+      "outputW": 36,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24015K/"
+    },
+    {
+      "ref": "ABL2REM24020K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–240VAC auto",
+      "outputVDC": 24,
+      "outputA": 2.2,
+      "outputW": 53,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24020K/"
+    },
+    {
+      "ref": "ABL2REM24045K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–240VAC auto",
+      "outputVDC": 24,
+      "outputA": 4.5,
+      "outputW": 108,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24045K/"
+    },
+    {
+      "ref": "ABL2REM24065K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–120/200–240VAC manually selected",
+      "outputVDC": 24,
+      "outputA": 6.5,
+      "outputW": 156,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24065K/"
+    },
+    {
+      "ref": "ABL2REM24085K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–120/200–240VAC manually selected",
+      "outputVDC": 24,
+      "outputA": 8.3,
+      "outputW": 200,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24085K/"
+    },
+    {
+      "ref": "ABL2REM24100K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–120/200–240VAC manually selected",
+      "outputVDC": 24,
+      "outputA": 10.5,
+      "outputW": 252,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24100K/"
+    },
+    {
+      "ref": "ABL2REM24150K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2REM",
+      "category": "font",
+      "phases": 1,
+      "input": "100–120/200–240VAC manually selected",
+      "outputVDC": 24,
+      "outputA": 14.6,
+      "outputW": 351,
+      "mount": "panel",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2REM24150K/"
+    }
+  ]
+}
