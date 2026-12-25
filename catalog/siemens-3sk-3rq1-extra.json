@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "scope": "SIRIUS 3SK expansions and 3RQ1 force-guided relays, 16 references.",
+  "notes": [
+    "Manufacturer catalogue facts only. Verify prices, lifecycle, local code, safety configuration and coordination separately."
+  ],
+  "products": [
+    {
+      "ref": "3SK1220-1AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "input expansion",
+      "widthMm": 17.5,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "singleInputs": 2,
+      "dualInputs": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1220-1AB40"
+    },
+    {
+      "ref": "3SK1220-2AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "input expansion",
+      "widthMm": 17.5,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "singleInputs": 2,
+      "dualInputs": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1220-2AB40"
+    },
+    {
+      "ref": "3SK1211-1BB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "output expansion",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "instantaneousNO": 4,
+      "feedbackNC": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1211-1BB40"
+    },
+    {
+      "ref": "3SK1211-2BB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "output expansion",
+      "widthMm": 22.5,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "instantaneousNO": 4,
+      "feedbackNC": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1211-2BB40"
+    },
+    {
+      "ref": "3SK1213-1AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "output expansion",
+      "widthMm": 90,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "instantaneousNO": 3,
+      "feedbackNC": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1213-1AB40"
+    },
+    {
+      "ref": "3SK1213-2AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK expansion",
+      "category": "rele-seguretat",
+      "model": "output expansion",
+      "widthMm": 90,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "instantaneousNO": 3,
+      "feedbackNC": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1213-2AB40"
+    },
+    {
+      "ref": "3RQ1000-1EB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 17.5,
+      "no": 1,
+      "nc": 1,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-1EB00"
+    },
+    {
+      "ref": "3RQ1000-2EB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 17.5,
+      "no": 1,
+      "nc": 1,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-2EB00"
+    },
+    {
+      "ref": "3RQ1000-1GB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 17.5,
+      "no": 2,
+      "nc": 1,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-1GB00"
+    },
+    {
+      "ref": "3RQ1000-2GB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 17.5,
+      "no": 2,
+      "nc": 1,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-2GB00"
+    },
+    {
+      "ref": "3RQ1000-1HB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 22.5,
+      "no": 2,
+      "nc": 2,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-1HB00"
+    },
+    {
+      "ref": "3RQ1000-2HB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 22.5,
+      "no": 2,
+      "nc": 2,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-2HB00"
+    },
+    {
+      "ref": "3RQ1000-1LB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 22.5,
+      "no": 4,
+      "nc": 1,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-1LB00"
+    },
+    {
+      "ref": "3RQ1000-2LB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided",
+      "widthMm": 22.5,
+      "no": 4,
+      "nc": 1,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1000-2LB00"
+    },
+    {
+      "ref": "3RQ1200-1EB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided, NC feedback only",
+      "widthMm": 17.5,
+      "no": 1,
+      "nc": 1,
+      "terminals": "screw",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1200-1EB00"
+    },
+    {
+      "ref": "3RQ1200-2EB00",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RQ1",
+      "category": "rele-seguretat",
+      "variant": "force-guided, NC feedback only",
+      "widthMm": 17.5,
+      "no": 1,
+      "nc": 1,
+      "terminals": "push-in",
+      "supply": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/997/109771997/att_1311271/v1/SIRIUS_IC10_chap05_English_2025_202501240949051090.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3RQ1200-2EB00"
+    }
+  ]
+}
