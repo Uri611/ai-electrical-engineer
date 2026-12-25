@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 1,
+  "scope": "NX standard signal modules and EtherCAT couplers.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. Check CPU/fieldbus/rack compatibility."
+  ],
+  "products": [
+    {
+      "ref": "NX-ID3317",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3317",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID3343",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3343",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID3344",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3344",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID3417",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3417",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 12–24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID3443",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3443",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID3444",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID3444",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID4342",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID4342",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID4442",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID4442",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID5342",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID5342",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID5442",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID5442",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID6342",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID6342",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID6442",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID6442",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID5142-1",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID5142-1",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN/PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID5142-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID5142-5",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN/PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID6142-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID6142-5",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN/PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-ID6142-6",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-ID6142-6",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN/PNP 24V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-IA3117",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-IA3117",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "200–240VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD3121",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD3121",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD4121",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD4121",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5121",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5121",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5121-1",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5121-1",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5121-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5121-5",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD6121",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD6121",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD6121-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD6121-5",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD6121-6",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD6121-6",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 12–24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD2154",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD2154",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN timestamp 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD3153",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD3153",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "NPN 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD2258",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD2258",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP timestamp 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD3256",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD3256",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD3257",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD3257",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD3268",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD3268",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD4256",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD4256",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5256",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5256",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5256-1",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5256-1",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD5256-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD5256-5",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD6256",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD6256",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OD6256-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OD6256-5",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "PNP 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OC2633",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OC2633",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay NO 24VDC/250VAC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OC2733",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OC2733",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay NO+NC 24VDC/250VAC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-OC4633",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-OC4633",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay NO 24VDC/250VAC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-MD6121-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-MD6121-5",
+      "di": 16,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "16DI NPN/PNP; 16DQ NPN",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-MD6121-6",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-MD6121-6",
+      "di": 16,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "16DI NPN/PNP; 16DQ NPN",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-MD6256-5",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-MD6256-5",
+      "di": 16,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "16DI NPN/PNP; 16DQ PNP",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3185/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3185/lineup.html"
+    },
+    {
+      "ref": "NX-AD2603",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2603",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD2604",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2604",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD2608",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2608",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD2203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2203",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD2204",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2204",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD2208",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD2208",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3603",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3603",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3604",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3604",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3608",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3608",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3203",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3204",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3204",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD3208",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD3208",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4603",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4603",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4604",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4604",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4608",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4608",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "±10V",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4203",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "single-ended",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4204",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4204",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-AD4208",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-AD4208",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "signalType": "4–20mA",
+      "variant": "high-speed differential",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA2603",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA2603",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "signalType": "±10V",
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA2605",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA2605",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "signalType": "±10V",
+      "variant": "high-speed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA2203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA2203",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "signalType": "4–20mA",
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA2205",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA2205",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "signalType": "4–20mA",
+      "variant": "high-speed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA3603",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA3603",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "signalType": "±10V",
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA3605",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA3605",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "signalType": "±10V",
+      "variant": "high-speed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA3203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA3203",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "signalType": "4–20mA",
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-DA3205",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "modul-distribuit",
+      "model": "NX-DA3205",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "signalType": "4–20mA",
+      "variant": "high-speed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3187/lineup.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3187/lineup.html"
+    },
+    {
+      "ref": "NX-ECC201",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "accessori-plc",
+      "model": "NX-ECC201",
+      "network": "EtherCAT",
+      "maxModules": 63,
+      "nxBusPowerW": 10,
+      "supplyVDC": 24,
+      "ioPowerA": 4,
+      "ownPowerW": 1.45,
+      "ioPowerVoltageVDC": "5–24",
+      "endCover": "NX-END01 included",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3184/specification.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3184/specification.html"
+    },
+    {
+      "ref": "NX-ECC202",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "accessori-plc",
+      "model": "NX-ECC202",
+      "network": "EtherCAT",
+      "maxModules": 63,
+      "nxBusPowerW": 10,
+      "supplyVDC": 24,
+      "ioPowerA": 10,
+      "ownPowerW": 1.45,
+      "ioPowerVoltageVDC": "5–24",
+      "endCover": "NX-END01 included",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3184/specification.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3184/specification.html"
+    },
+    {
+      "ref": "NX-ECC203",
+      "manufacturer": "Omron",
+      "family": "SYSMAC NX I/O",
+      "category": "accessori-plc",
+      "model": "NX-ECC203",
+      "network": "EtherCAT",
+      "maxModules": 63,
+      "nxBusPowerW": 10,
+      "supplyVDC": 24,
+      "ioPowerA": 10,
+      "ownPowerW": 1.25,
+      "ioPowerVoltageVDC": "5–24",
+      "endCover": "NX-END01 included",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3184/specification.html",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.ia.omron.com/products/family/3184/specification.html"
+    }
+  ]
+}
