@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "scope": "ET 200SP interface modules, bus adapters and base units.",
+  "notes": [
+    "Lifecycle, prices and compatibility with the actual base unit and wiring require further confirmation."
+  ],
+  "products": [
+    {
+      "ref": "6ES7155-6AR01-0AN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN BA",
+      "maxModules": 16,
+      "maxET200AL": 0,
+      "lifecycle": "phase-out status reported",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AR01-0AN0"
+    },
+    {
+      "ref": "6ES7155-6AU02-0BN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN ST",
+      "maxModules": 32,
+      "maxET200AL": 16,
+      "lifecycle": "phase-out announced",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU02-0BN0"
+    },
+    {
+      "ref": "6ES7155-6AA02-0BN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN ST bundle (BA 2xRJ45)",
+      "maxModules": 32,
+      "maxET200AL": 16,
+      "lifecycle": "phase-out announced",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AA02-0BN0"
+    },
+    {
+      "ref": "6ES7155-6AU01-0BN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN ST older",
+      "maxModules": 32,
+      "maxET200AL": 16,
+      "lifecycle": "replaced by AU02",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU01-0BN0"
+    },
+    {
+      "ref": "6ES7155-6AU01-0CN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN/2 HF",
+      "maxModules": 64,
+      "maxET200AL": 16,
+      "lifecycle": "successor announced",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU01-0CN0"
+    },
+    {
+      "ref": "6ES7155-6AU30-0CN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN/3 HF",
+      "maxModules": 64,
+      "maxET200AL": 16,
+      "lifecycle": null,
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU30-0CN0"
+    },
+    {
+      "ref": "6ES7155-6AU00-0DN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN HS",
+      "maxModules": 30,
+      "maxET200AL": null,
+      "lifecycle": null,
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU00-0DN0"
+    },
+    {
+      "ref": "6ES7155-6AU00-0HM0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 PN R1",
+      "maxModules": 64,
+      "maxET200AL": null,
+      "lifecycle": "phase-out/successor announcement",
+      "network": "PROFINET",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6AU00-0HM0"
+    },
+    {
+      "ref": "6ES7155-6MU01-0CN0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "IM155-6 MF HF",
+      "maxModules": 64,
+      "maxET200AL": 16,
+      "lifecycle": "successor announced",
+      "network": "PN/EtherNetIP/Modbus TCP",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/da-dk/products-services/10147547",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7155-6MU01-0CN0"
+    },
+    {
+      "ref": "6ES7193-6PA00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "Server module",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6PA00-0AA0"
+    },
+    {
+      "ref": "6ES7193-6AR00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BusAdapter 2×RJ45",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6AR00-0AA0"
+    },
+    {
+      "ref": "6ES7193-6BP00-0DA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A0 15mm +2D new potential group",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP00-0DA0"
+    },
+    {
+      "ref": "6ES7193-6BP00-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A0 +2B bridged",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP00-0BA0"
+    },
+    {
+      "ref": "6ES7193-6BP20-0DA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A0 10 AUX +2D",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP20-0DA0"
+    },
+    {
+      "ref": "6ES7193-6BP20-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A0 10 AUX +2B",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP20-0BA0"
+    },
+    {
+      "ref": "6ES7193-6BP00-0DA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A1 +2D/T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP00-0DA1"
+    },
+    {
+      "ref": "6ES7193-6BP00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A1 +2B/T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP00-0BA1"
+    },
+    {
+      "ref": "6ES7193-6BP40-0DA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A1 +12D/T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP40-0DA1"
+    },
+    {
+      "ref": "6ES7193-6BP40-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "accessori-plc",
+      "model": "BU A1 +12B/T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=22",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7193-6BP40-0BA1"
+    }
+  ]
+}
