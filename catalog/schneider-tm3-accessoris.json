@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scope": "TM3 extension and bus coupler/accessory shortlist.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. Multiple measurement modes do not add physical channels."
+  ],
+  "products": [
+    {
+      "ref": "TM3XTRA1",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "Transmitter extension",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3XTRA1/"
+    },
+    {
+      "ref": "TM3XREC1",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "Receiver extension",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3XREC1/"
+    },
+    {
+      "ref": "TM3BCEIP",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "Ethernet/IP + Modbus TCP bus coupler",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3BCEIP/"
+    },
+    {
+      "ref": "TM3BCCO",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "CANopen bus coupler",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3BCCO/"
+    },
+    {
+      "ref": "TM3BCSL",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "Modbus RTU bus coupler",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3BCSL/"
+    },
+    {
+      "ref": "TM3XTYS4",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "accessori-plc",
+      "model": "TeSys starter interface accessory",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17727_MAIN%20%28bookmap%29_0000053412.xml/%24/Modicon%E2%84%A2TM3BusCouplerModules-63BFBB72",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3XTYS4/"
+    }
+  ]
+}
