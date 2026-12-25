@@ -1,6 +1,10 @@
 {
   "schemaVersion": 1,
-  "manufacturer": "Siemens",
+  "manufacturers": [
+    "Siemens",
+    "Schneider Electric",
+    "Omron"
+  ],
   "updated": "2026-12-25",
   "files": [
     {
@@ -106,7 +110,139 @@
     {
       "path": "siemens-3sk-3rq1-extra.json",
       "count": 16
+    },
+    {
+      "path": "schneider-m221.json",
+      "count": 28
+    },
+    {
+      "path": "schneider-m241.json",
+      "count": 16
+    },
+    {
+      "path": "schneider-tm3.json",
+      "count": 47
+    },
+    {
+      "path": "schneider-gv2-gv3.json",
+      "count": 39
+    },
+    {
+      "path": "schneider-phaseo.json",
+      "count": 23
+    },
+    {
+      "path": "schneider-m251-m262.json",
+      "count": 9
+    },
+    {
+      "path": "schneider-atv320.json",
+      "count": 46
+    },
+    {
+      "path": "schneider-lc1d.json",
+      "count": 15
+    },
+    {
+      "path": "schneider-phaseo-altres.json",
+      "count": 19
+    },
+    {
+      "path": "schneider-harmony-st6.json",
+      "count": 5
+    },
+    {
+      "path": "schneider-ic60.json",
+      "count": 141
+    },
+    {
+      "path": "schneider-atv340-630.json",
+      "count": 39
+    },
+    {
+      "path": "schneider-iid.json",
+      "count": 74
+    },
+    {
+      "path": "schneider-tm2.json",
+      "count": 27
+    },
+    {
+      "path": "schneider-tm3-accessoris.json",
+      "count": 6
+    },
+    {
+      "path": "schneider-tm5-tm7.json",
+      "count": 46
+    },
+    {
+      "path": "schneider-tm5-tm7-accessoris.json",
+      "count": 7
+    },
+    {
+      "path": "schneider-xpsu.json",
+      "count": 20
+    },
+    {
+      "path": "schneider-nsx-na.json",
+      "count": 9
+    },
+    {
+      "path": "omron-cp2e-nx-cpu.json",
+      "count": 58
+    },
+    {
+      "path": "omron-nx-io.json",
+      "count": 73
+    },
+    {
+      "path": "omron-cj1w.json",
+      "count": 44
+    },
+    {
+      "path": "omron-cp1l-cp1e.json",
+      "count": 105
+    },
+    {
+      "path": "omron-nj-cj2m.json",
+      "count": 22
+    },
+    {
+      "path": "omron-drives.json",
+      "count": 54
+    },
+    {
+      "path": "omron-cj3m.json",
+      "count": 10
+    },
+    {
+      "path": "omron-safety.json",
+      "count": 21
+    },
+    {
+      "path": "omron-relays.json",
+      "count": 23
+    },
+    {
+      "path": "omron-contactors.json",
+      "count": 12
+    },
+    {
+      "path": "omron-k8-monitor.json",
+      "count": 19
+    },
+    {
+      "path": "omron-psu.json",
+      "count": 97
+    },
+    {
+      "path": "omron-hmi.json",
+      "count": 15
+    },
+    {
+      "path": "omron-e5cc.json",
+      "count": 31
     }
   ],
-  "total": 1574
+  "total": 2774
 }
