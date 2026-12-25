@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "scope": "SIRIUS 3SK1 and 3SK2 safety relay base models, 24 V DC compatible.",
+  "notes": [
+    "Manufacturer catalogue facts only. Price, lifecycle, project-specific selection and safety design pending verification."
+  ],
+  "products": [
+    {
+      "ref": "3SK1111-1AB30",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Standard",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VAC/DC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1111-1AB30"
+    },
+    {
+      "ref": "3SK1111-2AB30",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Standard",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VAC/DC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1111-2AB30"
+    },
+    {
+      "ref": "3SK1112-1BB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Standard",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1112-1BB40"
+    },
+    {
+      "ref": "3SK1112-2BB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Standard",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1112-2BB40"
+    },
+    {
+      "ref": "3SK1121-1AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-1AB40"
+    },
+    {
+      "ref": "3SK1121-2AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-2AB40"
+    },
+    {
+      "ref": "3SK1121-1CB41",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.05–3",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-1CB41"
+    },
+    {
+      "ref": "3SK1121-2CB41",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.05–3",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-2CB41"
+    },
+    {
+      "ref": "3SK1121-1CB42",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.5–30",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-1CB42"
+    },
+    {
+      "ref": "3SK1121-2CB42",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.5–30",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-2CB42"
+    },
+    {
+      "ref": "3SK1121-1CB44",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "5–300",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-1CB44"
+    },
+    {
+      "ref": "3SK1121-2CB44",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "relay",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "5–300",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1121-2CB44"
+    },
+    {
+      "ref": "3SK1120-1AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 1,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 0,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1120-1AB40"
+    },
+    {
+      "ref": "3SK1120-2AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 1,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 0,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1120-2AB40"
+    },
+    {
+      "ref": "3SK1122-1AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-1AB40"
+    },
+    {
+      "ref": "3SK1122-2AB40",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 3,
+      "delayedSafetyOutputs": 0,
+      "signalOutputs": 1,
+      "offDelaySeconds": null,
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-2AB40"
+    },
+    {
+      "ref": "3SK1122-1CB41",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.05–3",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-1CB41"
+    },
+    {
+      "ref": "3SK1122-2CB41",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.05–3",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-2CB41"
+    },
+    {
+      "ref": "3SK1122-1CB42",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.5–30",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-1CB42"
+    },
+    {
+      "ref": "3SK1122-2CB42",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "0.5–30",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-2CB42"
+    },
+    {
+      "ref": "3SK1122-1CB44",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "5–300",
+      "supply": "24 VDC",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-1CB44"
+    },
+    {
+      "ref": "3SK1122-2CB44",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK1",
+      "category": "rele-seguretat",
+      "variant": "Advanced",
+      "technology": "semiconductor",
+      "instantaneousSafetyOutputs": 2,
+      "delayedSafetyOutputs": 2,
+      "signalOutputs": 0,
+      "offDelaySeconds": "5–300",
+      "supply": "24 VDC",
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK1122-2CB44"
+    },
+    {
+      "ref": "3SK2112-1AA10",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK2",
+      "category": "rele-seguretat",
+      "technology": "semiconductor",
+      "supply": "24 VDC",
+      "widthMm": 22.5,
+      "singleInputs": 10,
+      "dualInputs": 5,
+      "dualSafetyOutputs": 2,
+      "signalOutputs": 1,
+      "connectorSafetyOutputs": 2,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK2112-1AA10"
+    },
+    {
+      "ref": "3SK2112-2AA10",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK2",
+      "category": "rele-seguretat",
+      "technology": "semiconductor",
+      "supply": "24 VDC",
+      "widthMm": 22.5,
+      "singleInputs": 10,
+      "dualInputs": 5,
+      "dualSafetyOutputs": 2,
+      "signalOutputs": 1,
+      "connectorSafetyOutputs": 2,
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK2112-2AA10"
+    },
+    {
+      "ref": "3SK2122-1AA10",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK2",
+      "category": "rele-seguretat",
+      "technology": "semiconductor",
+      "supply": "24 VDC",
+      "widthMm": 45,
+      "singleInputs": 20,
+      "dualInputs": 10,
+      "dualSafetyOutputs": 4,
+      "signalOutputs": 2,
+      "connectorSafetyOutputs": 2,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK2122-1AA10"
+    },
+    {
+      "ref": "3SK2122-2AA10",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3SK2",
+      "category": "rele-seguretat",
+      "technology": "semiconductor",
+      "supply": "24 VDC",
+      "widthMm": 45,
+      "singleInputs": 20,
+      "dualInputs": 10,
+      "dualSafetyOutputs": 4,
+      "signalOutputs": 2,
+      "connectorSafetyOutputs": 2,
+      "terminals": "push-in",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/003/109772003/att_1311277/v1/SIRIUS_IC10_chap11_English_2025_202501240953172707.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3SK2122-2AA10"
+    }
+  ]
+}
