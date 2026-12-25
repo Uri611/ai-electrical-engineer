@@ -1,0 +1,882 @@
+{
+  "schemaVersion": 1,
+  "scope": "TM5 IP20 and TM7 IP67 distributed I/O electronic modules; 31 + 15 references.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. Check fieldbus and firmware. Configurable digital channels are shared, not additive."
+  ],
+  "products": [
+    {
+      "ref": "TM5SDI4D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI4D/"
+    },
+    {
+      "ref": "TM5SDI6D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 6,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI6D/"
+    },
+    {
+      "ref": "TM5SDI12D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 12,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI12D/"
+    },
+    {
+      "ref": "TM5SDI16D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI16D/"
+    },
+    {
+      "ref": "TM5SDI4A",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 4,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "100–240VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI4A/"
+    },
+    {
+      "ref": "TM5SDI6U",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 6,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "100–120VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDI6U/"
+    },
+    {
+      "ref": "TM5SDO4T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO4T/"
+    },
+    {
+      "ref": "TM5SDO4TA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO4TA/"
+    },
+    {
+      "ref": "TM5SDO6T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 6,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO6T/"
+    },
+    {
+      "ref": "TM5SDO8TA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO8TA/"
+    },
+    {
+      "ref": "TM5SDO12T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 12,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO12T/"
+    },
+    {
+      "ref": "TM5SDO16T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24VDC",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO16T/"
+    },
+    {
+      "ref": "TM5SDO2S",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "SSR 100–240VAC",
+      "outputA": 1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO2S/"
+    },
+    {
+      "ref": "TM5SDO2R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 2,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay 30VDC/230VAC",
+      "outputA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO2R/"
+    },
+    {
+      "ref": "TM5SDO4R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay 30VDC/230VAC",
+      "outputA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDO4R/"
+    },
+    {
+      "ref": "TM5SDM12DT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 8,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC source .5A",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDM12DT/"
+    },
+    {
+      "ref": "TM5SDM8DTS",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 4,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC source .1A timestamp/oversampling only PacDrive + TM5NS31",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SDM8DTS/"
+    },
+    {
+      "ref": "TM5SMM6D2L",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 4,
+      "dq": 2,
+      "aiGeneric": 1,
+      "aq": 1,
+      "signalType": "DI/DQ 24VDC, AQ0–20mA, AI ±10V/0–20/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SMM6D2L/"
+    },
+    {
+      "ref": "TM5SAI2L",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "V/I 12bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI2L/"
+    },
+    {
+      "ref": "TM5SAI2H",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "V/I 15bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI2H/"
+    },
+    {
+      "ref": "TM5SAI4L",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "V/I 12bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI4L/"
+    },
+    {
+      "ref": "TM5SAI4H",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "V/I 15bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI4H/"
+    },
+    {
+      "ref": "TM5SAI2PH",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 2,
+      "signalType": "Pt100/1000 16bit",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI2PH/"
+    },
+    {
+      "ref": "TM5SAI4PH",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "signalType": "Pt100/1000 16bit",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI4PH/"
+    },
+    {
+      "ref": "TM5SAI2TH",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 2,
+      "signalType": "TC J/K/S/N 16bit",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI2TH/"
+    },
+    {
+      "ref": "TM5SAI6TH",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 6,
+      "signalType": "TC J/K/S/N 16bit",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAI6TH/"
+    },
+    {
+      "ref": "TM5SAEISG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "1 full bridge load cell 24bit",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAEISG/"
+    },
+    {
+      "ref": "TM5SAO2L",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "±10V/0–20mA 12bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAO2L/"
+    },
+    {
+      "ref": "TM5SAO2H",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "±10V/0–20mA 15bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAO2H/"
+    },
+    {
+      "ref": "TM5SAO4L",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "signalType": "±10V/0–20mA 12bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAO4L/"
+    },
+    {
+      "ref": "TM5SAO4H",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM5",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "signalType": "±10V/0–20mA 15bit+sign",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2131204EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM5SAO4H/"
+    },
+    {
+      "ref": "TM7BDI8B",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 0,
+      "signalType": "sink 24VDC M8",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDI8B/"
+    },
+    {
+      "ref": "TM7BDI16B",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 0,
+      "signalType": "sink 24VDC M8",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDI16B/"
+    },
+    {
+      "ref": "TM7BDI16A",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 0,
+      "signalType": "sink 24VDC M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDI16A/"
+    },
+    {
+      "ref": "TM7BDO8TAB",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 0,
+      "signalType": "source 24VDC 2A M8",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDO8TAB/"
+    },
+    {
+      "ref": "TM7BDM8B",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 8,
+      "signalType": "configurable DI or DQ 24VDC source .5A M8",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDM8B/"
+    },
+    {
+      "ref": "TM7BDM16A",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 16,
+      "signalType": "configurable DI or DQ 24VDC source .5A M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDM16A/"
+    },
+    {
+      "ref": "TM7BDM16B",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "configurableDigitalChannels": 16,
+      "signalType": "configurable DI or DQ 24VDC source .5A M8",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BDM16B/"
+    },
+    {
+      "ref": "TM7BAI4VLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "±10V 11bit+sign",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAI4VLA/"
+    },
+    {
+      "ref": "TM7BAI4CLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "0–20mA 12bit",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAI4CLA/"
+    },
+    {
+      "ref": "TM7BAI4TLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "signalType": "Pt100/1000 KTY 16bit",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAI4TLA/"
+    },
+    {
+      "ref": "TM7BAI4PLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "signalType": "TC J/K/S 16bit",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAI4PLA/"
+    },
+    {
+      "ref": "TM7BAO4VLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "signalType": "±10V",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAO4VLA/"
+    },
+    {
+      "ref": "TM7BAO4CLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "signalType": "0–20mA",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAO4CLA/"
+    },
+    {
+      "ref": "TM7BAM4VLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "±10V",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAM4VLA/"
+    },
+    {
+      "ref": "TM7BAM4CLA",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM7",
+      "category": "modul-distribuit",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "0–20mA",
+      "terminals": "M12",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140405EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM7BAM4CLA/"
+    }
+  ]
+}
