@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "scope": "SIMATIC Basic, Unified Basic and Unified Comfort; announced successors clearly distinguished.",
+  "notes": [
+    "Catalog/manual facts only. Verify lifecycle, prices, engineering compatibility and project-specific selection separately."
+  ],
+  "products": [
+    {
+      "ref": "6AV2123-2DB03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP400",
+      "displaySizeIn": 4.3,
+      "network": "PN",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2DB03-0AX0"
+    },
+    {
+      "ref": "6AV2123-2GB03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP700",
+      "displaySizeIn": 7,
+      "network": "PN",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2GB03-0AX0"
+    },
+    {
+      "ref": "6AV2123-2GA03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP700 DP",
+      "displaySizeIn": 7,
+      "network": "DP",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2GA03-0AX0"
+    },
+    {
+      "ref": "6AV2123-2JB03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP900",
+      "displaySizeIn": 9,
+      "network": "PN",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2JB03-0AX0"
+    },
+    {
+      "ref": "6AV2123-2MB03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP1200",
+      "displaySizeIn": 12,
+      "network": "PN",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2MB03-0AX0"
+    },
+    {
+      "ref": "6AV2123-2MA03-0AX0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "KTP1200 DP",
+      "displaySizeIn": 12,
+      "network": "DP",
+      "input": "key+touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-2MA03-0AX0"
+    },
+    {
+      "ref": "6AV2143-6DB00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "TP400",
+      "displaySizeIn": 4.3,
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2143-6DB00-0AA0"
+    },
+    {
+      "ref": "6AV2143-6GB00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "TP700",
+      "displaySizeIn": 7,
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2143-6GB00-0AA0"
+    },
+    {
+      "ref": "6AV2143-6JB00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Basic 2nd generation",
+      "category": "hmi",
+      "model": "TP900",
+      "displaySizeIn": 9,
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Basic classic, TIA V13 onwards",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2143-6JB00-0AA0"
+    },
+    {
+      "ref": "6AV2123-3DB32-0AW0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP400",
+      "displaySizeIn": 4.3,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "retirement announced, details pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3DB32-0AW0"
+    },
+    {
+      "ref": "6AV2123-3DB32-0AW3",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP400",
+      "displaySizeIn": 4.3,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "announced successor; planned Jan 2027, availability unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/de-ww/support/forum/posts/vertriebsfreigabe-neue-bestellnummern-f-r-simatic-hmi-unified-basic-panels/348466",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3DB32-0AW3"
+    },
+    {
+      "ref": "6AV2123-3GB32-0AW0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP700",
+      "displaySizeIn": 7,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "retirement announced, details pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3GB32-0AW0"
+    },
+    {
+      "ref": "6AV2123-3GB32-0AW3",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP700",
+      "displaySizeIn": 7,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "announced successor; planned Jan 2027, availability unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/de-ww/support/forum/posts/vertriebsfreigabe-neue-bestellnummern-f-r-simatic-hmi-unified-basic-panels/348466",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3GB32-0AW3"
+    },
+    {
+      "ref": "6AV2123-3KB32-0AW0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP1000",
+      "displaySizeIn": 10.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "retirement announced, details pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3KB32-0AW0"
+    },
+    {
+      "ref": "6AV2123-3KB32-0AW3",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP1000",
+      "displaySizeIn": 10.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "announced successor; planned Jan 2027, availability unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/de-ww/support/forum/posts/vertriebsfreigabe-neue-bestellnummern-f-r-simatic-hmi-unified-basic-panels/348466",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3KB32-0AW3"
+    },
+    {
+      "ref": "6AV2123-3MB32-0AW0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP1200",
+      "displaySizeIn": 12.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "retirement announced, details pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3MB32-0AW0"
+    },
+    {
+      "ref": "6AV2123-3MB32-0AW3",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Basic",
+      "category": "hmi",
+      "model": "MTP1200",
+      "displaySizeIn": 12.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "touch",
+      "supplyVDC": 24,
+      "engineering": "WinCC Unified Basic V18 Update 3 onwards",
+      "lifecycle": "announced successor; planned Jan 2027, availability unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/de-ww/support/forum/posts/vertriebsfreigabe-neue-bestellnummern-f-r-simatic-hmi-unified-basic-panels/348466",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2123-3MB32-0AW3"
+    },
+    {
+      "ref": "6AV2128-3GB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP700",
+      "displaySizeIn": 7,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3GB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3GB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP700",
+      "displaySizeIn": 7,
+      "resolution": "800x480",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3GB36-0AX1"
+    },
+    {
+      "ref": "6AV2128-3KB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1000",
+      "displaySizeIn": 10.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3KB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3KB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1000",
+      "displaySizeIn": 10.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3KB36-0AX1"
+    },
+    {
+      "ref": "6AV2128-3MB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1200",
+      "displaySizeIn": 12.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3MB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3MB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1200",
+      "displaySizeIn": 12.1,
+      "resolution": "1280x800",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3MB36-0AX1"
+    },
+    {
+      "ref": "6AV2128-3QB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1500",
+      "displaySizeIn": 15.6,
+      "resolution": "1366x768",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3QB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3QB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1500",
+      "displaySizeIn": 15.6,
+      "resolution": "1366x768",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3QB36-0AX1"
+    },
+    {
+      "ref": "6AV2128-3UB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1900",
+      "displaySizeIn": 18.5,
+      "resolution": "1920x1080",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3UB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3UB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP1900",
+      "displaySizeIn": 18.5,
+      "resolution": "1920x1080",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3UB36-0AX1"
+    },
+    {
+      "ref": "6AV2128-3XB06-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP2200",
+      "displaySizeIn": 21.5,
+      "resolution": "1920x1080",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "standard",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3XB06-0AX1"
+    },
+    {
+      "ref": "6AV2128-3XB36-0AX1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC HMI Unified Comfort",
+      "category": "hmi",
+      "model": "MTP2200",
+      "displaySizeIn": 21.5,
+      "resolution": "1920x1080",
+      "network": "PN",
+      "input": "multitouch",
+      "supplyVDC": 24,
+      "variant": "neutral",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/146/109744146/att_1343021/v1/simatic-st80-complete-spanish-2025_4.pdf",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6AV2128-3XB36-0AX1"
+    }
+  ]
+}
