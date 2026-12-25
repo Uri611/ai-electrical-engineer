@@ -23,7 +23,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI8A/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8A/",
+      "bus5VmA": 60,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DI8",
@@ -43,7 +46,11 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI8/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8/",
+      "bus5VmA": 22,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125",
+      "busNote": "Hardware manual value; individual product listing differs. Recheck before selection."
     },
     {
       "ref": "TM3DI8G",
@@ -63,7 +70,11 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI8G/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8G/",
+      "bus5VmA": 22,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125",
+      "busNote": "Hardware manual value; individual product listing differs. Recheck before selection."
     },
     {
       "ref": "TM3DI16",
@@ -83,7 +94,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI16/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16/",
+      "bus5VmA": 34,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DI16G",
@@ -103,7 +117,11 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI16G/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16G/",
+      "bus5VmA": 34,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125",
+      "busNote": "Hardware manual value; individual product listing differs. Recheck before selection."
     },
     {
       "ref": "TM3DI16K",
@@ -123,7 +141,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI16K/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16K/",
+      "bus5VmA": 34,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DI32K",
@@ -143,7 +164,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DI32K/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DI32K/",
+      "bus5VmA": 46,
+      "bus24VmA": 0,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8R",
@@ -164,7 +188,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8R/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8R/",
+      "bus5VmA": 25,
+      "bus24VmA": 40,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8RG",
@@ -185,7 +212,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8RG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8RG/",
+      "bus5VmA": 25,
+      "bus24VmA": 40,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8T",
@@ -206,7 +236,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8T/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8T/",
+      "bus5VmA": 17,
+      "bus24VmA": 8,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8TG",
@@ -227,7 +260,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8TG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8TG/",
+      "bus5VmA": 17,
+      "bus24VmA": 8,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8U",
@@ -248,7 +284,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8U/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8U/",
+      "bus5VmA": 17,
+      "bus24VmA": 8,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ8UG",
@@ -269,7 +308,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ8UG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8UG/",
+      "bus5VmA": 17,
+      "bus24VmA": 8,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16R",
@@ -290,7 +332,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16R/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16R/",
+      "bus5VmA": 37,
+      "bus24VmA": 77,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16RG",
@@ -311,7 +356,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16RG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16RG/",
+      "bus5VmA": 37,
+      "bus24VmA": 77,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16T",
@@ -332,7 +380,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16T/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16T/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16TG",
@@ -353,7 +404,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TG/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16U",
@@ -374,7 +428,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16U/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16U/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16UG",
@@ -395,7 +452,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UG/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16TK",
@@ -416,7 +476,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TK/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TK/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ16UK",
@@ -437,7 +500,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UK/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UK/",
+      "bus5VmA": 20,
+      "bus24VmA": 16,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ32TK",
@@ -458,7 +524,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ32TK/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ32TK/",
+      "bus5VmA": 27,
+      "bus24VmA": 31,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DQ32UK",
@@ -479,7 +548,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DQ32UK/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ32UK/",
+      "bus5VmA": 27,
+      "bus24VmA": 31,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DM8R",
@@ -500,7 +572,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DM8R/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DM8R/",
+      "bus5VmA": 24,
+      "bus24VmA": 20,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DM8RG",
@@ -521,7 +596,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DM8RG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DM8RG/",
+      "bus5VmA": 24,
+      "bus24VmA": 20,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DM24R",
@@ -542,7 +620,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DM24R/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DM24R/",
+      "bus5VmA": 42,
+      "bus24VmA": 39,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3DM24RG",
@@ -563,7 +644,10 @@
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3DM24RG/"
+      "productUrl": "https://www.se.com/es/es/product/TM3DM24RG/",
+      "bus5VmA": 42,
+      "bus24VmA": 39,
+      "busSpecSource": "https://download.se.com/files?p_Doc_Ref=EIO0000003125"
     },
     {
       "ref": "TM3AI2H",
@@ -903,14 +987,19 @@
       "terminals": "screw",
       "aiBits": 12,
       "aqBits": 12,
-      "signalType": "mixed analog; exact full ranges pending",
+      "signalType": "AI and AQ: ±10V/0–10V/0–20mA/4–20mA",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3AM6/"
+      "productUrl": "https://www.se.com/es/es/product/TM3AM6/",
+      "specSource": "https://download.se.com/files?p_Doc_Ref=TM3AM6_DATASHEET_WW_en-WW&p_File_Name=TM3AM6_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet#page=1",
+      "bus5VmANoLoad": 45,
+      "bus5VmAFullLoad": 55,
+      "external24VmANoLoad": 55,
+      "external24VmAFullLoad": 100
     },
     {
       "ref": "TM3AM6G",
@@ -924,14 +1013,19 @@
       "terminals": "spring",
       "aiBits": 12,
       "aqBits": 12,
-      "signalType": "mixed analog; exact full ranges pending",
+      "signalType": "AI and AQ: ±10V/0–10V/0–20mA/4–20mA",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/TM3AM6G/"
+      "productUrl": "https://www.se.com/es/es/product/TM3AM6G/",
+      "specSource": "https://download.se.com/files?p_Doc_Ref=TM3AM6_DATASHEET_WW_en-WW&p_File_Name=TM3AM6_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet#page=1",
+      "bus5VmANoLoad": 45,
+      "bus5VmAFullLoad": 55,
+      "external24VmANoLoad": 55,
+      "external24VmAFullLoad": 100
     },
     {
       "ref": "TM3TM3",
