@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "scope": "G2RV-ST, G2R-S and MY interface relays.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. No safety design certification."
+  ],
+  "products": [
+    {
+      "ref": "G2RV-ST500 DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST500 DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VDC",
+      "feature": "diode",
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST501 DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST501 DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VDC",
+      "feature": "diode + test",
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST700 DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST700 DC24 BY OMB",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "feature": "diode",
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST701 DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST701 DC24 BY OMB",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "feature": "diode + test",
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST500 AC/DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST500 AC/DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VAC/DC",
+      "feature": null,
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST501 AC/DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST501 AC/DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VAC/DC",
+      "feature": "test",
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST700 AC/DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST700 AC/DC24 BY OMB",
+      "terminals": "screw",
+      "coilType": "24VAC/DC",
+      "feature": null,
+      "ratedCarryA": 6,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST500-AP DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST500-AP DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VDC",
+      "feature": "gold-plated",
+      "ratedCarryA": 0.05,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST500-AP AC/DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST500-AP AC/DC24 BY OMB",
+      "terminals": "push-in",
+      "coilType": "24VAC/DC",
+      "feature": "gold-plated",
+      "ratedCarryA": 0.05,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2RV-ST700-AP AC/DC24 BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2RV-ST",
+      "category": "rele",
+      "model": "G2RV-ST700-AP AC/DC24 BY OMB",
+      "terminals": "screw",
+      "coilType": "24VAC/DC",
+      "feature": "gold-plated",
+      "ratedCarryA": 0.05,
+      "contactForm": "SPDT",
+      "widthMm": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2RV-ST",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2RV-ST"
+    },
+    {
+      "ref": "G2R-1-S DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-1-S DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "SPDT",
+      "ratedCarryA": 10,
+      "feature": "indicator",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-1-SN DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-1-SN DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "SPDT",
+      "ratedCarryA": 10,
+      "feature": "LED",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-1-SND DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-1-SND DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "SPDT",
+      "ratedCarryA": 10,
+      "feature": "diode",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-1-SNI DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-1-SNI DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "SPDT",
+      "ratedCarryA": 10,
+      "feature": "test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-2-SN DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-2-SN DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 5,
+      "feature": "LED",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-2-SND DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-2-SND DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 5,
+      "feature": "diode",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "G2R-2-SND-AP3 DC24(S) BY OMB",
+      "manufacturer": "Omron",
+      "family": "G2R-S",
+      "category": "rele",
+      "model": "G2R-2-SND-AP3 DC24(S) BY OMB",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 5,
+      "feature": "gold + diode",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/G2R-1-SN-24VDC-S"
+    },
+    {
+      "ref": "MY2-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY2-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 10,
+      "pins": 8,
+      "feature": "indicator",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    },
+    {
+      "ref": "MY2IN-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY2IN-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 10,
+      "pins": 8,
+      "feature": "LED + test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    },
+    {
+      "ref": "MY2IN-D1-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY2IN-D1-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "DPDT",
+      "ratedCarryA": 10,
+      "pins": 8,
+      "feature": "diode + LED + test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    },
+    {
+      "ref": "MY4IN-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY4IN-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "4PDT",
+      "ratedCarryA": 6,
+      "pins": 14,
+      "feature": "LED + test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    },
+    {
+      "ref": "MY4IN-D1-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY4IN-D1-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "4PDT",
+      "ratedCarryA": 6,
+      "pins": 14,
+      "feature": "diode + LED + test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    },
+    {
+      "ref": "MY4IN-D2-GS-R DC24 BY OMZ",
+      "manufacturer": "Omron",
+      "family": "MY-GS-R",
+      "category": "rele",
+      "model": "MY4IN-D2-GS-R DC24 BY OMZ",
+      "coilType": "24VDC",
+      "contactForm": "4PDT",
+      "ratedCarryA": 6,
+      "pins": 14,
+      "feature": "diode + LED + test",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/MY4IN-D1-GS-R-DC24"
+    }
+  ]
+}
