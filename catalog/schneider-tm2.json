@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "scope": "Legacy Modicon TM2 27 signal module references; local bus only, compatibility limits apply.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. Multiple measurement modes do not add physical channels."
+  ],
+  "products": [
+    {
+      "ref": "TM2DAI8DT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "120VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DAI8DT/"
+    },
+    {
+      "ref": "TM2DDI8DT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDI8DT/"
+    },
+    {
+      "ref": "TM2DDI16DT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDI16DT/"
+    },
+    {
+      "ref": "TM2DDI16DK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC HE10",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDI16DK/"
+    },
+    {
+      "ref": "TM2DDI32DK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "24VDC HE10",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDI32DK/"
+    },
+    {
+      "ref": "TM2DRA8RT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay 30VDC/240VAC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DRA8RT/"
+    },
+    {
+      "ref": "TM2DRA16RT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "relay 30VDC/240VAC",
+      "outputA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DRA16RT/"
+    },
+    {
+      "ref": "TM2DDO8UT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24V",
+      "outputA": 0.3,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO8UT/"
+    },
+    {
+      "ref": "TM2DDO8TT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24V",
+      "outputA": 0.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO8TT/"
+    },
+    {
+      "ref": "TM2DDO16UK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24V HE10",
+      "outputA": 0.1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO16UK/"
+    },
+    {
+      "ref": "TM2DDO16TK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24V HE10",
+      "outputA": 0.4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO16TK/"
+    },
+    {
+      "ref": "TM2DDO32UK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "sink 24V HE10",
+      "outputA": 0.1,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO32UK/"
+    },
+    {
+      "ref": "TM2DDO32TK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "signalType": "source 24V HE10",
+      "outputA": 0.4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DDO32TK/"
+    },
+    {
+      "ref": "TM2DMM8DRT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 4,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "outputA": 2,
+      "signalType": "DI 24V; relay DQ 24VDC/240VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DMM8DRT/"
+    },
+    {
+      "ref": "TM2DMM24DRF",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "outputA": 2,
+      "signalType": "DI 24V; relay DQ 24VDC/240VAC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2DMM24DRF/"
+    },
+    {
+      "ref": "TM2AMI2HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "0–10V/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMI2HT/"
+    },
+    {
+      "ref": "TM2AMI2LT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 2,
+      "signalType": "TC J/K/T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMI2LT/"
+    },
+    {
+      "ref": "TM2AMI4LT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "signalType": "0–10V/0–20mA/Pt100/1000/Ni100/1000 (alternative modes)",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMI4LT/"
+    },
+    {
+      "ref": "TM2AMI8HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "signalType": "0–10V/0–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMI8HT/"
+    },
+    {
+      "ref": "TM2ARI8HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 8,
+      "signalType": "NTC/PTC",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2ARI8HT/"
+    },
+    {
+      "ref": "TM2ARI8LRJ",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 8,
+      "signalType": "Pt100/1000 RJ11",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2ARI8LRJ/"
+    },
+    {
+      "ref": "TM2ARI8LT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 8,
+      "signalType": "Pt100/1000 screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2ARI8LT/"
+    },
+    {
+      "ref": "TM2AMO1HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 1,
+      "temperatureChannels": 0,
+      "signalType": "0–10V/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMO1HT/"
+    },
+    {
+      "ref": "TM2AVO2HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "±10V",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AVO2HT/"
+    },
+    {
+      "ref": "TM2AMM3HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 1,
+      "temperatureChannels": 0,
+      "signalType": "0–10V/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMM3HT/"
+    },
+    {
+      "ref": "TM2AMM6HT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "signalType": "0–10V/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2AMM6HT/"
+    },
+    {
+      "ref": "TM2ALM3LT",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM2 legacy",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 1,
+      "temperatureChannels": 2,
+      "signalType": "AI TC/Pt100, AQ 0–10V/4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003313&p_File_name=M221-Hardware-Guide-EN-EIO0000003313-04.pdf&p_enDocType=User+guide#page=31",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM2ALM3LT/"
+    }
+  ]
+}
