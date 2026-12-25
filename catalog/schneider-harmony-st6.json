@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "scope": "Harmony ST6 HMI panels.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+  ],
+  "products": [
+    {
+      "ref": "HMIST6200",
+      "manufacturer": "Schneider Electric",
+      "family": "Harmony ST6",
+      "category": "hmi",
+      "model": "HMIST6200",
+      "displaySizeIn": 4.3,
+      "resolution": "480x272",
+      "maxPowerW": 6.9,
+      "ethernetPorts": 1,
+      "serialPorts": 1,
+      "supplyVDC": 24,
+      "supplyMinVDC": 19.2,
+      "supplyMaxVDC": 28.8,
+      "network": "Ethernet 10/100 RJ45",
+      "input": "touch",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/HMIST6200/"
+    },
+    {
+      "ref": "HMIST6400",
+      "manufacturer": "Schneider Electric",
+      "family": "Harmony ST6",
+      "category": "hmi",
+      "model": "HMIST6400",
+      "displaySizeIn": 7,
+      "resolution": "800x480",
+      "maxPowerW": 9,
+      "ethernetPorts": 2,
+      "serialPorts": 2,
+      "supplyVDC": 24,
+      "supplyMinVDC": 19.2,
+      "supplyMaxVDC": 28.8,
+      "network": "Ethernet 10/100 RJ45",
+      "input": "touch",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/HMIST6400/"
+    },
+    {
+      "ref": "HMIST6500",
+      "manufacturer": "Schneider Electric",
+      "family": "Harmony ST6",
+      "category": "hmi",
+      "model": "HMIST6500",
+      "displaySizeIn": 10.1,
+      "resolution": "1024x600",
+      "maxPowerW": 12.6,
+      "ethernetPorts": 2,
+      "serialPorts": 2,
+      "supplyVDC": 24,
+      "supplyMinVDC": 19.2,
+      "supplyMaxVDC": 28.8,
+      "network": "Ethernet 10/100 RJ45",
+      "input": "touch",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/HMIST6500/"
+    },
+    {
+      "ref": "HMIST6600",
+      "manufacturer": "Schneider Electric",
+      "family": "Harmony ST6",
+      "category": "hmi",
+      "model": "HMIST6600",
+      "displaySizeIn": 12.1,
+      "resolution": "1280x800",
+      "maxPowerW": 18.4,
+      "ethernetPorts": 2,
+      "serialPorts": 2,
+      "supplyVDC": 24,
+      "supplyMinVDC": 19.2,
+      "supplyMaxVDC": 28.8,
+      "network": "Ethernet 10/100 RJ45",
+      "input": "touch",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/HMIST6600/"
+    },
+    {
+      "ref": "HMIST6700",
+      "manufacturer": "Schneider Electric",
+      "family": "Harmony ST6",
+      "category": "hmi",
+      "model": "HMIST6700",
+      "displaySizeIn": 15.6,
+      "resolution": "1366x768",
+      "maxPowerW": 18.5,
+      "ethernetPorts": 2,
+      "serialPorts": 2,
+      "supplyVDC": 24,
+      "supplyMinVDC": 19.2,
+      "supplyMaxVDC": 28.8,
+      "network": "Ethernet 10/100 RJ45",
+      "input": "touch",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/HMIST6700/"
+    }
+  ]
+}
