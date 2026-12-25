@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 1,
+  "scope": "Modicon TM3 47 standard and specialist signal modules; controller-specific limits not asserted.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+  ],
+  "products": [
+    {
+      "ref": "TM3DI8A",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "120 Vac",
+      "inputCurrentmA": 7.5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8A/"
+    },
+    {
+      "ref": "TM3DI8",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8/"
+    },
+    {
+      "ref": "TM3DI8G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI8G/"
+    },
+    {
+      "ref": "TM3DI16",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16/"
+    },
+    {
+      "ref": "TM3DI16G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16G/"
+    },
+    {
+      "ref": "TM3DI16K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI16K/"
+    },
+    {
+      "ref": "TM3DI32K",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 32,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "24 VDC",
+      "inputCurrentmA": 5,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DI32K/"
+    },
+    {
+      "ref": "TM3DQ8R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "relay 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8R/"
+    },
+    {
+      "ref": "TM3DQ8RG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "relay 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8RG/"
+    },
+    {
+      "ref": "TM3DQ8T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8T/"
+    },
+    {
+      "ref": "TM3DQ8TG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8TG/"
+    },
+    {
+      "ref": "TM3DQ8U",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8U/"
+    },
+    {
+      "ref": "TM3DQ8UG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ8UG/"
+    },
+    {
+      "ref": "TM3DQ16R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "relay 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 8,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16R/"
+    },
+    {
+      "ref": "TM3DQ16RG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "relay 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 8,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16RG/"
+    },
+    {
+      "ref": "TM3DQ16T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16T/"
+    },
+    {
+      "ref": "TM3DQ16TG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.5,
+      "commonA": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TG/"
+    },
+    {
+      "ref": "TM3DQ16U",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.3,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16U/"
+    },
+    {
+      "ref": "TM3DQ16UG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.3,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UG/"
+    },
+    {
+      "ref": "TM3DQ16TK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.1,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16TK/"
+    },
+    {
+      "ref": "TM3DQ16UK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.1,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ16UK/"
+    },
+    {
+      "ref": "TM3DQ32TK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "source PNP 24VDC",
+      "outputA": 0.1,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ32TK/"
+    },
+    {
+      "ref": "TM3DQ32UK",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 32,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "HE10 MIL20",
+      "signalType": "sink NPN 24VDC",
+      "outputA": 0.1,
+      "commonA": 2,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DQ32UK/"
+    },
+    {
+      "ref": "TM3DM8R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 4,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "DI 24VDC + relay DQ 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DM8R/"
+    },
+    {
+      "ref": "TM3DM8RG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 4,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "DI 24VDC + relay DQ 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DM8RG/"
+    },
+    {
+      "ref": "TM3DM24R",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "signalType": "DI 24VDC + relay DQ 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DM24R/"
+    },
+    {
+      "ref": "TM3DM24RG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 16,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "signalType": "DI 24VDC + relay DQ 24VDC/240VAC",
+      "outputA": 2,
+      "commonA": 7,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3DM24RG/"
+    },
+    {
+      "ref": "TM3AI2H",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 16,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI2H/"
+    },
+    {
+      "ref": "TM3AI2HG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 16,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI2HG/"
+    },
+    {
+      "ref": "TM3AI4",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI4/"
+    },
+    {
+      "ref": "TM3AI4G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI4G/"
+    },
+    {
+      "ref": "TM3AI8",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI8/"
+    },
+    {
+      "ref": "TM3AI8G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AI8G/"
+    },
+    {
+      "ref": "TM3TI4",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 16,
+      "temperatureChannels": 4,
+      "signalType": "voltage/current or TC/Pt100/Pt1000/Ni100/Ni1000",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI4/"
+    },
+    {
+      "ref": "TM3TI4G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 16,
+      "temperatureChannels": 4,
+      "signalType": "voltage/current or TC/Pt100/Pt1000/Ni100/Ni1000",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI4G/"
+    },
+    {
+      "ref": "TM3TI4D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 16,
+      "temperatureChannels": 4,
+      "signalType": "TC only",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI4D/"
+    },
+    {
+      "ref": "TM3TI4DG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 16,
+      "temperatureChannels": 4,
+      "signalType": "TC only",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI4DG/"
+    },
+    {
+      "ref": "TM3TI8T",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "screw",
+      "aiBits": 16,
+      "temperatureChannels": 8,
+      "signalType": "TC/NTC/PTC only",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI8T/"
+    },
+    {
+      "ref": "TM3TI8TG",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "terminals": "spring",
+      "aiBits": 16,
+      "temperatureChannels": 8,
+      "signalType": "TC/NTC/PTC only",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TI8TG/"
+    },
+    {
+      "ref": "TM3AQ2",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "terminals": "screw",
+      "aqBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AQ2/"
+    },
+    {
+      "ref": "TM3AQ2G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "terminals": "spring",
+      "aqBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AQ2G/"
+    },
+    {
+      "ref": "TM3AQ4",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "terminals": "screw",
+      "aqBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AQ4/"
+    },
+    {
+      "ref": "TM3AQ4G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "terminals": "spring",
+      "aqBits": 12,
+      "signalType": "0–10V, ±10V, 0–20mA, 4–20mA",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AQ4G/"
+    },
+    {
+      "ref": "TM3AM6",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 2,
+      "terminals": "screw",
+      "aiBits": 12,
+      "aqBits": 12,
+      "signalType": "mixed analog; exact full ranges pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AM6/"
+    },
+    {
+      "ref": "TM3AM6G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 2,
+      "terminals": "spring",
+      "aiBits": 12,
+      "aqBits": 12,
+      "signalType": "mixed analog; exact full ranges pending",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3AM6G/"
+    },
+    {
+      "ref": "TM3TM3",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 1,
+      "terminals": "screw",
+      "aiBits": 16,
+      "aqBits": 12,
+      "temperatureChannels": 2,
+      "signalType": "AI voltage/current/TC/Pt/Ni; AQ voltage/current",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TM3/"
+    },
+    {
+      "ref": "TM3TM3G",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon TM3",
+      "category": "modul-plc",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 1,
+      "terminals": "spring",
+      "aiBits": 16,
+      "aqBits": 12,
+      "temperatureChannels": 2,
+      "signalType": "AI voltage/current/TC/Pt/Ni; AQ voltage/current",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=EIO0000003345&p_File_name=TM3-Programming-Guide-BASIC-EN-EIO0000003345-05.pdf#page=15",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/TM3TM3G/"
+    }
+  ]
+}
