@@ -119,7 +119,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 50°C (32° ~ 122°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -214,7 +214,8 @@
         "url": "https://www.weintek.com/Product/Model/cMT3072XHT-(L)",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.weintek.com/Product/Model/cMT3072XHT-(L)"
+      "productUrl": "https://www.weintek.com/Product/Model/cMT3072XHT-(L)",
+      "variant": "Low-temperature high-brightness model"
     },
     {
       "ref": "cMT3102X (R)",
@@ -245,7 +246,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 50°C (32° ~ 122°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "Yes",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -256,7 +257,8 @@
         "url": "https://www.weintek.com/Product/Model/cMT3102X-(R)",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.weintek.com/Product/Model/cMT3102X-(R)"
+      "productUrl": "https://www.weintek.com/Product/Model/cMT3102X-(R)",
+      "rfid": "ISO/IEC 14443 Type A/B, 13.56 MHz"
     },
     {
       "ref": "cMT2102X",
@@ -287,7 +289,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -497,7 +499,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -665,7 +667,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 50°C (32° ~ 122°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "Yes",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -707,7 +709,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "Yes",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -749,7 +751,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "Yes",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -917,7 +919,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 50°C (32° ~ 122°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "EasyBuilder Pro",
       "modeNote": null,
@@ -1096,7 +1098,8 @@
         "url": "https://www.weintek.com/Product/Model/cMT3106XM",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.weintek.com/Product/Model/cMT3106XM"
+      "productUrl": "https://www.weintek.com/Product/Model/cMT3106XM",
+      "inputNote": "See manufacturer cable/input conditions."
     },
     {
       "ref": "cMT3108XP (iV)",
@@ -1127,7 +1130,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "cMT Viewer panel",
       "modeNote": "cMT Viewer client panel; verify project architecture.",
@@ -1295,7 +1298,7 @@
       "frontIP": "IP66",
       "mount": "Panel mount, VESA mount 75 x 75 mm",
       "operatingTemperature": "0° ~ 55°C (32° ~ 131°F)",
-      "wifi": "【1†M02 WiFi Expansion Module (Optional)】",
+      "wifi": "M02 WiFi Expansion Module (Optional)",
       "canBus": "N/A",
       "software": "HTML5 Web Panel",
       "modeNote": "Web browser panel; not assumed equivalent to full programmable HMI.",
