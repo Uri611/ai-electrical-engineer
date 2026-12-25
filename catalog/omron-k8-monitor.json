@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "scope": "K8AK/K8DS monitoring relays, not overcurrent interrupting devices.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. No safety design certification."
+  ],
+  "products": [
+    {
+      "ref": "K8AK-PH1",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PH1",
+      "supply": "200–480VAC",
+      "connection": "3-phase 3-wire",
+      "output": "DPDT",
+      "widthMm": 22.5,
+      "functions": "phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-ph",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-ph"
+    },
+    {
+      "ref": "K8DS-PH1",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8DS-PH1",
+      "supply": "200–480VAC",
+      "connection": "3-phase 3-wire",
+      "output": "SPDT",
+      "widthMm": 17.5,
+      "functions": "phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ds-ph",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ds-ph"
+    },
+    {
+      "ref": "K8AK-PM1",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PM1",
+      "supply": "115–240VAC",
+      "connection": "3-/4-wire",
+      "output": "2xSPDT",
+      "widthMm": 22.5,
+      "functions": "over/undervoltage + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-pm",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-pm"
+    },
+    {
+      "ref": "K8AK-PM2",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PM2",
+      "supply": "220–480VAC",
+      "connection": "3-/4-wire",
+      "output": "2xSPDT",
+      "widthMm": 22.5,
+      "functions": "over/undervoltage + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-pm",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-pm"
+    },
+    {
+      "ref": "K8AK-PA1",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PA1",
+      "supply": "115–240VAC",
+      "connection": "3-/4-wire",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "functions": "phase asymmetry/loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-pa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-pa"
+    },
+    {
+      "ref": "K8AK-PA2",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PA2",
+      "supply": "220–480VAC",
+      "connection": "3-/4-wire",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "functions": "phase asymmetry/loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-pa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-pa"
+    },
+    {
+      "ref": "K8DS-PA2",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8DS-PA2",
+      "supply": "380–480VAC",
+      "connection": "3-wire",
+      "output": "SPDT",
+      "widthMm": 17.5,
+      "functions": "phase asymmetry/loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ds-pa",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ds-pa"
+    },
+    {
+      "ref": "K8DS-PU1",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8DS-PU1",
+      "supply": "200–240VAC",
+      "connection": "3-wire",
+      "output": "SPDT",
+      "widthMm": 17.5,
+      "functions": "undervoltage + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ds-pu",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ds-pu"
+    },
+    {
+      "ref": "K8DS-PU2",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8DS-PU2",
+      "supply": "380–480VAC",
+      "connection": "3-wire",
+      "output": "SPDT",
+      "widthMm": 17.5,
+      "functions": "undervoltage + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ds-pu",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ds-pu"
+    },
+    {
+      "ref": "K8DS-PZ2",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8DS-PZ2",
+      "supply": "380–480VAC",
+      "connection": "3-wire",
+      "output": "SPDT",
+      "widthMm": 17.5,
+      "functions": "over/undervoltage + asymmetry + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ds-pz",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ds-pz"
+    },
+    {
+      "ref": "K8AK-PT1 100-240VAC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-PT1 100-240VAC",
+      "supply": "100–240VAC",
+      "connection": "3-wire motor",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "functions": "thermistor temperature + phase loss/sequence",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-ts-pt",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-ts-pt"
+    },
+    {
+      "ref": "K8AK-TS1 100-240VAC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-TS1 100-240VAC",
+      "supply": "100–240VAC",
+      "connection": null,
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "functions": "thermistor temperature",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-ts-pt",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-ts-pt"
+    },
+    {
+      "ref": "K8AK-TS1 24VAC/DC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-TS1 24VAC/DC",
+      "supply": "24VAC/DC",
+      "connection": null,
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "functions": "thermistor temperature",
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-ts-pt",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-ts-pt"
+    },
+    {
+      "ref": "K8AK-AS1 24VAC/DC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-AS1 24VAC/DC",
+      "supply": "24VAC/DC",
+      "signalType": "2–20/10–100/50–500 mA AC/DC",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-as",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-as"
+    },
+    {
+      "ref": "K8AK-AS2 100-240VAC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-AS2 100-240VAC",
+      "supply": "100–240VAC",
+      "signalType": "0.1–1/0.5–5/0.8–8 A AC/DC",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-as",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-as"
+    },
+    {
+      "ref": "K8AK-AS2 24VAC/DC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-AS2 24VAC/DC",
+      "supply": "24VAC/DC",
+      "signalType": "0.1–1/0.5–5/0.8–8 A AC/DC",
+      "output": "SPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-as",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-as"
+    },
+    {
+      "ref": "K8AK-AW2 24VAC/DC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-AW2 24VAC/DC",
+      "supply": "24VAC/DC",
+      "signalType": "0.1–8 A AC/DC",
+      "output": "2xSPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-aw",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-aw"
+    },
+    {
+      "ref": "K8AK-VW2 24VAC/DC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-VW2 24VAC/DC",
+      "supply": "24VAC/DC",
+      "signalType": "1–150 V AC/DC",
+      "output": "2xSPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-vw",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-vw"
+    },
+    {
+      "ref": "K8AK-VW3 100-240VAC",
+      "manufacturer": "Omron",
+      "family": "K8AK/K8DS",
+      "category": "rele-monitoratge",
+      "model": "K8AK-VW3 100-240VAC",
+      "supply": "100–240VAC",
+      "signalType": "20–200/30–300/60–600 V AC/DC",
+      "output": "2xSPDT",
+      "widthMm": 22.5,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/k8ak-vw",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/k8ak-vw"
+    }
+  ]
+}
