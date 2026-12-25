@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "scope": "TeSys Deca GV2ME, GV2P, GV3P motor circuit breakers.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+  ],
+  "products": [
+    {
+      "ref": "GV2ME01",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 0.1,
+      "maxA": 0.16,
+      "ratedA": 0.16,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME01/"
+    },
+    {
+      "ref": "GV2P01",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 0.1,
+      "maxA": 0.16,
+      "ratedA": 0.16,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P01/"
+    },
+    {
+      "ref": "GV2ME02",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 0.16,
+      "maxA": 0.25,
+      "ratedA": 0.25,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME02/"
+    },
+    {
+      "ref": "GV2P02",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 0.16,
+      "maxA": 0.25,
+      "ratedA": 0.25,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P02/"
+    },
+    {
+      "ref": "GV2ME03",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 0.25,
+      "maxA": 0.4,
+      "ratedA": 0.4,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME03/"
+    },
+    {
+      "ref": "GV2P03",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 0.25,
+      "maxA": 0.4,
+      "ratedA": 0.4,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P03/"
+    },
+    {
+      "ref": "GV2ME04",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 0.4,
+      "maxA": 0.63,
+      "ratedA": 0.63,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME04/"
+    },
+    {
+      "ref": "GV2P04",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 0.4,
+      "maxA": 0.63,
+      "ratedA": 0.63,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P04/"
+    },
+    {
+      "ref": "GV2ME05",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 0.63,
+      "maxA": 1,
+      "ratedA": 1,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME05/"
+    },
+    {
+      "ref": "GV2P05",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 0.63,
+      "maxA": 1,
+      "ratedA": 1,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P05/"
+    },
+    {
+      "ref": "GV2ME06",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 1,
+      "maxA": 1.6,
+      "ratedA": 1.6,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME06/"
+    },
+    {
+      "ref": "GV2P06",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 1,
+      "maxA": 1.6,
+      "ratedA": 1.6,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P06/"
+    },
+    {
+      "ref": "GV2ME07",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 1.6,
+      "maxA": 2.5,
+      "ratedA": 2.5,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME07/"
+    },
+    {
+      "ref": "GV2P07",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 1.6,
+      "maxA": 2.5,
+      "ratedA": 2.5,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P07/"
+    },
+    {
+      "ref": "GV2ME08",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 2.5,
+      "maxA": 4,
+      "ratedA": 4,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME08/"
+    },
+    {
+      "ref": "GV2P08",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 2.5,
+      "maxA": 4,
+      "ratedA": 4,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P08/"
+    },
+    {
+      "ref": "GV2ME10",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 4,
+      "maxA": 6.3,
+      "ratedA": 6.3,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME10/"
+    },
+    {
+      "ref": "GV2P10",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 4,
+      "maxA": 6.3,
+      "ratedA": 6.3,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P10/"
+    },
+    {
+      "ref": "GV2ME14",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 6,
+      "maxA": 10,
+      "ratedA": 10,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME14/"
+    },
+    {
+      "ref": "GV2P14",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 6,
+      "maxA": 10,
+      "ratedA": 10,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P14/"
+    },
+    {
+      "ref": "GV2ME16",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 9,
+      "maxA": 14,
+      "ratedA": 14,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME16/"
+    },
+    {
+      "ref": "GV2P16",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 9,
+      "maxA": 14,
+      "ratedA": 14,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P16/"
+    },
+    {
+      "ref": "GV2ME20",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 13,
+      "maxA": 18,
+      "ratedA": 18,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME20/"
+    },
+    {
+      "ref": "GV2P20",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 13,
+      "maxA": 18,
+      "ratedA": 18,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P20/"
+    },
+    {
+      "ref": "GV2ME21",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 17,
+      "maxA": 23,
+      "ratedA": 23,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME21/"
+    },
+    {
+      "ref": "GV2P21",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 17,
+      "maxA": 23,
+      "ratedA": 23,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P21/"
+    },
+    {
+      "ref": "GV2ME22",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 20,
+      "maxA": 25,
+      "ratedA": 25,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME22/"
+    },
+    {
+      "ref": "GV2P22",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 20,
+      "maxA": 25,
+      "ratedA": 25,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P22/"
+    },
+    {
+      "ref": "GV2ME32",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2ME",
+      "category": "guardamotor",
+      "minA": 24,
+      "maxA": 32,
+      "ratedA": 32,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "pushbutton",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2ME32/"
+    },
+    {
+      "ref": "GV2P32",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2P",
+      "category": "guardamotor",
+      "minA": 24,
+      "maxA": 32,
+      "ratedA": 32,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2P32/"
+    },
+    {
+      "ref": "GV3P13",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 9,
+      "maxA": 13,
+      "ratedA": 13,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P13/"
+    },
+    {
+      "ref": "GV3P18",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 12,
+      "maxA": 18,
+      "ratedA": 18,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P18/"
+    },
+    {
+      "ref": "GV3P25",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 17,
+      "maxA": 25,
+      "ratedA": 25,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P25/"
+    },
+    {
+      "ref": "GV3P32",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 23,
+      "maxA": 32,
+      "ratedA": 32,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P32/"
+    },
+    {
+      "ref": "GV3P40",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 30,
+      "maxA": 40,
+      "ratedA": 40,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P40/"
+    },
+    {
+      "ref": "GV3P50",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 37,
+      "maxA": 50,
+      "ratedA": 50,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P50/"
+    },
+    {
+      "ref": "GV3P65",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 48,
+      "maxA": 65,
+      "ratedA": 65,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P65/"
+    },
+    {
+      "ref": "GV3P73",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 62,
+      "maxA": 73,
+      "ratedA": 73,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P73/"
+    },
+    {
+      "ref": "GV3P80",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3P",
+      "category": "guardamotor",
+      "minA": 70,
+      "maxA": 80,
+      "ratedA": 80,
+      "poles": 3,
+      "technology": "thermal-magnetic",
+      "handle": "rotary",
+      "terminals": "EverLink",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3P80/"
+    }
+  ]
+}
