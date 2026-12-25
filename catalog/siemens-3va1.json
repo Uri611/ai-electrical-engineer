@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "scope": "SENTRON 3VA1 frame 160, eight practical IEC MCCB references; shortlist only.",
+  "notes": [
+    "Manufacturer catalogue facts only. Verify prices, lifecycle, local code, safety configuration and coordination separately."
+  ],
+  "products": [
+    {
+      "ref": "3VA1140-4EF36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 40,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 28,
+      "irMaxA": 40,
+      "tripUnit": "TM240 ATAM",
+      "instantaneousRange": "5–10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1140-4EF36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1140-4EF36-0AA0"
+    },
+    {
+      "ref": "3VA1150-4EF36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 50,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 35,
+      "irMaxA": 50,
+      "tripUnit": "TM240 ATAM",
+      "instantaneousRange": "5–10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1150-4EF36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1150-4EF36-0AA0"
+    },
+    {
+      "ref": "3VA1163-4EF36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 63,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 44.1,
+      "irMaxA": 63,
+      "tripUnit": "TM240 ATAM",
+      "instantaneousRange": "5–10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1163-4EF36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1163-4EF36-0AA0"
+    },
+    {
+      "ref": "3VA1112-4EF36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 125,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": null,
+      "irMaxA": 125,
+      "tripUnit": "TM240 ATAM",
+      "instantaneousRange": "5–10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": "87/88 A discrepancy in manufacturer detail/description; verify exact setting range.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://support.industry.siemens.com/teddatasheet/?caller=SIOS&format=pdf&language=en&mlfbs=3VA1112-4EF36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1112-4EF36-0AA0"
+    },
+    {
+      "ref": "3VA1116-4EF36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 160,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 112,
+      "irMaxA": 160,
+      "tripUnit": "TM240 ATAM",
+      "instantaneousRange": "5–10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1116-4EF36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1116-4EF36-0AA0"
+    },
+    {
+      "ref": "3VA1132-4EE36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 32,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 22,
+      "irMaxA": 32,
+      "tripUnit": "TM220 ATFM",
+      "instantaneousRange": "10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1132-4EE36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1132-4EE36-0AA0"
+    },
+    {
+      "ref": "3VA1163-4EE36-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 63,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 44.1,
+      "irMaxA": 63,
+      "tripUnit": "TM220 ATFM",
+      "instantaneousRange": "10×In",
+      "terminalType": "terminal connection",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1163-4EE36-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1163-4EE36-0AA0"
+    },
+    {
+      "ref": "3VA1120-4EE32-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 3VA1",
+      "category": "mccb",
+      "poles": 3,
+      "ratedA": 20,
+      "frameRatedA": 160,
+      "breakingCapacity415VacIcuKA": 36,
+      "irMinA": 14,
+      "irMaxA": 20,
+      "tripUnit": "TM220 ATFM",
+      "instantaneousRange": "16×In",
+      "terminalType": "busbar nut keeper",
+      "minIrNote": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1120-4EE32-0AA0",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/3VA1120-4EE32-0AA0"
+    }
+  ]
+}
