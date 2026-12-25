@@ -1,0 +1,3411 @@
+{
+  "schemaVersion": 1,
+  "scope": "SENTRON 5SY6, 6 kA, curves B/C.",
+  "notes": [
+    "1P 15 A curve C excluded because published table repeats reference already used for 1.6 A; independently confirm.",
+    "No prices or lifecycle inferred. Catalogue data only, no selection certification."
+  ],
+  "products": [
+    {
+      "ref": "5SY6106-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6106-6"
+    },
+    {
+      "ref": "5SY6110-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6110-6"
+    },
+    {
+      "ref": "5SY6113-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6113-6"
+    },
+    {
+      "ref": "5SY6116-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6116-6"
+    },
+    {
+      "ref": "5SY6120-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6120-6"
+    },
+    {
+      "ref": "5SY6125-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6125-6"
+    },
+    {
+      "ref": "5SY6132-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6132-6"
+    },
+    {
+      "ref": "5SY6140-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6140-6"
+    },
+    {
+      "ref": "5SY6150-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6150-6"
+    },
+    {
+      "ref": "5SY6163-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6163-6"
+    },
+    {
+      "ref": "5SY6102-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6102-6"
+    },
+    {
+      "ref": "5SY6104-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "B",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6104-6"
+    },
+    {
+      "ref": "5SY6114-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6114-7"
+    },
+    {
+      "ref": "5SY6105-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6105-7"
+    },
+    {
+      "ref": "5SY6101-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6101-7"
+    },
+    {
+      "ref": "5SY6115-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6115-7"
+    },
+    {
+      "ref": "5SY6102-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6102-7"
+    },
+    {
+      "ref": "5SY6103-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6103-7"
+    },
+    {
+      "ref": "5SY6104-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6104-7"
+    },
+    {
+      "ref": "5SY6106-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6106-7"
+    },
+    {
+      "ref": "5SY6108-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6108-7"
+    },
+    {
+      "ref": "5SY6110-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6110-7"
+    },
+    {
+      "ref": "5SY6113-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6113-7"
+    },
+    {
+      "ref": "5SY6116-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6116-7"
+    },
+    {
+      "ref": "5SY6120-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6120-7"
+    },
+    {
+      "ref": "5SY6125-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6125-7"
+    },
+    {
+      "ref": "5SY6132-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6132-7"
+    },
+    {
+      "ref": "5SY6140-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6140-7"
+    },
+    {
+      "ref": "5SY6150-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6150-7"
+    },
+    {
+      "ref": "5SY6163-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6163-7"
+    },
+    {
+      "ref": "5SY6111-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6111-7"
+    },
+    {
+      "ref": "5SY6130-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P",
+      "voltageVac": "230/400",
+      "modules": 1,
+      "curve": "C",
+      "ratedA": 30,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6130-7"
+    },
+    {
+      "ref": "5SY6506-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6506-6"
+    },
+    {
+      "ref": "5SY6510-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6510-6"
+    },
+    {
+      "ref": "5SY6513-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6513-6"
+    },
+    {
+      "ref": "5SY6516-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6516-6"
+    },
+    {
+      "ref": "5SY6520-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6520-6"
+    },
+    {
+      "ref": "5SY6525-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6525-6"
+    },
+    {
+      "ref": "5SY6532-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6532-6"
+    },
+    {
+      "ref": "5SY6540-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6540-6"
+    },
+    {
+      "ref": "5SY6550-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6550-6"
+    },
+    {
+      "ref": "5SY6563-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6563-6"
+    },
+    {
+      "ref": "5SY6514-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6514-7"
+    },
+    {
+      "ref": "5SY6505-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6505-7"
+    },
+    {
+      "ref": "5SY6501-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6501-7"
+    },
+    {
+      "ref": "5SY6515-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6515-7"
+    },
+    {
+      "ref": "5SY6502-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6502-7"
+    },
+    {
+      "ref": "5SY6503-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6503-7"
+    },
+    {
+      "ref": "5SY6504-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6504-7"
+    },
+    {
+      "ref": "5SY6506-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6506-7"
+    },
+    {
+      "ref": "5SY6508-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6508-7"
+    },
+    {
+      "ref": "5SY6510-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6510-7"
+    },
+    {
+      "ref": "5SY6513-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6513-7"
+    },
+    {
+      "ref": "5SY6516-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6516-7"
+    },
+    {
+      "ref": "5SY6520-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6520-7"
+    },
+    {
+      "ref": "5SY6525-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6525-7"
+    },
+    {
+      "ref": "5SY6532-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6532-7"
+    },
+    {
+      "ref": "5SY6540-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6540-7"
+    },
+    {
+      "ref": "5SY6550-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6550-7"
+    },
+    {
+      "ref": "5SY6563-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6563-7"
+    },
+    {
+      "ref": "5SY6518-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "1P+N",
+      "voltageVac": "230",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 15,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6518-7"
+    },
+    {
+      "ref": "5SY6206-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6206-6"
+    },
+    {
+      "ref": "5SY6210-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6210-6"
+    },
+    {
+      "ref": "5SY6213-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6213-6"
+    },
+    {
+      "ref": "5SY6216-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6216-6"
+    },
+    {
+      "ref": "5SY6220-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6220-6"
+    },
+    {
+      "ref": "5SY6225-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6225-6"
+    },
+    {
+      "ref": "5SY6232-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6232-6"
+    },
+    {
+      "ref": "5SY6240-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6240-6"
+    },
+    {
+      "ref": "5SY6250-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6250-6"
+    },
+    {
+      "ref": "5SY6263-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6263-6"
+    },
+    {
+      "ref": "5SY6214-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6214-7"
+    },
+    {
+      "ref": "5SY6205-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6205-7"
+    },
+    {
+      "ref": "5SY6201-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6201-7"
+    },
+    {
+      "ref": "5SY6215-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6215-7"
+    },
+    {
+      "ref": "5SY6202-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6202-7"
+    },
+    {
+      "ref": "5SY6203-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6203-7"
+    },
+    {
+      "ref": "5SY6204-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6204-7"
+    },
+    {
+      "ref": "5SY6206-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6206-7"
+    },
+    {
+      "ref": "5SY6208-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6208-7"
+    },
+    {
+      "ref": "5SY6210-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6210-7"
+    },
+    {
+      "ref": "5SY6213-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6213-7"
+    },
+    {
+      "ref": "5SY6216-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6216-7"
+    },
+    {
+      "ref": "5SY6220-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6220-7"
+    },
+    {
+      "ref": "5SY6225-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6225-7"
+    },
+    {
+      "ref": "5SY6232-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6232-7"
+    },
+    {
+      "ref": "5SY6240-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6240-7"
+    },
+    {
+      "ref": "5SY6250-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6250-7"
+    },
+    {
+      "ref": "5SY6263-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6263-7"
+    },
+    {
+      "ref": "5SY6211-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6211-7"
+    },
+    {
+      "ref": "5SY6218-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 15,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6218-7"
+    },
+    {
+      "ref": "5SY6230-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "2P",
+      "voltageVac": "400",
+      "modules": 2,
+      "curve": "C",
+      "ratedA": 30,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6230-7"
+    },
+    {
+      "ref": "5SY6306-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6306-6"
+    },
+    {
+      "ref": "5SY6310-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6310-6"
+    },
+    {
+      "ref": "5SY6313-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6313-6"
+    },
+    {
+      "ref": "5SY6316-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6316-6"
+    },
+    {
+      "ref": "5SY6320-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6320-6"
+    },
+    {
+      "ref": "5SY6325-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6325-6"
+    },
+    {
+      "ref": "5SY6332-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6332-6"
+    },
+    {
+      "ref": "5SY6340-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6340-6"
+    },
+    {
+      "ref": "5SY6350-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6350-6"
+    },
+    {
+      "ref": "5SY6363-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6363-6"
+    },
+    {
+      "ref": "5SY6314-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6314-7"
+    },
+    {
+      "ref": "5SY6305-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6305-7"
+    },
+    {
+      "ref": "5SY6301-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6301-7"
+    },
+    {
+      "ref": "5SY6315-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6315-7"
+    },
+    {
+      "ref": "5SY6302-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6302-7"
+    },
+    {
+      "ref": "5SY6303-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6303-7"
+    },
+    {
+      "ref": "5SY6304-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6304-7"
+    },
+    {
+      "ref": "5SY6306-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6306-7"
+    },
+    {
+      "ref": "5SY6308-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6308-7"
+    },
+    {
+      "ref": "5SY6310-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6310-7"
+    },
+    {
+      "ref": "5SY6313-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6313-7"
+    },
+    {
+      "ref": "5SY6316-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6316-7"
+    },
+    {
+      "ref": "5SY6320-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6320-7"
+    },
+    {
+      "ref": "5SY6325-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6325-7"
+    },
+    {
+      "ref": "5SY6332-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6332-7"
+    },
+    {
+      "ref": "5SY6340-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6340-7"
+    },
+    {
+      "ref": "5SY6350-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6350-7"
+    },
+    {
+      "ref": "5SY6363-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6363-7"
+    },
+    {
+      "ref": "5SY6311-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6311-7"
+    },
+    {
+      "ref": "5SY6318-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 15,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6318-7"
+    },
+    {
+      "ref": "5SY6330-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P",
+      "voltageVac": "400",
+      "modules": 3,
+      "curve": "C",
+      "ratedA": 30,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=28",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6330-7"
+    },
+    {
+      "ref": "5SY6606-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6606-6"
+    },
+    {
+      "ref": "5SY6610-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6610-6"
+    },
+    {
+      "ref": "5SY6613-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6613-6"
+    },
+    {
+      "ref": "5SY6616-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6616-6"
+    },
+    {
+      "ref": "5SY6620-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6620-6"
+    },
+    {
+      "ref": "5SY6625-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6625-6"
+    },
+    {
+      "ref": "5SY6632-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6632-6"
+    },
+    {
+      "ref": "5SY6640-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6640-6"
+    },
+    {
+      "ref": "5SY6650-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6650-6"
+    },
+    {
+      "ref": "5SY6663-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6663-6"
+    },
+    {
+      "ref": "5SY6614-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6614-7"
+    },
+    {
+      "ref": "5SY6605-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6605-7"
+    },
+    {
+      "ref": "5SY6601-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6601-7"
+    },
+    {
+      "ref": "5SY6615-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6615-7"
+    },
+    {
+      "ref": "5SY6602-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6602-7"
+    },
+    {
+      "ref": "5SY6603-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6603-7"
+    },
+    {
+      "ref": "5SY6604-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6604-7"
+    },
+    {
+      "ref": "5SY6606-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6606-7"
+    },
+    {
+      "ref": "5SY6608-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6608-7"
+    },
+    {
+      "ref": "5SY6610-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6610-7"
+    },
+    {
+      "ref": "5SY6613-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6613-7"
+    },
+    {
+      "ref": "5SY6616-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6616-7"
+    },
+    {
+      "ref": "5SY6620-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6620-7"
+    },
+    {
+      "ref": "5SY6625-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6625-7"
+    },
+    {
+      "ref": "5SY6632-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6632-7"
+    },
+    {
+      "ref": "5SY6640-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6640-7"
+    },
+    {
+      "ref": "5SY6650-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6650-7"
+    },
+    {
+      "ref": "5SY6663-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "3P+N",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6663-7"
+    },
+    {
+      "ref": "5SY6406-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6406-6"
+    },
+    {
+      "ref": "5SY6410-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6410-6"
+    },
+    {
+      "ref": "5SY6413-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6413-6"
+    },
+    {
+      "ref": "5SY6416-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6416-6"
+    },
+    {
+      "ref": "5SY6420-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6420-6"
+    },
+    {
+      "ref": "5SY6425-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6425-6"
+    },
+    {
+      "ref": "5SY6432-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6432-6"
+    },
+    {
+      "ref": "5SY6440-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6440-6"
+    },
+    {
+      "ref": "5SY6450-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6450-6"
+    },
+    {
+      "ref": "5SY6463-6",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "B",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6463-6"
+    },
+    {
+      "ref": "5SY6414-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 0.3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6414-7"
+    },
+    {
+      "ref": "5SY6405-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 0.5,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6405-7"
+    },
+    {
+      "ref": "5SY6401-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 1,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6401-7"
+    },
+    {
+      "ref": "5SY6415-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 1.6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6415-7"
+    },
+    {
+      "ref": "5SY6402-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 2,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6402-7"
+    },
+    {
+      "ref": "5SY6403-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 3,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6403-7"
+    },
+    {
+      "ref": "5SY6404-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 4,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6404-7"
+    },
+    {
+      "ref": "5SY6406-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 6,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6406-7"
+    },
+    {
+      "ref": "5SY6408-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 8,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6408-7"
+    },
+    {
+      "ref": "5SY6410-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 10,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6410-7"
+    },
+    {
+      "ref": "5SY6413-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 13,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6413-7"
+    },
+    {
+      "ref": "5SY6416-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 16,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6416-7"
+    },
+    {
+      "ref": "5SY6420-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 20,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6420-7"
+    },
+    {
+      "ref": "5SY6425-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 25,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6425-7"
+    },
+    {
+      "ref": "5SY6432-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 32,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6432-7"
+    },
+    {
+      "ref": "5SY6440-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 40,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6440-7"
+    },
+    {
+      "ref": "5SY6450-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 50,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6450-7"
+    },
+    {
+      "ref": "5SY6463-7",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SY6",
+      "category": "magnetotermic",
+      "poles": "4P",
+      "voltageVac": "400",
+      "modules": 4,
+      "curve": "C",
+      "ratedA": 63,
+      "breakingCapacityIcnKA": 6,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/638/109750638/att_1344156/v1/03_MiniatureCircuitBreakers_LV10_2025_EN_202412200158525809.pdf#page=29",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SY6463-7"
+    }
+  ]
+}
