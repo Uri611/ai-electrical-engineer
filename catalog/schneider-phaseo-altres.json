@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "scope": "Additional Modicon 24VDC ABLM, ABLS E, ABL2THP and ABL4 legacy.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+  ],
+  "products": [
+    {
+      "ref": "ABLM1A24004",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLM",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 0.42,
+      "outputW": 10,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLM1A24004/"
+    },
+    {
+      "ref": "ABLM1A24006",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLM",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 0.625,
+      "outputW": 15,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLM1A24006/"
+    },
+    {
+      "ref": "ABLM1A24012",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLM",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 1.25,
+      "outputW": 30,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLM1A24012/"
+    },
+    {
+      "ref": "ABLM1A24025",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLM",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "outputVDC": 24,
+      "outputA": 2.5,
+      "outputW": 60,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170401EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLM1A24025/"
+    },
+    {
+      "ref": "ABLS1A24030E",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS E",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "outputVDC": 24,
+      "outputA": 3.2,
+      "outputW": 76.8,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24030E/"
+    },
+    {
+      "ref": "ABLS1A24050E",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS E",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "outputVDC": 24,
+      "outputA": 5,
+      "outputW": 120,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24050E/"
+    },
+    {
+      "ref": "ABLS1A24100E",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS E",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24100E/"
+    },
+    {
+      "ref": "ABLS1A24200E",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS E",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 100,
+      "nominalACmax": 240,
+      "nominalDCmin": 140,
+      "nominalDCmax": 340,
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24200E/"
+    },
+    {
+      "ref": "ABLS1A24400E",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABLS E",
+      "category": "font",
+      "phases": 1,
+      "nominalACmin": 200,
+      "nominalACmax": 240,
+      "nominalDCmin": 280,
+      "nominalDCmax": 340,
+      "outputVDC": 24,
+      "outputA": 40,
+      "outputW": 960,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABLS1A24400E/"
+    },
+    {
+      "ref": "ABL2THP24100D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2THP",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2THP24100D/"
+    },
+    {
+      "ref": "ABL2THP24200D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2THP",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2THP24200D/"
+    },
+    {
+      "ref": "ABL2THP24400D",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon ABL2THP",
+      "category": "font",
+      "phases": 3,
+      "nominalACmin": 380,
+      "nominalACmax": 500,
+      "outputVDC": 24,
+      "outputA": 40,
+      "outputW": 960,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2170501EN",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL2THP24400D/"
+    },
+    {
+      "ref": "ABL4RSM24035",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 1,
+      "input": "100–230VAC nominal",
+      "outputVDC": 24,
+      "outputA": 3.5,
+      "outputW": 85,
+      "lifecycle": "historical; current lifecycle unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4RSM24035/"
+    },
+    {
+      "ref": "ABL4RSM24050",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 1,
+      "input": "100–230VAC nominal",
+      "outputVDC": 24,
+      "outputA": 5,
+      "outputW": 120,
+      "lifecycle": "historical; current lifecycle unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4RSM24050/"
+    },
+    {
+      "ref": "ABL4RSM24100",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 1,
+      "input": "120 or 230VAC nominal",
+      "outputVDC": 24,
+      "outputA": 10,
+      "outputW": 240,
+      "lifecycle": "discontinued per manufacturer country pages",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4RSM24100/"
+    },
+    {
+      "ref": "ABL4RSM24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 1,
+      "input": "120 or 230VAC nominal",
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "lifecycle": "historical; current lifecycle unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4RSM24200/"
+    },
+    {
+      "ref": "ABL4WSR24200",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 3,
+      "input": "400–500VAC nominal",
+      "outputVDC": 24,
+      "outputA": 20,
+      "outputW": 480,
+      "lifecycle": "discontinued per manufacturer country pages",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4WSR24200/"
+    },
+    {
+      "ref": "ABL4WSR24300",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 3,
+      "input": "400–500VAC nominal",
+      "outputVDC": 24,
+      "outputA": 30,
+      "outputW": 720,
+      "lifecycle": "historical; current lifecycle unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4WSR24300/"
+    },
+    {
+      "ref": "ABL4WSR24400",
+      "manufacturer": "Schneider Electric",
+      "family": "Phaseo ABL4 legacy",
+      "category": "font",
+      "phases": 3,
+      "input": "400–500VAC nominal",
+      "outputVDC": 24,
+      "outputA": 40,
+      "outputW": 960,
+      "lifecycle": "historical; current lifecycle unverified",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://iportal.se.com/Contents/docs/IP%2020%20DISTRIBUTED%20INPUTS_OUTPUTS%20MODICON%20STB_CATALOG.PDF#page=107",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/ABL4WSR24400/"
+    }
+  ]
+}
