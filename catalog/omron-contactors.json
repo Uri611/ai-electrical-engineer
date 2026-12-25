@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "scope": "J7KNU/J7KNA/J7KC 24 VDC contactors shortlist.",
+  "notes": [
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed. No safety design certification."
+  ],
+  "products": [
+    {
+      "ref": "J7KNU-05-01 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNU",
+      "category": "contactor",
+      "ratedA400Vac": 5,
+      "ratedKW400Vac": 2.2,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": null,
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7knu-ar",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7knu-ar"
+    },
+    {
+      "ref": "J7KNU-05-10 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNU",
+      "category": "contactor",
+      "ratedA400Vac": 5,
+      "ratedKW400Vac": 2.2,
+      "auxNO": 1,
+      "auxNC": 0,
+      "variant": null,
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7knu-ar",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7knu-ar"
+    },
+    {
+      "ref": "J7KNU-05-01R 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNU",
+      "category": "contactor",
+      "ratedA400Vac": 5,
+      "ratedKW400Vac": 2.2,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": "reversing pair; aux per contactor",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7knu-ar",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7knu-ar"
+    },
+    {
+      "ref": "J7KNA-09-01 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 9,
+      "ratedKW400Vac": 4,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": null,
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-09-01 24VS",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 9,
+      "ratedKW400Vac": 4,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": "diode",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-09-10 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 9,
+      "ratedKW400Vac": 4,
+      "auxNO": 1,
+      "auxNC": 0,
+      "variant": null,
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-09-10 24VS",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 9,
+      "ratedKW400Vac": 4,
+      "auxNO": 1,
+      "auxNC": 0,
+      "variant": "diode",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-09-01R 24VS",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 9,
+      "ratedKW400Vac": 4,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": "reversing pair; aux per contactor; diode",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-12-01 24VS",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 12,
+      "ratedKW400Vac": 5.5,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": "diode",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-12-10 24D",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 12,
+      "ratedKW400Vac": 5.5,
+      "auxNO": 1,
+      "auxNC": 0,
+      "variant": null,
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KNA-12-10 24VS",
+      "manufacturer": "Omron",
+      "family": "J7KNA",
+      "category": "contactor",
+      "ratedA400Vac": 12,
+      "ratedKW400Vac": 5.5,
+      "auxNO": 1,
+      "auxNC": 0,
+      "variant": "diode",
+      "terminals": "screw",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/j7kna",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7kna"
+    },
+    {
+      "ref": "J7KC-12-01 DC24",
+      "manufacturer": "Omron",
+      "family": "J7KC",
+      "category": "contactor",
+      "ratedA400Vac": 12,
+      "ratedKW400Vac": 5.5,
+      "auxNO": 0,
+      "auxNC": 1,
+      "variant": null,
+      "terminals": "push-in",
+      "coilType": "24VDC",
+      "poles": 3,
+      "utilization": "AC-3",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://industrial.omron.eu/en/products/J7KC-12-01-24VDC",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/J7KC-12-01-24VDC"
+    }
+  ]
+}
