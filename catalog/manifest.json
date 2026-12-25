@@ -74,7 +74,39 @@
     {
       "path": "siemens-et200sp-interface.json",
       "count": 19
+    },
+    {
+      "path": "siemens-s71500-io.json",
+      "count": 38
+    },
+    {
+      "path": "siemens-3sk.json",
+      "count": 26
+    },
+    {
+      "path": "siemens-5sv3.json",
+      "count": 104
+    },
+    {
+      "path": "siemens-5sv-ac-f.json",
+      "count": 71
+    },
+    {
+      "path": "siemens-3va1.json",
+      "count": 8
+    },
+    {
+      "path": "siemens-3ld2.json",
+      "count": 57
+    },
+    {
+      "path": "siemens-3rq.json",
+      "count": 34
+    },
+    {
+      "path": "siemens-3sk-3rq1-extra.json",
+      "count": 16
     }
   ],
-  "total": 1220
+  "total": 1574
 }
