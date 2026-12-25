@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "scope": "ComPact NSX NA fixed devices, legacy catalogue shortlist.",
+  "notes": [
+    "Manufacturer documented references; verify local lifecycle, prices, compatibility and project-specific safety separately."
+  ],
+  "products": [
+    {
+      "ref": "LV429619",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX100NA",
+      "ratedA": 100,
+      "poles": 2,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV429619/"
+    },
+    {
+      "ref": "LV429629",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX100NA",
+      "ratedA": 100,
+      "poles": 3,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV429629/"
+    },
+    {
+      "ref": "LV429639",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX100NA",
+      "ratedA": 100,
+      "poles": 4,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV429639/"
+    },
+    {
+      "ref": "LV430619",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX160NA",
+      "ratedA": 160,
+      "poles": 2,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV430619/"
+    },
+    {
+      "ref": "LV430629",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX160NA",
+      "ratedA": 160,
+      "poles": 3,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV430629/"
+    },
+    {
+      "ref": "LV430639",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX160NA",
+      "ratedA": 160,
+      "poles": 4,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV430639/"
+    },
+    {
+      "ref": "LV431619",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX250NA",
+      "ratedA": 250,
+      "poles": 2,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV431619/"
+    },
+    {
+      "ref": "LV431629",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX250NA",
+      "ratedA": 250,
+      "poles": 3,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV431629/"
+    },
+    {
+      "ref": "LV431639",
+      "manufacturer": "Schneider Electric",
+      "family": "ComPact NSX NA",
+      "category": "seccionador",
+      "model": "NSX250NA",
+      "ratedA": 250,
+      "poles": 4,
+      "lifecycle": "historical catalogue; current lifecycle unverified",
+      "mount": "fixed",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=NSX&p_File_Ext=.PDF#page=14",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://www.se.com/es/es/product/LV431639/"
+    }
+  ]
+}
