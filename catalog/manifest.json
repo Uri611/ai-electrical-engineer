@@ -3,7 +3,8 @@
   "manufacturers": [
     "Siemens",
     "Schneider Electric",
-    "Omron"
+    "Omron",
+    "Weintek"
   ],
   "updated": "2026-12-25",
   "files": [
@@ -242,7 +243,15 @@
     {
       "path": "omron-e5cc.json",
       "count": 31
+    },
+    {
+      "path": "weintek-current-hmi.json",
+      "count": 34
+    },
+    {
+      "path": "weintek-legacy-hmi.json",
+      "count": 18
     }
   ],
-  "total": 2774
+  "total": 2826
 }
