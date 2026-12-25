@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "scope": "ET 200SP practical distributed I/O shortlist, standard and specialist.",
+  "notes": [
+    "Lifecycle, prices and compatibility with the actual base unit and wiring require further confirmation."
+  ],
+  "products": [
+    {
+      "ref": "6ES7131-6BH01-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI16 24V ST",
+      "di": 16,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BH01-0BA0"
+    },
+    {
+      "ref": "6ES7131-6BF01-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 24V ST",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BF01-0BA0"
+    },
+    {
+      "ref": "6ES7131-6BF00-0CA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 24V HF",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BF00-0CA0"
+    },
+    {
+      "ref": "6ES7131-6BF00-0DA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 24V HS",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BF00-0DA0"
+    },
+    {
+      "ref": "6ES7131-6BF01-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 24V BA",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BF01-0AA0"
+    },
+    {
+      "ref": "6ES7131-6BF61-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 24V source/NPN BA",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6BF61-0AA0"
+    },
+    {
+      "ref": "6ES7131-6TF00-0CA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 NAMUR HF",
+      "di": 8,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7131-6TF00-0CA0"
+    },
+    {
+      "ref": "6ES7132-6BH01-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ16 24V 0.5A ST",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BH01-0BA0"
+    },
+    {
+      "ref": "6ES7132-6BH00-0CA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ16 24V 0.5A HF",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BH00-0CA0"
+    },
+    {
+      "ref": "6ES7132-6BH00-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ16 24V 0.5A BA",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BH00-0AA0"
+    },
+    {
+      "ref": "6ES7132-6BH60-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ16 24V 0.5A sinking BA",
+      "di": 0,
+      "dq": 16,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-ww/products-services/10147550",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BH60-0AA0"
+    },
+    {
+      "ref": "6ES7132-6BF01-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ8 24V 0.5A ST",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BF01-0BA0"
+    },
+    {
+      "ref": "6ES7132-6BF01-0CA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ8 24V 0.5A HF",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BF01-0CA0"
+    },
+    {
+      "ref": "6ES7132-6BF01-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ8 24V 0.5A BA",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BF01-0AA0"
+    },
+    {
+      "ref": "6ES7132-6BF61-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ8 24V 0.5A sinking BA",
+      "di": 0,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BF61-0AA0"
+    },
+    {
+      "ref": "6ES7132-6BD21-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ4 24V 2A ST",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BD21-0BA0"
+    },
+    {
+      "ref": "6ES7132-6BD21-0CA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ4 24V 2A HF",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BD21-0CA0"
+    },
+    {
+      "ref": "6ES7132-6BD20-0DA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DQ4 24V 2A HS",
+      "di": 0,
+      "dq": 4,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7132-6BD20-0DA0"
+    },
+    {
+      "ref": "6ES7133-6BH00-0BA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "DI8 + DQ8 24V 0.5A ST",
+      "di": 8,
+      "dq": 8,
+      "aiGeneric": 0,
+      "aq": 0,
+      "baseUnitTypes": [
+        "A0"
+      ],
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=24",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7133-6BH00-0BA0"
+    },
+    {
+      "ref": "6ES7134-6FF00-0AA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI8 voltage BA",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6FF00-0AA1"
+    },
+    {
+      "ref": "6ES7134-6FB00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI2 voltage ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6FB00-0BA1"
+    },
+    {
+      "ref": "6ES7134-6HD01-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI4 voltage/current 2-wire ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6HD01-0BA1"
+    },
+    {
+      "ref": "6ES7134-6HB00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI2 V/I 2-/4-wire HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6HB00-0CA1"
+    },
+    {
+      "ref": "6ES7134-6HB00-0DA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI2 V/I 2-/4-wire HS",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6HB00-0DA1"
+    },
+    {
+      "ref": "6ES7134-6GF00-0AA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI8 current 2-/4-wire BA",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 8,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6GF00-0AA1"
+    },
+    {
+      "ref": "6ES7134-6GB00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI2 current 2-/4-wire ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 2,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6GB00-0BA1"
+    },
+    {
+      "ref": "6ES7134-6GD01-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI4 current 2-/4-wire ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6GD01-0BA1"
+    },
+    {
+      "ref": "6ES7134-6JF00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI8 RTD/TC HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 8,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6JF00-0CA1"
+    },
+    {
+      "ref": "6ES7134-6JD00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI4 RTD/TC HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6JD00-0CA1"
+    },
+    {
+      "ref": "6ES7134-6JD00-0DA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI4 TC HS",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 0,
+      "temperatureChannels": 4,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6JD00-0DA1"
+    },
+    {
+      "ref": "6ES7134-6TD00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AI4 4–20mA HART HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 4,
+      "aq": 0,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7134-6TD00-0CA1"
+    },
+    {
+      "ref": "6ES7135-6FB00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ2 voltage ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6FB00-0BA1"
+    },
+    {
+      "ref": "6ES7135-6GB00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ2 current ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6GB00-0BA1"
+    },
+    {
+      "ref": "6ES7135-6HD00-0BA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ4 V/I ST",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6HD00-0BA1"
+    },
+    {
+      "ref": "6ES7135-6TD00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ4 I HART HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 4,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6TD00-0CA1"
+    },
+    {
+      "ref": "6ES7135-6HB00-0CA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ2 V/I HF",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6HB00-0CA1"
+    },
+    {
+      "ref": "6ES7135-6HB00-0DA1",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC ET 200SP",
+      "category": "modul-distribuit",
+      "model": "AQ2 V/I HS",
+      "di": 0,
+      "dq": 0,
+      "aiGeneric": 0,
+      "aq": 2,
+      "temperatureChannels": 0,
+      "baseUnitTypes": [
+        "A0",
+        "A1"
+      ],
+      "baseUnitNote": "Check application-specific base unit/temperature compensation and wiring.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/864/73021864/att_920663/v6/et200sp_product_information_en-US_en-US.pdf#page=25",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7135-6HB00-0DA1"
+    }
+  ]
+}
