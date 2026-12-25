@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "scope": "G2 safety and communication/accessory references, separate from generic I/O.",
+  "notes": [
+    "TC/RTD separate from generic AI; bus and field currents are not interchangeable. No safety configuration or compatibility assumed. G1 bus current not yet verified. No price inferred."
+  ],
+  "products": [
+    {
+      "ref": "6ES7226-6ME50-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G2",
+      "category": "modul-seguretat",
+      "model": "F-SM1226",
+      "di": 2,
+      "fdiPhysical": 4,
+      "fdq": 2,
+      "bus5VmA": 80,
+      "signalType": "24V safety",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/fail_safe_modules_manual_collection_enus_21/device-specific-information/s7-1200-fail-safe-modules/s7-1200-g2-f-io/technical-specifications/sm-1226-f-di-4x-f-dq-2x-di-2x?contentId=8_Sz6EiO4sMi6xDY76TLyQ",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7226-6ME50-0XB0"
+    },
+    {
+      "ref": "6GK7243-1BX50-0XE0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G2",
+      "category": "accessori-plc",
+      "model": "CP1243-1",
+      "signalType": "Ethernet",
+      "bus5VmA": 0,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/791/109997791/att_1350879/v1/S71200_G2_system_manual_en-US_en-US.pdf#page=499",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6GK7243-1BX50-0XE0"
+    },
+    {
+      "ref": "6ES7241-1EA50-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G2",
+      "category": "accessori-plc",
+      "model": "CM1241",
+      "signalType": "RS232/422/485",
+      "bus5VmA": 170,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/791/109997791/att_1350879/v1/S71200_G2_system_manual_en-US_en-US.pdf#page=499",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7241-1EA50-0XB0"
+    },
+    {
+      "ref": "6ES7241-1CA50-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G2",
+      "category": "accessori-plc",
+      "model": "CB1241",
+      "signalType": "RS485",
+      "bus5VmA": null,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/791/109997791/att_1350879/v1/S71200_G2_system_manual_en-US_en-US.pdf#page=499",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7241-1CA50-0XB0"
+    },
+    {
+      "ref": "6ES7297-4AX50-0XA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G2",
+      "category": "accessori-plc",
+      "model": "BB1297",
+      "signalType": "Battery board CR2032 excluded",
+      "bus5VmA": 35,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/791/109997791/att_1350879/v1/S71200_G2_system_manual_en-US_en-US.pdf#page=499",
+        "checkedOn": "2026-12-25"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7297-4AX50-0XA0"
+    }
+  ]
+}
