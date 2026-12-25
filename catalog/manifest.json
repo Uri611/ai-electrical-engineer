@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "manufacturer": "Siemens",
+  "updated": "2026-12-25",
+  "files": [
+    {
+      "path": "siemens-3rv2.json",
+      "count": 89
+    },
+    {
+      "path": "siemens-g120c.json",
+      "count": 42
+    },
+    {
+      "path": "siemens-s71200g2-cpus.json",
+      "count": 10
+    },
+    {
+      "path": "siemens-s71200g1-cpus.json",
+      "count": 13
+    },
+    {
+      "path": "siemens-3rt2.json",
+      "count": 34
+    },
+    {
+      "path": "siemens-sitop6200.json",
+      "count": 18
+    },
+    {
+      "path": "siemens-5sl6.json",
+      "count": 170
+    },
+    {
+      "path": "siemens-s71200g2-io.json",
+      "count": 22
+    },
+    {
+      "path": "siemens-s71200g1-io.json",
+      "count": 35
+    },
+    {
+      "path": "siemens-s71200g2-accessoris.json",
+      "count": 5
+    },
+    {
+      "path": "siemens-sitop-altres.json",
+      "count": 18
+    },
+    {
+      "path": "siemens-5sy4.json",
+      "count": 424
+    },
+    {
+      "path": "siemens-5sy6.json",
+      "count": 179
+    },
+    {
+      "path": "siemens-s71500-cpus.json",
+      "count": 26
+    },
+    {
+      "path": "siemens-hmi.json",
+      "count": 29
+    },
+    {
+      "path": "siemens-g120-pm-cu.json",
+      "count": 50
+    },
+    {
+      "path": "siemens-et200sp-io.json",
+      "count": 37
+    },
+    {
+      "path": "siemens-et200sp-interface.json",
+      "count": 19
+    }
+  ],
+  "total": 1220
+}
