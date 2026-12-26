@@ -1,4 +1,4 @@
-const CACHE = 'aee-v1.3';
+const CACHE = 'aee-v1.3.1';
 const SHELL = ['./index.html', './manifest.json', './icon.svg', './plc-selector.js'];
 const scope = new URL(self.registration.scope);
 const shellURLs = SHELL.map(path => new URL(path, scope).href);
@@ -16,6 +16,7 @@ self.addEventListener('activate', event => {
     // Only delete cache names owned by this app.
     await caches.delete('aee-v1');
     await caches.delete('aee-v1.2');
+    await caches.delete('aee-v1.3');
     await self.clients.claim();
   })());
 });
