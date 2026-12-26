@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "ref": "6ES7241-1AH32-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G1",
+      "category": "accessori-plc",
+      "model": "CM1241 RS232",
+      "signalType": "RS232",
+      "moduleType": "CM",
+      "bus5VmA": 200,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/communication-interfaces/rs232-rs422-and-rs485/cm-1241-rs232-specifications",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7241-1AH32-0XB0"
+    },
+    {
+      "ref": "6ES7241-1CH32-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1200 G1",
+      "category": "accessori-plc",
+      "model": "CM1241 RS422/485",
+      "signalType": "RS422/485",
+      "moduleType": "CM",
+      "bus5VmA": 220,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/communication-interfaces/rs232-rs422-and-rs485/cm-1241-rs422/485-specifications",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7241-1CH32-0XB0"
+    }
+  ]
+}
