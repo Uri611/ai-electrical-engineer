@@ -60,7 +60,8 @@
         "url": "https://dl.weintek.com/public/MT8000iP/Brochure/iE_XE_iP_Brochure_ENG_20230620_2.pdf#page=4",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iP/Brochure/iE_XE_iP_Brochure_ENG_20230620_2.pdf#page=4"
+      "productUrl": "https://dl.weintek.com/public/MT8000iP/Brochure/iE_XE_iP_Brochure_ENG_20230620_2.pdf#page=4",
+      "successorSourceUrl": "https://www.weintek.com/Download/EndOfLife"
     },
     {
       "ref": "MT8053iE",
@@ -116,7 +117,8 @@
         "url": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "successorSourceUrl": "https://www.weintek.com/Download/EndOfLife"
     },
     {
       "ref": "MT8071iE",
@@ -144,7 +146,10 @@
         "url": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "successorSourceUrl": "https://dl.weintek.com/wksite/EOL/en-US/Weintek_EOL230414_MT8071iE_MT8102iE.pdf#page=1",
+      "serial": "COM1 RS-232; COM2 RS-485 2W/4W; COM3 RS-485 2W",
+      "dimensionsMm": "200.3 x 146.3 x 34 mm"
     },
     {
       "ref": "MT8073iE",
@@ -200,7 +205,10 @@
         "url": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "successorSourceUrl": "https://dl.weintek.com/wksite/EOL/en-US/Weintek_EOL230414_MT8071iE_MT8102iE.pdf#page=2",
+      "serial": "Con.A: COM1 RS-485 2W, COM2 RS-485 2W/4W, COM3 RS-485 2W/4W (restriccions segons fitxa); Con.B: COM1 RS-232 4W, COM3 RS-232 2W (restriccions segons fitxa)",
+      "dimensionsMm": "271 x 213 x 36.4 mm"
     },
     {
       "ref": "MT8103iE",
@@ -254,7 +262,8 @@
         "url": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5",
+      "successorSourceUrl": "https://www.weintek.com/Download/EndOfLife"
     },
     {
       "ref": "MT8092XE",
@@ -332,7 +341,8 @@
         "url": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+      "productUrl": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5",
+      "successorSourceUrl": "https://www.weintek.com/Download/EndOfLife"
     },
     {
       "ref": "MT8150XE",
@@ -474,7 +484,8 @@
         "url": "https://dl.weintek.com/public/cMT/eng/Datasheet/cMT3072X2_Datasheet_ENG_20250609.pdf#page=1",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://dl.weintek.com/public/cMT/eng/Datasheet/cMT3072X2_Datasheet_ENG_20250609.pdf#page=1"
+      "productUrl": "https://dl.weintek.com/public/cMT/eng/Datasheet/cMT3072X2_Datasheet_ENG_20250609.pdf#page=1",
+      "successorSourceUrl": "https://www.weintek.com/Download/EndOfLife"
     }
   ]
 }
