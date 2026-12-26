@@ -32,7 +32,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1AE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1AE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 6,
+      "standardDO": 4,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7211-1BE40-0XB0",
@@ -60,7 +66,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1BE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1BE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 6,
+      "standardDO": 4,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7211-1HE40-0XB0",
@@ -88,7 +100,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1HE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7211-1HE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 6,
+      "standardDO": 4,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7212-1AE40-0XB0",
@@ -116,7 +134,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1AE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1AE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 8,
+      "standardDO": 6,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7212-1BE40-0XB0",
@@ -144,7 +168,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1BE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1BE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 8,
+      "standardDO": 6,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7212-1HE40-0XB0",
@@ -172,7 +202,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1HE40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7212-1HE40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 8,
+      "standardDO": 6,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7214-1AG40-0XB0",
@@ -200,7 +236,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1AG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1AG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7214-1BG40-0XB0",
@@ -228,7 +270,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1BG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1BG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7214-1HG40-0XB0",
@@ -256,7 +304,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1HG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7214-1HG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 0,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7215-1AG40-0XB0",
@@ -284,7 +338,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1AG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1AG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 2,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7215-1BG40-0XB0",
@@ -312,7 +372,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1BG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1BG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 2,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7215-1HG40-0XB0",
@@ -340,7 +406,13 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1HG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7215-1HG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 2,
+      "standardDI": 14,
+      "standardDO": 10,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications"
     },
     {
       "ref": "6ES7217-1AG40-0XB0",
@@ -368,7 +440,14 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/cpu-modules",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7217-1AG40-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7217-1AG40-0XB0",
+      "pnDevicesMax": 16,
+      "aiVoltageOnly": 2,
+      "aqCurrentOnly": 2,
+      "standardDI": 10,
+      "standardDO": 6,
+      "analogSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/cpu-1215c/analog-inputs-and-outputs/analog-input-specifications",
+      "standardIOSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1217c/digital-inputs-and-outputs"
     }
   ]
 }
