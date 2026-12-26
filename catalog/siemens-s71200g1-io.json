@@ -19,7 +19,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 105,
       "signalType": "24V",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -27,7 +27,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-1BF32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-1BF32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1221-digital-input-specifications"
     },
     {
       "ref": "6ES7221-1BH32-0XB0",
@@ -43,7 +44,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 130,
       "signalType": "24V",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -51,7 +52,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-1BH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-1BH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1221-digital-input-specifications"
     },
     {
       "ref": "6ES7222-1BF32-0XB0",
@@ -67,7 +69,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 120,
       "signalType": "source",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -75,7 +77,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BF32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BF32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-8-point-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1BH32-0XB0",
@@ -91,7 +94,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 140,
       "signalType": "source",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -99,7 +102,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-16-point-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1BH32-1XB0",
@@ -115,7 +119,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 140,
       "signalType": "sinking",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -123,7 +127,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BH32-1XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BH32-1XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-16-point-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1HF32-0XB0",
@@ -139,7 +144,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 120,
       "signalType": "relay",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -147,7 +152,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1HF32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1HF32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-8-point-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1XF32-0XB0",
@@ -163,7 +169,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 140,
       "signalType": "changeover relay",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -171,7 +177,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1XF32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1XF32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-8-point-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1HH32-0XB0",
@@ -187,7 +194,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 135,
       "signalType": "relay",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -195,7 +202,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1HH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1HH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1222-16-point-digital-output-specifications"
     },
     {
       "ref": "6ES7223-1BH32-0XB0",
@@ -211,7 +219,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 145,
       "signalType": "source",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -219,7 +227,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-dc-specifications"
     },
     {
       "ref": "6ES7223-1BL32-0XB0",
@@ -235,7 +244,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 185,
       "signalType": "source",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -243,7 +252,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BL32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BL32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-dc-specifications"
     },
     {
       "ref": "6ES7223-1BL32-1XB0",
@@ -259,7 +269,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 185,
       "signalType": "sink",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -267,7 +277,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BL32-1XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1BL32-1XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-dc-specifications"
     },
     {
       "ref": "6ES7223-1PH32-0XB0",
@@ -283,7 +294,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 145,
       "signalType": "relay",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -291,7 +302,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1PH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1PH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-dc-specifications"
     },
     {
       "ref": "6ES7223-1PL32-0XB0",
@@ -307,7 +319,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 180,
       "signalType": "relay",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -315,7 +327,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1PL32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1PL32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-dc-specifications"
     },
     {
       "ref": "6ES7223-1QH32-0XB0",
@@ -331,7 +344,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 120,
       "signalType": "AC 120/230V DI; relay DQ",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -339,7 +352,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1QH32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-1QH32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-modules-sms/sm-1223-digital-input/output-v-ac-specifications"
     },
     {
       "ref": "6ES7231-4HD32-0XB0",
@@ -355,7 +369,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 80,
       "signalType": "AI",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -363,7 +377,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HD32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HD32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1231-analog-input-module-specifications"
     },
     {
       "ref": "6ES7231-4HF32-0XB0",
@@ -379,7 +394,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 90,
       "signalType": "AI",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -387,7 +402,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HF32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HF32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1231-analog-input-module-specifications"
     },
     {
       "ref": "6ES7231-5ND32-0XB0",
@@ -403,7 +419,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 80,
       "signalType": "high-feature 16bit",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -411,7 +427,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-5ND32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-5ND32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1231-analog-input-module-specifications"
     },
     {
       "ref": "6ES7232-4HB32-0XB0",
@@ -427,7 +444,7 @@
       "aq": 2,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 80,
       "signalType": "AQ",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -435,7 +452,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HB32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HB32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1232-analog-output-module-specifications"
     },
     {
       "ref": "6ES7232-4HD32-0XB0",
@@ -451,7 +469,7 @@
       "aq": 4,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 80,
       "signalType": "AQ",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -459,7 +477,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HD32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HD32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1232-analog-output-module-specifications"
     },
     {
       "ref": "6ES7234-4HE32-0XB0",
@@ -475,7 +494,7 @@
       "aq": 2,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 80,
       "signalType": "AI/AQ",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -483,7 +502,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7234-4HE32-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7234-4HE32-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-modules-sms/sm-1234-analog-input/output-module-specifications"
     },
     {
       "ref": "6ES7231-5QD32-0XB0",
@@ -595,7 +615,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 40,
       "signalType": "24V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -603,7 +623,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-3BD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-3BD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1221-200-khz-digital-input-specifications"
     },
     {
       "ref": "6ES7221-3AD30-0XB0",
@@ -619,7 +640,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 40,
       "signalType": "5V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -627,7 +648,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-3AD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7221-3AD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1221-200-khz-digital-input-specifications"
     },
     {
       "ref": "6ES7222-1BD30-0XB0",
@@ -643,7 +665,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 35,
       "signalType": "24V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -651,7 +673,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1BD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1222-200-khz-digital-output-specifications"
     },
     {
       "ref": "6ES7222-1AD30-0XB0",
@@ -667,7 +690,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 35,
       "signalType": "5V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -675,7 +698,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1AD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7222-1AD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1222-200-khz-digital-output-specifications"
     },
     {
       "ref": "6ES7223-0BD30-0XB0",
@@ -691,7 +715,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 50,
       "signalType": "24V",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -699,7 +723,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-0BD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-0BD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_eses_20/technical-specifications/digital-signal-boards-sbs/sb-1223-2-x-24-v-dc-input/2-x-24-v-dc-output-specifications"
     },
     {
       "ref": "6ES7223-3BD30-0XB0",
@@ -715,7 +740,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 35,
       "signalType": "24V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -723,7 +748,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-3BD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-3BD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1223-200-khz-digital-input/output-specifications"
     },
     {
       "ref": "6ES7223-3AD30-0XB0",
@@ -739,7 +765,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 35,
       "signalType": "5V/200kHz",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -747,7 +773,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-3AD30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7223-3AD30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/digital-signal-boards-sbs/sb-1223-200-khz-digital-input/output-specifications"
     },
     {
       "ref": "6ES7232-4HA30-0XB0",
@@ -763,7 +790,7 @@
       "aq": 1,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 15,
       "signalType": "AQ",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -771,7 +798,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HA30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7232-4HA30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-boards-sbs/sb-1232-1-analog-output-specifications"
     },
     {
       "ref": "6ES7231-4HA30-0XB0",
@@ -787,7 +815,7 @@
       "aq": 0,
       "aiTC": 0,
       "aiRTD": 0,
-      "bus5VmA": null,
+      "bus5VmA": 55,
       "signalType": "AI",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -795,7 +823,8 @@
         "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/ordering-information/signal-modules-sms-signal-boards-sbs-and-battery-boards-bbs",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HA30-0XB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7231-4HA30-0XB0",
+      "busSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/analog-signal-boards-sbs/sb-1231-1-analog-input-specifications"
     },
     {
       "ref": "6ES7231-5QA30-0XB0",
