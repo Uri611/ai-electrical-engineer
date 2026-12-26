@@ -23,7 +23,12 @@
         "url": "https://sieportal.siemens.com/en-ca/products-services/10204172?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7521-1BH10-0AA0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7521-1BH10-0AA0",
+      "backplaneW": 1.05,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/190/83501190/att_905051/v1/s71500_di_16x24vdc_ba_manual_en-US_en-US.pdf#page=20",
+      "selectorSignal": "input",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7521-1BL10-0AA0",
@@ -43,7 +48,12 @@
         "url": "https://sieportal.siemens.com/en-ca/products-services/10204172?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7521-1BL10-0AA0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7521-1BL10-0AA0",
+      "backplaneW": 1.05,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/481/83499481/att_897448/v1/s71500_di_32x24vdc_ba_manual_en-US_en-US.pdf#page=21",
+      "selectorSignal": "input",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7521-1BH00-0AB0",
@@ -223,7 +233,12 @@
         "url": "https://cache.industry.siemens.com/dl/files/260/109763260/att_971478/v1/s71500_s71500f_et200mp_product_information_es-ES.pdf?download=true#page=19",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-1BH10-0AA0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-1BH10-0AA0",
+      "backplaneW": 1.15,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_eses_20/device-specific-information/digital-modules/digital-output-modules/digital-output-module-dq-16x24vdc/0.5a-ba-6es7522-1bh10-0aa0/technical-specifications/technical-specifications",
+      "selectorSignal": "source",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7522-1BL10-0AA0",
@@ -243,7 +258,12 @@
         "url": "https://cache.industry.siemens.com/dl/files/260/109763260/att_971478/v1/s71500_s71500f_et200mp_product_information_es-ES.pdf?download=true#page=19",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-1BL10-0AA0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-1BL10-0AA0",
+      "backplaneW": 1.15,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_eses_20/device-specific-information/digital-modules/digital-output-modules/digital-output-module-dq-32x24vdc/0.5a-ba-6es7522-1bl10-0aa0/technical-specifications/technical-specifications",
+      "selectorSignal": "source",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7522-1BH01-0AB0",
@@ -423,7 +443,12 @@
         "url": "https://cache.industry.siemens.com/dl/files/260/109763260/att_971478/v1/s71500_s71500f_et200mp_product_information_es-ES.pdf?download=true#page=19",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-5HH00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7522-5HH00-0AB0",
+      "backplaneW": 0.8,
+      "frontConnectorIncluded": false,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/445/109475445/att_840159/v1/s71500_dq16x230vac_2a_st_manual_en_US_en-US.pdf#page=24",
+      "selectorSignal": "relay",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7522-5EH00-0AB0",
@@ -463,7 +488,12 @@
         "url": "https://sieportal.siemens.com/en-se/products-services/10231362?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7523-1BL00-0AA0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7523-1BL00-0AA0",
+      "backplaneW": 1.1,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/523/83501523/att_897447/v1/s71500_di_16x24vdc_dq_16x24vdc_0.5a_ba_manual_en-US_en-US.pdf#page=23",
+      "selectorSignal": "source",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7523-1BP50-0AA0",
@@ -503,7 +533,13 @@
         "url": "https://cache.industry.siemens.com/dl/files/260/109763260/att_971478/v1/s71500_s71500f_et200mp_product_information_es-ES.pdf?download=true#page=20",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7531-7KF00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7531-7KF00-0AB0",
+      "backplaneW": 0.7,
+      "aiGeneric": 8,
+      "frontConnectorIncluded": false,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/205/59193205/att_112065/v1/s71500_ai_8xu_i_rtd_tc_st_manual_en-US_en-US.pdf#page=41",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7531-7QF00-0AB0",
@@ -643,7 +679,13 @@
         "url": "https://cache.industry.siemens.com/dl/files/260/109763260/att_971478/v1/s71500_s71500f_et200mp_product_information_es-ES.pdf?download=true#page=20",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7531-7QD00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7531-7QD00-0AB0",
+      "backplaneW": 0.7,
+      "aiGeneric": 4,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/401/91688401/att_75173/v1/s71500_ai_4xu_i_rtd_tc_st_manual_en-US_en-US.pdf",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7532-5HD00-0AB0",
@@ -663,7 +705,12 @@
         "url": "https://sieportal.siemens.com/en-nz/products-services/10204175?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5HD00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5HD00-0AB0",
+      "backplaneW": 0.6,
+      "frontConnectorIncluded": false,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/850/59191850/att_63218/v1/s71500_aq_4xu_i_st_manual_en-US_en-US.pdf#page=29",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7532-5ND00-0AB0",
@@ -703,7 +750,12 @@
         "url": "https://sieportal.siemens.com/en-nz/products-services/10204175?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5HF00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5HF00-0AB0",
+      "backplaneW": 1.15,
+      "frontConnectorIncluded": false,
+      "backplaneSpecUrl": "https://sieportal.siemens.com/en-nz/products-services/10204175?tree=CatalogTree",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7532-5NB00-0AB0",
@@ -723,7 +775,12 @@
         "url": "https://sieportal.siemens.com/en-nz/products-services/10204175?tree=CatalogTree",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5NB00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7532-5NB00-0AB0",
+      "backplaneW": 0.65,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://sieportal.siemens.com/en-nz/products-services/10204175?tree=CatalogTree",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     },
     {
       "ref": "6ES7532-8TF00-0AB0",
@@ -763,7 +820,13 @@
         "url": "https://sieportal.siemens.com/en-us/products-services/detail/6ES7534-7QE00-0AB0",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7534-7QE00-0AB0"
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7534-7QE00-0AB0",
+      "backplaneW": 0.7,
+      "aiGeneric": 4,
+      "frontConnectorIncluded": true,
+      "backplaneSpecUrl": "https://cache.industry.siemens.com/dl/files/109/91688109/att_902245/v1/s71500_ai_4xu_i_rtd_tc_aq_2xu_i_st_manual_en-US_en-US.pdf#page=52",
+      "selectorSignal": "analog",
+      "moduleType": "SM"
     }
   ]
 }
