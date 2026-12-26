@@ -6,7 +6,7 @@
     "Omron",
     "Weintek"
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "files": [
     {
       "path": "siemens-3rv2.json",
@@ -251,7 +251,15 @@
     {
       "path": "weintek-legacy-hmi.json",
       "count": 18
+    },
+    {
+      "path": "siemens-s71200g1-accessoris.json",
+      "count": 2
+    },
+    {
+      "path": "siemens-s71500-accessoris.json",
+      "count": 6
     }
   ],
-  "total": 2826
+  "total": 2834
 }
