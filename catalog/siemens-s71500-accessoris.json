@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "ref": "6ES7541-1AB01-0AB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500",
+      "category": "accessori-plc",
+      "model": "CM PtP RS422/485 HF",
+      "signalType": "RS422/485 / Modbus RTU",
+      "moduleType": "CM",
+      "backplaneW": 0.65,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_eses_20/device-specific-information/communication-modules/communications-module-cm-ptp-rs422/485-ba-6es7540-1ab01-0aa0-cm-ptp-rs422/485-hf-6es7541-1ab01-0ab0/technical-specifications/technical-specifications",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7541-1AB01-0AB0"
+    },
+    {
+      "ref": "6ES7541-1AD01-0AB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500",
+      "category": "accessori-plc",
+      "model": "CM PtP RS232 HF",
+      "signalType": "RS232 / Modbus RTU",
+      "moduleType": "CM",
+      "backplaneW": 0.75,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_eses_20/device-specific-information/communication-modules/communications-modules-cm-ptp-rs232-ba-6es7540-1ad01-0aa0-cm-ptp-rs232-hf-6es7541-1ad01-0ab0/technical-specifications/technical-specifications",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7541-1AD01-0AB0"
+    },
+    {
+      "ref": "6ES7505-0KA01-0AB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500",
+      "category": "accessori-plc",
+      "model": "PS 25 W 24 VDC",
+      "moduleType": "PS",
+      "backplaneInfeedW": 25,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_enus_20/device-specific-information/system-power-modules/ps-25w-24-v-dc-power-supply-module-6es7505-0ka01-0ab0/technical-specifications/ps-25w-24vdc",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7505-0KA01-0AB0"
+    },
+    {
+      "ref": "6ES7505-0RA00-0AB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500",
+      "category": "accessori-plc",
+      "model": "PS 60 W 24/48/60 VDC",
+      "moduleType": "PS",
+      "backplaneInfeedW": 60,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.tia.siemens.cloud/r/simatic_s7_1500_et_200mp_manual_collection_enus_20/device-specific-information/system-power-modules/power-supply-module-ps-60w-24/48/60vdc-6es7505-0ra00-0ab0/product-overview/properties",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7505-0RA00-0AB0"
+    },
+    {
+      "ref": "6ES7592-1BM00-0XB0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500",
+      "category": "accessori-plc",
+      "model": "Connector frontal 40 pins push-in 35 mm",
+      "moduleType": "accessori",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-eg/products-services/10204184",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7592-1BM00-0XB0"
+    },
+    {
+      "ref": "6ES7954-8LC04-0AA0",
+      "manufacturer": "Siemens",
+      "family": "SIMATIC S7-1500 / S7-1200",
+      "category": "accessori-plc",
+      "model": "SIMATIC Memory Card 4 MB",
+      "moduleType": "accessori",
+      "memoryMB": 4,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7954-8LC04-0AA0",
+        "checkedOn": "2026-12-26"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6ES7954-8LC04-0AA0"
+    }
+  ]
+}
