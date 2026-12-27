@@ -77,6 +77,8 @@ function choose(products,config={},ctx={}){
   const total=val(config.total);add('Consum total declarat (totes les càrregues de la font)',valid(total,0.001,10000)?total:null);
   if(ctx.hmi?.enabled){notes.push('El mode total ha d’incloure la HMI seleccionada; no s’hi suma dues vegades.');if(ctx.hmi.amps!=null&&total!==null&&total<ctx.hmi.amps)missing.push('El consum total declarat és inferior al consum conegut de la HMI.');}
   if(ctx.safety?.active){notes.push('El consum total declarat ha d’incloure els equips de seguretat i la HMI, si n’hi ha; no se sumen dues vegades.');if(!valid(ctx.safety.amps,0.001,10000))missing.push('Consum de seguretat pendent.');else if(total!==null&&total<ctx.safety.amps+(ctx.hmi?.amps??0))missing.push('El consum total és inferior al subtotal conegut de seguretat i HMI.');}
+  if(ctx.network?.active){notes.push('El consum total declarat ha d’incloure el switch de xarxa, si n’hi ha. No se suma dues vegades.');if(!valid(ctx.network.amps,0.001,10000))missing.push('Consum del switch pendent.');else if(total!==null&&total<ctx.network.amps+(ctx.hmi?.enabled?ctx.hmi.amps??0:0)+(ctx.safety?.active?ctx.safety.amps??0:0))missing.push('El consum total és inferior al subtotal conegut de switch, seguretat i HMI.');}
+
 
  }else{
   const plc=plcLoad(ctx.cpuRef),coils=coilLoad(ctx.directRows,ctx.directCount);
@@ -88,7 +90,9 @@ function choose(products,config={},ctx={}){
   if(!Array.isArray(config.loads)||!config.loads.length)missing.push('Revisa les càrregues externes; declara explícitament les que no existeixen.');
   if(ctx.hmi?.enabled){add(ctx.hmi.label??'HMI del projecte',ctx.hmi.amps??null,ctx.hmi.source);}
   if(ctx.safety?.active)add(ctx.safety.label??'Equips de seguretat · consum declarat',valid(ctx.safety.amps,0.001,10000)?ctx.safety.amps:null);
+  if(ctx.network?.active)add(ctx.network.label??'Switch del projecte',valid(ctx.network.amps,0.001,10000)?ctx.network.amps:null,ctx.network.source);
   for(const row of Array.isArray(config.loads)?config.loads:[]){
+   if(ctx.network?.active&&String(row?.name??'').trim().toLowerCase()==='switches i comunicacions'){if(!blank(row?.qty)&&Number(row.qty)!==0){hmiConflict=true;missing.push('La fila manual Switches i comunicacions pot duplicar el switch seleccionat. Deixa-la buida o a 0; afegeix altres equips de comunicació en una altra fila.');}continue;}
    if(ctx.safety?.active&&String(row?.name??'').trim().toLowerCase()==='relés i seguretat'){if(!blank(row?.qty)&&Number(row.qty)!==0){hmiConflict=true;missing.push('La fila manual Relés i seguretat duplica el consum declarat al selector Seguretat. Deixa-la buida o a 0; afegeix relés normals en una altra fila.');}continue;}
    if(ctx.hmi?.enabled&&String(row?.name??'').trim().toLowerCase()==='pantalles hmi'){if(!blank(row?.qty)&&Number(row.qty)!==0){hmiConflict=true;missing.push('La fila manual Pantalles HMI duplica el selector HMI. Deixa-la buida o a 0; la pantalla ja es compta.');}continue;}
    const label=String(row?.name??'').trim()||'Càrrega sense nom',q=val(row?.qty),mA=val(row?.mA);
@@ -102,7 +106,7 @@ function choose(products,config={},ctx={}){
  if(!valid(reserve,0,100))missing.push('Reserva entre 0 i 100%.');
  if(!valid(available,1,100))missing.push('Capacitat disponible entre 1 i 100% després de desclassificació.');
  const known=ceilmA(lines.reduce((sum,row)=>sum+(row.amps??0),0));
- const loadComplete=(!ctx.safety?.active||valid(ctx.safety.amps,0.001,10000))&&!hmiConflict&&lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
+ const loadComplete=(!ctx.network?.active||valid(ctx.network.amps,0.001,10000))&&(!ctx.safety?.active||valid(ctx.safety.amps,0.001,10000))&&!hmiConflict&&lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
  const load=loadComplete?known:null;
  if(load===0)missing.push('El consum declarat és zero; no es proposa cap font.');
  const required=load!==null&&valid(reserve,0,100)?ceilmA(load*(1+reserve/100)):null;
