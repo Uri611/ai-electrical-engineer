@@ -6,7 +6,7 @@
     "Omron",
     "Weintek"
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "files": [
     {
       "path": "siemens-3rv2.json",
@@ -259,7 +259,11 @@
     {
       "path": "siemens-s71500-accessoris.json",
       "count": 6
+    },
+    {
+      "path": "omron-plc-selector-accessoris.json",
+      "count": 24
     }
   ],
-  "total": 2834
+  "total": 2858
 }
