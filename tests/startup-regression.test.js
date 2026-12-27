@@ -144,3 +144,41 @@ test('motor editor folds existing motors, retains field values, updates header a
  app.run('removeMotor(1)');assert.equal(app.nodes.get('motorCard0').open,false);assert.equal(app.nodes.get('motorCard1').open,true);assert.equal(app.nodes.get('n0').value,'Ventilador');assert.deepEqual(app.writes,[]);
  app.run('save()');const saved=JSON.parse(app.storage.get('aee_projects'));assert.equal(saved[0].motors[0].name,'Ventilador');assert.equal(saved[0].motors[0].kw,'11');
 });
+test('PLC editor groups advanced options and retains nonzero incompatible protocol requirements visibly',()=>{
+ const p={...legacy,plcConfig:{manufacturer:'Siemens',family:'G2',driveNetwork:'profinet',pnExtra:2,ethernetExtra:0,serialPorts:0,pushPull:true,reserve:20}};
+ const app=createApp([p]);app.run('openSaved(0)');app.run("showProjectPart('plc')");
+ assert.equal(app.nodes.get('plcDriveNetworkLabel').hidden,false);
+ assert.equal(app.nodes.get('plcEthernetExtraLabel').hidden,true);
+ assert.equal(app.nodes.get('plcSerialTypeLabel').hidden,true);
+ assert.equal(app.nodes.get('plcPushPullLabel').hidden,false);
+ assert.match(app.nodes.get('plcPreviewNetwork').innerHTML,/PROFINET IO[\s\S]*3/);
+ app.nodes.get('plcManufacturer').value='Schneider';app.run('refreshPlcFamilyOptions()');
+ assert.equal(app.nodes.get('plcPnExtraLabel').hidden,false);assert.equal(Number(app.nodes.get('plcPnExtra').value),2);
+ assert.match(app.nodes.get('plcPreviewNetwork').innerHTML,/no valida un controlador PROFINET/);
+ assert.equal(app.nodes.get('plcPushPullLabel').hidden,true);
+ app.nodes.get('plcPnExtra').value='0';app.nodes.get('plcDriveNetwork').value='auto';app.run('refreshPlcPresentation()');
+ assert.equal(app.nodes.get('plcPnExtraLabel').hidden,true);assert.match(app.nodes.get('plcPreviewNetwork').innerHTML,/EtherNet\/IP[\s\S]*1/);
+ assert.equal(app.nodes.get('plcSerialTypeLabel').hidden,true);app.nodes.get('plcSerial').value='1';app.run('refreshPlcPresentation()');assert.equal(app.nodes.get('plcSerialTypeLabel').hidden,false);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
+});
+test('PLC preview shows actual motor IO additions and NX analog requirement before calculating',async()=>{
+ const p={...legacy,motors:[{name:'M1',type:'G120C',kw:'7.5',plate:'14',controlMode:'wired',protectionFeedback:true},{name:'M2',type:'directe',kw:'3',plate:'6'}],io:{DI:'12',DO:'3',AI:'1',AO:'0'},plcConfig:{manufacturer:'Omron',family:'NX1P2',variant:'DC/DC/DC',reserve:20,aiMode:'universal',aoMode:'universal',driveNetwork:'auto'}};
+ const app=createApp([p]);app.run('openSaved(0)');app.run("showProjectPart('plc')");
+ assert.equal(app.nodes.get('plcDriveNetworkLabel').hidden,true);
+ assert.equal(app.nodes.get('plcSignalsDetails').open,true);
+ assert.match(app.nodes.get('plcSignalsHint').textContent,/NX1P2/);
+ const preview=app.nodes.get('plcPreviewIO').innerHTML;
+ assert.match(preview,/Base 15 · Reserva \+3/);assert.match(preview,/Base 5 · Reserva \+1/);assert.match(preview,/Base 1 · Reserva \+1/);
+ app.nodes.get('plcAiMode').value='voltage';app.nodes.get('plcAoMode').value='voltage';app.run('refreshPlcPresentation()');
+ assert.doesNotMatch(app.nodes.get('plcSignalsHint').textContent,/NX1P2:/);
+ await app.run('calculate()');const result=app.nodes.get('plc').innerHTML;
+ assert.match(result,/Necessitat \(incl\. motors\) · amb reserva/);
+ assert.match(result,/Base 15 · Reserva \+3/);assert.match(result,/Capacitat disponible/);assert.match(result,/lliures després de reserva/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));
+});
+test('PLC result free channels are always capacity minus requirement including reserve',()=>{
+ const app=createApp([legacy]);
+ const h=app.run("plcCapacityTiles({capacity:[20,12,4,2],integrated:[14,10,0,0],spare:[8,9,3,2]},[15,9,2,1])");
+ assert.match(h,/5 lliures després de reserva/);assert.match(h,/3 lliures després de reserva/);
+ assert.doesNotMatch(h,/8 lliures després de reserva/);
+});

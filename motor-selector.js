@@ -77,7 +77,7 @@
  }
  function protocol(type,raw,plcConfig={}){
   const mode=controlMode(type,raw);
-  return mode==='network'?(plcConfig.driveNetwork==='ethernet-ip'?'ethernet-ip':'profinet'):mode;
+  return mode==='network'?(plcConfig.driveNetwork==='ethernet-ip'||plcConfig.driveNetwork==='auto'&&['Schneider','Schneider Electric','Omron'].includes(plcConfig.manufacturer)?'ethernet-ip':'profinet'):mode;
  }
  function plcNeeds(motors,plcConfig={}){
   const n={direct:0,soft:0,wired:0,pn:0,eip:0,modbus:0,pending:0,auxDI:0};

@@ -75,3 +75,10 @@ test('frontend Ethernet cards and line choke in BOM; invalid PLC remains pending
  a.set([m('ATV320','ethernet-ip')],{manufacturer:'Schneider',family:'auto'});await a.calculate();assert.ok(a.materials().VW3A3616);assert.ok(!a.materials().VW3A3627);assert.match(a.get('plc').innerHTML,/EtherNet\/IP requerit: 1/);
  a.set([m('RX2','modbus-tcp')]);await a.calculate();assert.ok(a.materials()['P1-EN']);assert.match(a.get('plc').innerHTML,/Modbus TCP/);assert.ok(!Object.keys(a.materials()).some(r=>r.startsWith('6ES7')));
 });
+test('optional auto network follows PLC brand; explicit saved protocol remains fixed',()=>{
+ const motor={type:'G120C',controlMode:'network'};
+ assert.equal(M.protocol(motor.type,motor.controlMode,{manufacturer:'Siemens',driveNetwork:'auto'}),'profinet');
+ assert.equal(M.protocol(motor.type,motor.controlMode,{manufacturer:'Schneider',driveNetwork:'auto'}),'ethernet-ip');
+ assert.equal(M.protocol(motor.type,motor.controlMode,{manufacturer:'Omron',driveNetwork:'profinet'}),'profinet');
+ assert.equal(M.protocol('G120C','profinet',{manufacturer:'Omron',driveNetwork:'auto'}),'profinet');
+});

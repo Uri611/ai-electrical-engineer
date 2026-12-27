@@ -122,7 +122,7 @@
   if(f==='M241'&&outputType(s.variant)==='relay')notes.push('De les sortides de CPU només compten les de relé; les quatre de transistor ràpid s’exclouen.');
   if(f==='M262'&&outputType(s.variant)==='relay')notes.push('Les 4 sortides PNP integrades no es compten en mode relé; relés només via TM3.');
   if(s.serialPorts)notes.push(`Ports sèrie integrats requerits: ${s.serialPorts} ${s.serialType.toUpperCase()}. Només el primer port admet RS232; cable i terminació pendents.`);
-  if(devices)notes.push(`EtherNet/IP: ${devices}/${scannerLimit(cpu)} connexions/dispositius de camp (1 per dispositiu). ${f==='M251'?'Utilitza Ethernet 2. ':f==='M262'?'Utilitza la xarxa Ethernet 2. ':''}Cal importar EDS, comprovar paraules E/S i límits de connexions/RPI, ajustar els G120C a EtherNet/IP i validar bus i funcionament. No s’ha modificat cap variador.`);
+  if(devices)notes.push(`EtherNet/IP: ${devices}/${scannerLimit(cpu)} connexions/dispositius de camp (1 per dispositiu). ${f==='M251'?'Utilitza Ethernet 2. ':f==='M262'?'Utilitza la xarxa Ethernet 2. ':''}Cal importar EDS, comprovar paraules E/S i límits de connexions/RPI, confirmar que cada variador i la seva targeta admeten EtherNet/IP i validar bus i funcionament. No s’ha configurat físicament cap variador.`);
   return {family:f,cpu,items,integrated:io,capacity:m.capacity,spare:m.spare,count:m.count,notes,bus5mA:m.m5,bus24mA:m.m24,bus5Max:r?r[0]:null,bus24Max:r?r[1]:null,external24mA:m.ext,deviceCount:devices,deviceLimit:scannerLimit(cpu),score:[m.count,sum(io),sum(m.spare),cpu.ethernetPorts>0?0:1,cpu.canopen?1:0,cpu.ref]};
  }
  function select(data,req,settings={},context={}){
@@ -138,7 +138,7 @@
   if(!['voltage','current','universal'].includes(s.aiMode)||!['voltage','current','universal'].includes(s.aoMode))return fail('Tipus de senyal analògic no suportat.');
   if(!int(s.serialPorts)||s.serialPorts>3||!['rs232','rs485'].includes(s.serialType)||!int(s.pnExtra)||!int(c.driveCount)||!int(c.ethernetExtra))return fail('Requisits de comunicació no vàlids.');
   if(!['profinet','ethernet-ip'].includes(c.driveNetwork))return fail('Protocol de variadors no suportat.');
-  if(s.pnExtra||c.driveCount&&c.driveNetwork==='profinet')return fail('PROFINET no està verificat per a aquestes CPU Schneider. Canvia explícitament els G120C a EtherNet/IP si el maquinari ho permet; no es proposarà CPU incompatible.');
+  if(s.pnExtra||c.driveCount&&c.driveNetwork==='profinet')return fail('PROFINET no està verificat per a aquestes CPU Schneider. Revisa els variadors i els altres equips: canvia a EtherNet/IP només si el maquinari i la targeta ho admeten; no es proposarà CPU incompatible.');
   const devices=c.driveCount+c.ethernetExtra;
   if(!int(devices)||devices>64)return fail('Màxim de 64 dispositius EtherNet/IP en el subconjunt verificat.');
   if(s.preferredCpu!=='auto'&&(typeof s.preferredCpu!=='string'||!CPU_REFS.has(s.preferredCpu)))return fail('Referència de CPU preferida no suportada.');

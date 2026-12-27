@@ -123,7 +123,7 @@ function nxCandidate(cpu,need,byRef,s,network){
   'AI: '+(s.aiMode==='voltage'?'±10 V diferencial':s.aiMode==='current'?'4–20 mA diferencial':'sense rang confirmat')+'; AO: '+(s.aoMode==='voltage'?'±10 V':s.aoMode==='current'?'4–20 mA':'sense rang confirmat')+'. Valida rangs, resistència de càrrega i aïllament.'];
  if(pf)notes.push('NX-PF0630: alimentació de camp de 24 VDC abans de les NX-DA (4 A màxim); ocupa una ranura i consumeix 0,85 W del bus NX; no augmenta els 10 W del bus de CPU. No alimentar altres càrregues des del PF sense recalcular.')
  if(boards.length)notes.push('Plaques sèrie: '+boards.length+'/'+info[2]+'; el consum propi està inclòs en el de CPU segons fitxa. Verifica modes de protocol.');
- if(network.total>0)notes.push('EtherNet/IP originator: '+network.total+' dispositius, '+network.total*2+'/32 connexions reservades (2 per dispositiu com a pressupost conservador). Confirmar EDS, mida d’assemblatges, RPI, càrrega de xarxa, firmware i posada en marxa. El G120C s’ha de reconfigurar explícitament a EtherNet/IP; no es valida la comunicació efectiva.');
+ if(network.total>0)notes.push('EtherNet/IP originator: '+network.total+' dispositius, '+network.total*2+'/32 connexions reservades (2 per dispositiu com a pressupost conservador). Confirmar EDS, mida d’assemblatges, RPI, càrrega de xarxa, firmware i posada en marxa. Cada variador s’ha de configurar explícitament per EtherNet/IP; no es valida la comunicació efectiva.');
  else notes.push('EtherNet/IP integrat (32 connexions) i EtherCAT; no PROFINET natiu.');
  return {family:'NX1P2',cpu,items:asQty([cpu,...rows,...boards]),integrated,capacity:cap,spare:remaining(cap,need),count:rows.length+boards.length,notes,localSlotsUsed:rows.length,localSlotsMax:8,boardSlotsUsed:boards.length,busW:Math.round(watts*100)/100,ethernetConnections:network.total*2,ethernetConnectionLimit:32};
 }
@@ -139,7 +139,7 @@ function select(data,requirements,settings={},context={}){
  if(!needed.every(validInt)||!validInt(s.serialPorts)||s.serialPorts>3||!['rs232','rs485'].includes(s.serialType)||!validInt(s.pnExtra)||!['auto',...families].includes(s.family)||!['DC/DC/DC','DC/DC/RLY','AC/DC/RLY'].includes(s.variant)||!['voltage','current','universal'].includes(s.aiMode)||!['voltage','current','universal'].includes(s.aoMode))return fail('Configuració Omron no vàlida.',base,needed);
  const driveCount=context.driveCount??0,ethernetExtra=context.ethernetExtra??0,driveNetwork=context.driveNetwork??'profinet';
  if(!validInt(driveCount)||!validInt(ethernetExtra)||!['profinet','ethernet-ip'].includes(driveNetwork)||!validInt(driveCount+ethernetExtra))return fail('Requisits de comunicació no vàlids.',base,needed);
- if(s.pnExtra>0||driveCount>0&&driveNetwork!=='ethernet-ip')return fail('Els PLC Omron inclosos no incorporen PROFINET. Canvia explícitament el protocol dels G120C a EtherNet/IP o resol la passarel·la externa abans de seleccionar.',base,needed);
+ if(s.pnExtra>0||driveCount>0&&driveNetwork!=='ethernet-ip')return fail('Els PLC Omron inclosos no incorporen PROFINET. Canvia el protocol dels variadors a EtherNet/IP només si el maquinari ho admet o valida una passarel·la externa abans de seleccionar.',base,needed);
  const network={driveCount,ethernetExtra,total:driveCount+ethernetExtra};
  if(!Array.isArray(data))return fail('Catàleg Omron no disponible.',base,needed);
  const byRef=new Map();
@@ -150,7 +150,7 @@ function select(data,requirements,settings={},context={}){
  for(const family of active){
   const pool=cpuOptions.filter(x=>x.family===family&&(pref==='auto'||pref===x.ref)).map(x=>byRef.get(x.ref)).filter(p=>p&&(s.hmiEthernet!==true||(p.ethernetPorts>0||p.ethernetIPPorts>0)));
   if(!pool.length){problems.push(family+': CPU no disponible al catàleg o no correspon a la preferència.');continue;}
-  if(family==='CP2E'&&network.total){problems.push('CP2E: Ethernet FINS/TCP no és EtherNet/IP scanner; no controla els G120C en aquesta xarxa.');continue;}
+  if(family==='CP2E'&&network.total){problems.push('CP2E: Ethernet FINS/TCP no és EtherNet/IP scanner; no controla els variadors EtherNet/IP d’aquesta xarxa.');continue;}
   if(family==='NX1P2'){
    if(s.variant!=='DC/DC/DC'){problems.push('NX1P2: el subconjunt verificat requereix CPU 24 VDC i sortides PNP.');continue;}
    if(network.total>16){problems.push('NX1P2: pressupost conservador de 2 connexions EtherNet/IP per dispositiu, màxim 16 dispositius (32 connexions).');continue;}
