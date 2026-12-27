@@ -267,7 +267,11 @@
     {
       "path": "siemens-3va1-general-extra.json",
       "count": 24
+    },
+    {
+      "path": "schneider-gv-magnetic-drives.json",
+      "count": 9
     }
   ],
-  "total": 2882
+  "total": 2891
 }
