@@ -1,4 +1,4 @@
-const CACHE = 'aee-v1.16.0';
+const CACHE = 'aee-v1.16.1';
 const SHELL = ['./index.html', './manifest.json', './icon.svg', './plc-selector.js', './motor-selector.js', './soft-starter-selector.js', './plc-schneider-selector.js', './plc-omron-selector.js', './general-protection.js', './power-selector.js', './hmi-selector.js', './safety-selector.js', './switch-selector.js', './cabinet-selector.js', './bom-export.js'];
 const scope = new URL(self.registration.scope);
 const shellURLs = SHELL.map(path => new URL(path, scope).href);
@@ -32,6 +32,7 @@ self.addEventListener('activate', event => {
     await caches.delete('aee-v1.13.1');
     await caches.delete('aee-v1.14.0');
     await caches.delete('aee-v1.15.0');
+    await caches.delete('aee-v1.16.0');
     await self.clients.claim();
   })());
 });

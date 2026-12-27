@@ -8,7 +8,7 @@ function createApp(saved){
  function parse(markup){
   for(const match of markup.matchAll(/<([\w-]+)\b([^>]*?)\bid="([^"]+)"([^>]*?)>/g)){
    const [,tag,pre,id,post]=match,attrs=pre+post;
-   const node={tagName:tag.toUpperCase(),id,checked:/\bchecked\b/.test(attrs),disabled:false,hidden:/\bhidden\b/.test(attrs),value:attrs.match(/\bvalue="([^"]*)"/)?.[1]??'',textContent:'',classList:{toggle(){},add(){},remove(){}},dataset:{},style:{}};
+   const node={tagName:tag.toUpperCase(),id,open:/\bopen\b/.test(attrs),checked:/\bchecked\b/.test(attrs),disabled:false,hidden:/\bhidden\b/.test(attrs),value:attrs.match(/\bvalue="([^"]*)"/)?.[1]??'',textContent:'',classList:{toggle(){},add(){},remove(){}},dataset:{},style:{}};
    let content='';Object.defineProperty(node,'innerHTML',{get:()=>content,set:v=>{content=String(v);parse(content);}});
    nodes.set(id,node);
   }
@@ -131,4 +131,16 @@ test('drive family change preserves compatible Ethernet request and never falls 
 test('motor editor avoids reusing an existing motor identifier after removal',()=>{
  const app=createApp([{...legacy,motors:[{...legacy.motors[0],name:'M1'},{...legacy.motors[0],name:'M3'}]}]);app.run('openSaved(0)');
  app.run('addMotor()');assert.equal(app.nodes.get('n2').value,'M2');
+});
+
+test('motor editor folds existing motors, retains field values, updates header and opens only newly added motor',()=>{
+ const p={...legacy,motors:[{...legacy.motors[0],name:'M1'},{...legacy.motors[0],name:'M2',kw:'2.2',type:'directe'}]};const app=createApp([p]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('motorCard0').open,false);assert.equal(app.nodes.get('motorCard1').open,false);
+ app.nodes.get('motorCard0').open=true;app.nodes.get('n0').value='Ventilador';app.nodes.get('k0').value='11';app.run('updateMotorHeading(0)');
+ assert.equal(app.nodes.get('motorSummaryName0').textContent,'Ventilador');assert.equal(app.nodes.get('motorSummaryPower0').textContent,'11 kW');
+ app.run('foldMotors(false)');assert.equal(app.nodes.get('motorCard0').open,false);assert.equal(app.nodes.get('n0').value,'Ventilador');assert.equal(app.nodes.get('k0').value,'11');
+ app.run('foldMotors(true)');assert.equal(app.nodes.get('motorCard0').open,true);assert.equal(app.nodes.get('motorCard1').open,true);app.run('foldMotors(false)');
+ app.run('addMotor()');assert.equal(app.nodes.get('motorCard0').open,false);assert.equal(app.nodes.get('motorCard1').open,false);assert.equal(app.nodes.get('motorCard2').open,true);assert.equal(app.nodes.get('n0').value,'Ventilador');
+ app.run('removeMotor(1)');assert.equal(app.nodes.get('motorCard0').open,false);assert.equal(app.nodes.get('motorCard1').open,true);assert.equal(app.nodes.get('n0').value,'Ventilador');assert.deepEqual(app.writes,[]);
+ app.run('save()');const saved=JSON.parse(app.storage.get('aee_projects'));assert.equal(saved[0].motors[0].name,'Ventilador');assert.equal(saved[0].motors[0].kw,'11');
 });
