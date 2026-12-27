@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "scope": "TeSys Deca GV2ME, GV2P, GV3P motor circuit breakers.",
   "notes": [
-    "Manufacturer documentation; prices, stock and project-specific selection not assumed."
+    "Manufacturer documentation; prices, stock and project-specific selection not assumed.",
+    "400/415 V breaking capacity per TeSys MKTED210011EN B6/14, B6/17, B6/27; >100 kA values recorded conservatively as 100 kA. Independent candidate; coordination not claimed."
   ],
   "products": [
     {
@@ -22,7 +23,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME01/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME01/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://www.se.com/es/es/product/GV2ME01/",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P01",
@@ -41,7 +47,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P01/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P01/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://www.se.com/es/es/product/GV2P01/",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME02",
@@ -60,7 +71,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME02/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME02/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P02",
@@ -79,7 +95,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P02/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P02/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME03",
@@ -98,7 +119,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME03/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME03/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P03",
@@ -117,7 +143,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P03/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P03/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME04",
@@ -136,7 +167,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME04/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME04/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P04",
@@ -155,7 +191,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P04/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P04/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME05",
@@ -174,7 +215,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME05/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME05/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P05",
@@ -193,7 +239,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P05/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P05/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME06",
@@ -212,7 +263,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME06/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME06/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P06",
@@ -231,7 +287,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P06/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P06/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME07",
@@ -250,7 +311,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME07/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME07/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P07",
@@ -269,7 +335,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P07/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P07/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME08",
@@ -288,7 +359,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME08/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME08/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P08",
@@ -307,7 +383,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P08/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P08/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME10",
@@ -326,7 +407,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME10/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME10/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P10",
@@ -345,7 +431,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P10/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P10/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME14",
@@ -364,7 +455,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME14/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME14/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P14",
@@ -383,7 +479,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P14/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P14/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME16",
@@ -402,7 +503,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME16/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME16/",
+      "breakingCapacity400VacKA": 15,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P16",
@@ -421,7 +527,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P16/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P16/",
+      "breakingCapacity400VacKA": 100,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME20",
@@ -440,7 +551,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME20/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME20/",
+      "breakingCapacity400VacKA": 15,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P20",
@@ -459,7 +575,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P20/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P20/",
+      "breakingCapacity400VacKA": 50,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME21",
@@ -478,7 +599,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME21/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME21/",
+      "breakingCapacity400VacKA": 15,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P21",
@@ -497,7 +623,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P21/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P21/",
+      "breakingCapacity400VacKA": 50,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME22",
@@ -516,7 +647,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME22/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME22/",
+      "breakingCapacity400VacKA": 15,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P22",
@@ -535,7 +671,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P22/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P22/",
+      "breakingCapacity400VacKA": 50,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2ME32",
@@ -554,7 +695,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2ME32/"
+      "productUrl": "https://www.se.com/es/es/product/GV2ME32/",
+      "breakingCapacity400VacKA": 10,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV2P32",
@@ -573,7 +719,12 @@
         "url": "https://productinfo.se.com/nadigest/5c51d645347bdf0001f1f280/Master/17718_MAIN%20%28bookmap%29_0000058904.xml/%24/_17718033_82397",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV2P32/"
+      "productUrl": "https://www.se.com/es/es/product/GV2P32/",
+      "breakingCapacity400VacKA": 50,
+      "terminals": "screw",
+      "thermalTripEquivalent": "10A",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P13",
@@ -586,14 +737,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P13/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P13/",
+      "breakingCapacity400VacKA": 100,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P18",
@@ -606,14 +761,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P18/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P18/",
+      "breakingCapacity400VacKA": 100,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P25",
@@ -626,14 +785,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P25/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P25/",
+      "breakingCapacity400VacKA": 100,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P32",
@@ -646,14 +809,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P32/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P32/",
+      "breakingCapacity400VacKA": 100,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P40",
@@ -666,14 +833,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P40/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P40/",
+      "breakingCapacity400VacKA": 50,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P50",
@@ -686,14 +857,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P50/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P50/",
+      "breakingCapacity400VacKA": 50,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P65",
@@ -706,14 +881,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P65/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P65/",
+      "breakingCapacity400VacKA": 50,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P73",
@@ -726,14 +905,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P73/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P73/",
+      "breakingCapacity400VacKA": 50,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     },
     {
       "ref": "GV3P80",
@@ -746,14 +929,18 @@
       "poles": 3,
       "technology": "thermal-magnetic",
       "handle": "rotary",
-      "terminals": "EverLink",
+      "terminals": "screw",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
         "url": "https://download.se.com/files?p_Doc_Ref=MKTED210011EN",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/GV3P80/"
+      "productUrl": "https://www.se.com/es/es/product/GV3P80/",
+      "breakingCapacity400VacKA": 50,
+      "thermalTripEquivalent": "10",
+      "breakingCapacitySourceUrl": "https://download.se.com/files?filename=Catalog&p_Doc_Ref=MKTED210011EN",
+      "thermalTripSourceUrl": "https://www.se.com/es/es/faqs/FA33397/"
     }
   ]
 }
