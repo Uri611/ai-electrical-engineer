@@ -41,7 +41,7 @@ test('new manufacturer, family, exact CPU and protocol persist through settings 
   const s=vm.runInContext('readPlcSettings()',a.ctx);assert.equal(s.manufacturer,brand);assert.equal(s.preferredCpu,cpu.ref);assert.equal(s.ethernetExtra,2);
  }
 });
-test('Siemens Roda keeps previous candidate and PROFINET counts',async()=>{const a=app();await a.calculate();assert.ok(a.materials()['6ES7214-1AH50-0XB0']);assert.match(a.get('plc').innerHTML,/PROFINET IO requerit: 3/);assert.match(a.exportCSV(),/materials-preliminars\.csv/)});
+test('Siemens Roda keeps previous candidate and PROFINET counts',async()=>{const a=app();await a.calculate();assert.ok(a.materials()['6ES7214-1AH50-0XB0']);assert.match(a.get('plc').innerHTML,/PROFINET IO requerit: 3/);assert.equal(a.exportCSV(),'materials-preliminars-parcial.csv')});
 test('Schneider M221 and Omron CP2E select local digital project without fieldbus',async()=>{
  for(const [brand,family] of [['Schneider','M221'],['Omron','CP2E']]){
   const a=app();a.setProject({manufacturer:brand,family},a.small,{DI:6,DO:4,AI:0,AO:0});await a.calculate();
