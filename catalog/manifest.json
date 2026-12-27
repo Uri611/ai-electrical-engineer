@@ -283,7 +283,19 @@
     {
       "path": "schneider-mcm.json",
       "count": 1
+    },
+    {
+      "path": "siemens-switches.json",
+      "count": 11
+    },
+    {
+      "path": "schneider-switches.json",
+      "count": 7
+    },
+    {
+      "path": "omron-switches.json",
+      "count": 1
     }
   ],
-  "total": 2936
+  "total": 2955
 }
