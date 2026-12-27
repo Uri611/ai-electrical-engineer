@@ -4,7 +4,8 @@
     "Siemens",
     "Schneider Electric",
     "Omron",
-    "Weintek"
+    "Weintek",
+    "Rittal"
   ],
   "updated": "2026-12-27",
   "files": [
@@ -295,7 +296,11 @@
     {
       "path": "omron-switches.json",
       "count": 1
+    },
+    {
+      "path": "rittal-ax.json",
+      "count": 28
     }
   ],
-  "total": 2955
+  "total": 2983
 }

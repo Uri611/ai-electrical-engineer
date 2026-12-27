@@ -1,0 +1,3405 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "6SL3210-1KE11-8UF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 40,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE11-8AF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 41,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE12-3UF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 44,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE12-3AF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 45,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE13-2UF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 53,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE13-2AF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 54,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE14-3UF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 72,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE14-3AF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 73,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE15-8UF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 89,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE15-8AF2": {
+      "w": 73,
+      "h": 268,
+      "d": 171,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 91,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE17-5UF1": {
+      "w": 73,
+      "h": 276,
+      "d": 211,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 132,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE17-5AF1": {
+      "w": 73,
+      "h": 276,
+      "d": 211,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 136,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE18-8UF1": {
+      "w": 73,
+      "h": 276,
+      "d": 211,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 141,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE18-8AF1": {
+      "w": 73,
+      "h": 276,
+      "d": 211,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 146,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE21-3UF1": {
+      "w": 100,
+      "h": 276,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 174,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE21-3AF1": {
+      "w": 100,
+      "h": 276,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 177,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE21-7UF1": {
+      "w": 100,
+      "h": 276,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 240,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE21-7AF1": {
+      "w": 100,
+      "h": 276,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 244,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE22-6UF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 344,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE22-6AF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 349,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE23-2UF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 429,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE23-2AF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 435,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE23-8UF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 493,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE23-8AF1": {
+      "w": 140,
+      "h": 375,
+      "d": 216,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 100,
+      "bottom": 100,
+      "front": 0,
+      "lossW": 503,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE24-4UF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 647,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE24-4AF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 650,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE26-0UF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 927,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE26-0AF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 933,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE27-0UF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1024,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE27-0AF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1032,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE28-4UF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1291,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE28-4AF1": {
+      "w": 200,
+      "h": 708,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1304,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-1UF1": {
+      "w": 275,
+      "h": 850,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1466,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-1AF1": {
+      "w": 275,
+      "h": 850,
+      "d": 248,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1476,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-4UF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1456,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-4AF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1474,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-7UF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1859,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE31-7AF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 1885,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE32-1UF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 2223,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE32-1AF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 2245,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE32-4UF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 2772,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6SL3210-1KE32-4AF1": {
+      "w": 305,
+      "h": 1107,
+      "d": 368,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf#page=56",
+      "top": 300,
+      "bottom": 350,
+      "front": 100,
+      "lossW": 2803,
+      "lossSource": "https://cache.industry.siemens.com/dl/files/116/109818116/att_1354200/v1/G120C_op_instr_0226_en-US.pdf",
+      "basis": "Amb xapa EMC i +11 mm per panell operador; espai vertical conservador."
+    },
+    "6ES7212-1BG50-0XB0": {
+      "w": 70,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1AG50-0XB0": {
+      "w": 70,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1HG50-0XB0": {
+      "w": 70,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1BH50-0XB0": {
+      "w": 80,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1AH50-0XB0": {
+      "w": 80,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1HH50-0XB0": {
+      "w": 80,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1AF50-0XB0": {
+      "w": 70,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1HF50-0XB0": {
+      "w": 70,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1AF50-0XB0": {
+      "w": 80,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1HF50-0XB0": {
+      "w": 80,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7211-1AE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1211c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7211-1BE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1211c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7211-1HE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1211c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1AE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1212c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1BE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1212c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7212-1HE40-0XB0": {
+      "w": 90,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1212c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1AG40-0XB0": {
+      "w": 110,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1214c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1BG40-0XB0": {
+      "w": 110,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1214c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7214-1HG40-0XB0": {
+      "w": 110,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1214c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7215-1AG40-0XB0": {
+      "w": 130,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1215c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7215-1BG40-0XB0": {
+      "w": 130,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1215c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7215-1HG40-0XB0": {
+      "w": 130,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1215c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7217-1AG40-0XB0": {
+      "w": 150,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/technical-specifications/cpu-1217c/general-specifications-and-features",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25
+    },
+    "6ES7221-1BH50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-5BH50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-5HH50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-5BH50-0XB0": {
+      "w": 30,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Cota del model"
+    },
+    "6ES7223-5PH50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-5BL50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-5BL50-1XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-5PL50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-4HF50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7232-4HF50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7233-4HF50-0XB0": {
+      "w": 30,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Cota del model"
+    },
+    "6ES7231-5QF50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5PD50-0XB0": {
+      "w": 50,
+      "h": 125,
+      "d": 100,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_g2_manual_collection_enus_20/comparison-to-s7-1200/comparison-to-s7-1200",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7221-1BF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7221-1BH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1BF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1BH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1BH32-1XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1HF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1XF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7222-1HH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1BH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1BL32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1BL32-1XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1PH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1PL32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7223-1QH32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-4HD32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-4HF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5ND32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7232-4HB32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7232-4HD32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7234-4HE32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5QD32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5QF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5PD32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "6ES7231-5PF32-0XB0": {
+      "w": 70,
+      "h": 100,
+      "d": 75,
+      "zone": "plc",
+      "mount": "din",
+      "source": "https://docs.tia.siemens.cloud/r/simatic_s7_1200_manual_collection_enus_20/installation/installation-guidelines",
+      "top": 25,
+      "bottom": 25,
+      "front": 25,
+      "side": 25,
+      "basis": "Envolupant superior conservadora de la gamma SM, comprovar model."
+    },
+    "cMT2058XH": {
+      "w": 128.0,
+      "h": 102.0,
+      "d": 32.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2058XH",
+      "lossW": 12.24,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2078X": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 35.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2078X",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2108X2": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 38.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2108X2",
+      "lossW": 24.0,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2166X": {
+      "w": 400.0,
+      "h": 263.0,
+      "d": 27.6,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2166X",
+      "lossW": 21.6,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3072XHT (L)": {
+      "w": 200.4,
+      "h": 146.5,
+      "d": 36.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XHT-(L)",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3102X (R)": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 38.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3102X-(R)",
+      "lossW": 24.0,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2102X": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 38.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2102X",
+      "lossW": 10.08,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2128X": {
+      "w": 317.0,
+      "h": 243.0,
+      "d": 41.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2128X",
+      "lossW": 28.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2158X": {
+      "w": 366.0,
+      "h": 293.0,
+      "d": 48.2,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2158X",
+      "lossW": 31.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2168X": {
+      "w": 400.0,
+      "h": 263.0,
+      "d": 31.3,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT2168X",
+      "lossW": 21.6,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3072XH2": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 35.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XH2",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3072XH3": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 36.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XH3",
+      "lossW": 16.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3072XHT": {
+      "w": 200.4,
+      "h": 146.5,
+      "d": 36.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XHT",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3072XP": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 36.9,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XP",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3092X": {
+      "w": 260.6,
+      "h": 203.1,
+      "d": 44.5,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3092X",
+      "lossW": 24.0,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3102X": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 38.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3102X",
+      "lossW": 24.0,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3108XH": {
+      "w": 266.0,
+      "h": 196.0,
+      "d": 40.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3108XH",
+      "lossW": 16.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3108XP": {
+      "w": 266.0,
+      "h": 196.0,
+      "d": 42.7,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3108XP",
+      "lossW": 16.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3152X": {
+      "w": 366.0,
+      "h": 293.0,
+      "d": 51.5,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3152X",
+      "lossW": 31.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3162X": {
+      "w": 400.0,
+      "h": 263.0,
+      "d": 27.6,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3162X",
+      "lossW": 31.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3218XP": {
+      "w": 546.0,
+      "h": 354.0,
+      "d": 47.5,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3218XP",
+      "lossW": 43.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT1106X": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 38.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT1106X",
+      "lossW": 17.28,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8052iP": {
+      "w": 128.0,
+      "h": 102.0,
+      "d": 32.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/MT8052iP",
+      "lossW": 8.4,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8072iP": {
+      "w": 200.4,
+      "h": 146.5,
+      "d": 34.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/MT8072iP",
+      "lossW": 8.4,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8106iP": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 36.4,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/MT8106iP",
+      "lossW": 9.6,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3106XM": {
+      "w": 302.7,
+      "h": 240.0,
+      "d": 116.8,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3106XM",
+      "lossW": 11.52,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3108XP (iV)": {
+      "w": 266.0,
+      "h": 196.0,
+      "d": 42.7,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3108XP-(iV)",
+      "lossW": 16.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3162X (iV)": {
+      "w": 400.0,
+      "h": 263.0,
+      "d": 27.6,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3162X-(iV)",
+      "lossW": 31.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT2058XH (W)": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.24,
+      "source": "https://www.weintek.com/Product/Model/cMT2058XH-(W)"
+    },
+    "cMT3072XP (W)": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 36.9,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3072XP-(W)",
+      "lossW": 19.68,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3108XP (W)": {
+      "w": 266.0,
+      "h": 196.0,
+      "d": 42.7,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3108XP-(W)",
+      "lossW": 16.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT3162X (W)": {
+      "w": 400.0,
+      "h": 263.0,
+      "d": 27.6,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/Product/Model/cMT3162X-(W)",
+      "lossW": 31.2,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT1058XH": {
+      "w": 128.0,
+      "h": 102.0,
+      "d": 32.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/About/NewsDetail/ProductNews-Vol.69",
+      "lossW": null,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "cMT1078X": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 35.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://www.weintek.com/About/NewsDetail/ProductNews-Vol.69",
+      "lossW": null,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8050iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 9.6,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+    },
+    "MT8051iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 10.8,
+      "source": "https://dl.weintek.com/public/MT8000iP/Brochure/iE_XE_iP_Brochure_ENG_20230620_2.pdf#page=4"
+    },
+    "MT8053iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 10.8,
+      "source": "https://dl.weintek.com/public/MT8000iP/Brochure/iE_XE_iP_Brochure_ENG_20230620_2.pdf#page=4"
+    },
+    "MT8070iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 8.4,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+    },
+    "MT8071iE": {
+      "w": 200.3,
+      "h": 146.3,
+      "d": 34.0,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "lossW": 10.8,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8073iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 14.4,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+    },
+    "MT8102iE": {
+      "w": 271.0,
+      "h": 213.0,
+      "d": 36.4,
+      "zone": "door",
+      "mount": "door",
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "lossW": 15.6,
+      "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
+    },
+    "MT8103iE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 15.6,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+    },
+    "MT8090XE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.0,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+    },
+    "MT8092XE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 15.6,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+    },
+    "MT8121XE1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 19.2,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+    },
+    "MT8121XE3": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 36.0,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+    },
+    "MT8150XE": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 28.8,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=5"
+    },
+    "MT8051iP": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 9.6,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=6"
+    },
+    "MT8071iP": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.0,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=6"
+    },
+    "MT8102iP": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 15.6,
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190605.pdf#page=6"
+    },
+    "cMT3072X2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 19.68,
+      "source": "https://dl.weintek.com/public/cMT/eng/Datasheet/cMT3072X2_Datasheet_ENG_20250609.pdf#page=1"
+    },
+    "6AV2123-2DB03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 7.44,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=117"
+    },
+    "6AV2123-2GB03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 10.56,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=117"
+    },
+    "6AV2123-2GA03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.0,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=117"
+    },
+    "6AV2123-2JB03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 10.56,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=119"
+    },
+    "6AV2123-2MB03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 15.6,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=119"
+    },
+    "6AV2123-2MA03-0AX0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 19.2,
+      "source": "https://cache.industry.siemens.com/dl/files/350/90114350/att_904652/v2/HWBasicPanels2GenUS_en-US.pdf#page=119"
+    },
+    "6AV2123-3DB32-0AW0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 11.28,
+      "source": "https://docs.tia.siemens.cloud/r/unified_basic_panels_enus_21/technical-information/technical-specifications/mtp400-mtp700-unified-basic"
+    },
+    "6AV2123-3GB32-0AW0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.24,
+      "source": "https://docs.tia.siemens.cloud/r/unified_basic_panels_enus_21/technical-information/technical-specifications/mtp400-mtp700-unified-basic"
+    },
+    "6AV2123-3KB32-0AW0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 14.4,
+      "source": "https://docs.tia.siemens.cloud/r/unified_basic_panels_enus_21/technical-information/technical-specifications/mtp1000-mtp1200-unified-basic"
+    },
+    "6AV2123-3MB32-0AW0": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 16.08,
+      "source": "https://docs.tia.siemens.cloud/r/unified_basic_panels_enus_21/technical-information/technical-specifications/mtp1000-mtp1200-unified-basic"
+    },
+    "6AV2128-3GB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 24.0,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3GB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 24.0,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3KB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 26.4,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3KB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 26.4,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3MB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 31.2,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3MB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 31.2,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=190"
+    },
+    "6AV2128-3QB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 31.2,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "6AV2128-3QB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 31.2,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "6AV2128-3UB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 40.8,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "6AV2128-3UB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 40.8,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "6AV2128-3XB06-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 36.0,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "6AV2128-3XB36-0AX1": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 36.0,
+      "source": "https://cache.industry.siemens.com/dl/files/041/109977041/att_1308957/v2/HWUnifiedComfortPanelsenUS_en-US.pdf#page=192"
+    },
+    "HMIST6200": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 6.9,
+      "source": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24"
+    },
+    "HMIST6400": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 9,
+      "source": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24"
+    },
+    "HMIST6500": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 12.6,
+      "source": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24"
+    },
+    "HMIST6600": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 18.4,
+      "source": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24"
+    },
+    "HMIST6700": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 18.5,
+      "source": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24"
+    },
+    "NA5-7W001B-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 19,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-7W001S-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 19,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-9W001B-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 23,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-9W001S-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 23,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-12W101B-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 28,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-12W101S-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 28,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-15W101B-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 29,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "NA5-15W101S-V2": {
+      "zone": "door",
+      "mount": "door",
+      "lossW": 29,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44"
+    },
+    "S8VK-G01524": {
+      "w": 22.5,
+      "h": 90,
+      "d": 90,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-G03024": {
+      "w": 32,
+      "h": 90,
+      "d": 90,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-G06024": {
+      "w": 32,
+      "h": 90,
+      "d": 110,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-G12024": {
+      "w": 40,
+      "h": 125,
+      "d": 113,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-G24024": {
+      "w": 60,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-G48024": {
+      "w": 95,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-g",
+      "lossW": null
+    },
+    "S8VK-C06024": {
+      "w": 32,
+      "h": 90,
+      "d": 110,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-c",
+      "lossW": null
+    },
+    "S8VK-C12024": {
+      "w": 40,
+      "h": 125,
+      "d": 113,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-c",
+      "lossW": null
+    },
+    "S8VK-C24024": {
+      "w": 60,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-c",
+      "lossW": null
+    },
+    "S8VK-C48024": {
+      "w": 95,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-c",
+      "lossW": null
+    },
+    "S8VK-S03024": {
+      "w": 32,
+      "h": 90,
+      "d": 90,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-s",
+      "lossW": null
+    },
+    "S8VK-S06024": {
+      "w": 32,
+      "h": 90,
+      "d": 90,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-s",
+      "lossW": null
+    },
+    "S8VK-S12024": {
+      "w": 55,
+      "h": 90,
+      "d": 90,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-s",
+      "lossW": null
+    },
+    "S8VK-S24024": {
+      "w": 38,
+      "h": 124,
+      "d": 122,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-s",
+      "lossW": null
+    },
+    "S8VK-S48024": {
+      "w": 60,
+      "h": 124,
+      "d": 122,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vk-s",
+      "lossW": null
+    },
+    "S8VK-T12024": {
+      "w": 40,
+      "h": 125,
+      "d": 113,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T12024-400": {
+      "w": 40,
+      "h": 125,
+      "d": 113,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T24024": {
+      "w": 60,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T24024-400": {
+      "w": 60,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T48024": {
+      "w": 95,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T48024-400": {
+      "w": 95,
+      "h": 125,
+      "d": 140,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T96024": {
+      "w": 135,
+      "h": 125,
+      "d": 170,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "S8VK-T96024-400": {
+      "w": 135,
+      "h": 125,
+      "d": 170,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://industrial.omron.eu/en/products/s8vkt",
+      "lossW": null
+    },
+    "6GK5005-0BA00-1AB2": {
+      "w": 45,
+      "h": 100,
+      "d": 87,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/069/109978069/att_1310407/v1/BA_SCALANCE-XB-000_78_es-ES.pdf?download=true",
+      "lossW": 1.68
+    },
+    "6GK5008-0BA10-1AB2": {
+      "w": 45,
+      "h": 100,
+      "d": 87,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/069/109978069/att_1310407/v1/BA_SCALANCE-XB-000_78_es-ES.pdf?download=true",
+      "lossW": 2.88
+    },
+    "6GK5005-0GA10-1AB2": {
+      "w": 45,
+      "h": 100,
+      "d": 87,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/069/109978069/att_1310407/v1/BA_SCALANCE-XB-000_78_es-ES.pdf?download=true",
+      "lossW": 10.56
+    },
+    "6GK5008-0GA10-1AB2": {
+      "w": 45,
+      "h": 100,
+      "d": 87,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/069/109978069/att_1310407/v1/BA_SCALANCE-XB-000_78_es-ES.pdf?download=true",
+      "lossW": 12.48
+    },
+    "3RV2011-0AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0BA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0BA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0CA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0CA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0DA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0DA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0EA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0EA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0FA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0FA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0GA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0GA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0HA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0HA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0JA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0JA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-0KA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-0KA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1BA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1BA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1CA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1CA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1DA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1DA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1EA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1EA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1FA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1FA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1GA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1GA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1HA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1HA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1JA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1JA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-1KA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-1KA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4SA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4SA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2011-4AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4AA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4TA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4TA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4BA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4BA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4BA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4CA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4DA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4DA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4DA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4EA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4EA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4NA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4EA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4PA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4PA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4FA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4FA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4PA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4UA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4UA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2021-4FA10": {
+      "w": 45,
+      "h": 97,
+      "d": 92,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4VA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4VA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4HA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4HA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4WA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4WA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4JA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4JA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4XA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4XA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4JA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4JA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4KA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4KA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4KA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4KA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4RA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4RA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2031-4RA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2032-4RA10": {
+      "w": 55,
+      "h": 140,
+      "d": 149,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4YA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4YA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2041-4MA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RV2042-4MA10": {
+      "w": 70,
+      "h": 165,
+      "d": 169,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1093057/v1/SIRIUS_IC10_chap07_English_2022_202201211316151217.pdf#page=19",
+      "basis": "Unitat bàsica de borns de cargol; revisar accessoris."
+    },
+    "3RT2015-1BB41": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2015-1BB42": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2016-1BB41": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2016-1BB42": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2017-1BB41": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2017-1BB42": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2018-1BB41": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2018-1BB42": {
+      "w": 45,
+      "h": 58,
+      "d": 73,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1058575/v1/SIRIUS_IC10_chap03_English_2021_202103301011258869.pdf#page=27",
+      "basis": "Unitat bàsica; revisar accessoris."
+    },
+    "3RT2023-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2023-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2024-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2024-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2025-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2025-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2026-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2026-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2027-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2027-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2028-1BB40": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2028-1BB44": {
+      "w": 45,
+      "h": 85,
+      "d": 107,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=32",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2045-1NB30": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2045-1NB34": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2046-1NB30": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2046-1NB34": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2047-1NB30": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "3RT2047-1NB34": {
+      "w": 70,
+      "h": 140,
+      "d": 152,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/995/109771995/att_1311261/v1/SIRIUS_IC10_chap03_English_2025_202501240947246584.pdf#page=38",
+      "basis": "Unitat DC bàsica; revisar accessoris."
+    },
+    "6EP3333-7LB00-0AX0": {
+      "w": 35,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3333-7SB00-0AX0": {
+      "w": 35,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3334-7SB00-3AX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3336-7SB00-3AX0": {
+      "w": 70,
+      "h": 135,
+      "d": 155,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3333-7SC00-0AX0": {
+      "w": 35,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3334-7SC00-3AX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3336-7SC00-3AX0": {
+      "w": 70,
+      "h": 135,
+      "d": 155,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109765577/A5E44623264-2-76_MANUAL_SITOP-PSU6200-1AC_en-US.pdf#page=69",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3433-7SB00-0AX0": {
+      "w": 35,
+      "h": 135,
+      "d": 125,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109778425/A5E44623402-3-76_MANUAL_SITOP-PSU6200-3AC_en-US.pdf#page=63",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3434-7SB00-3AX0": {
+      "w": 45,
+      "h": 135,
+      "d": 155,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109778425/A5E44623402-3-76_MANUAL_SITOP-PSU6200-3AC_en-US.pdf#page=63",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3436-7SB00-3AX0": {
+      "w": 70,
+      "h": 135,
+      "d": 155,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109778425/A5E44623402-3-76_MANUAL_SITOP-PSU6200-3AC_en-US.pdf#page=63",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    },
+    "6EP3437-7SB00-3AX0": {
+      "w": 95,
+      "h": 135,
+      "d": 155,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/cs/attachments/109778425/A5E44623402-3-76_MANUAL_SITOP-PSU6200-3AC_en-US.pdf#page=63",
+      "top": 45,
+      "bottom": 45,
+      "basis": "Altura de muntatge 225 mm; repartiment conservador de l’espai."
+    }
+  }
+}
