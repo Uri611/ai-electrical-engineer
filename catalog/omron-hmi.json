@@ -28,7 +28,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-7W001B-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "197 x 141 mm (+0.5/0 mm)"
     },
     {
       "ref": "NA5-7W001S-V2",
@@ -53,7 +57,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-7W001S-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "197 x 141 mm (+0.5/0 mm)"
     },
     {
       "ref": "NA5-9W001B-V2",
@@ -78,7 +86,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-9W001B-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "261 x 166 mm (+1/0 mm)"
     },
     {
       "ref": "NA5-9W001S-V2",
@@ -103,7 +115,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-9W001S-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "261 x 166 mm (+1/0 mm)"
     },
     {
       "ref": "NA5-12W101B-V2",
@@ -128,7 +144,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-12W101B-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "310 x 221 mm (+1/0 mm)"
     },
     {
       "ref": "NA5-12W101S-V2",
@@ -153,7 +173,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-12W101S-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "310 x 221 mm (+1/0 mm)"
     },
     {
       "ref": "NA5-15W101B-V2",
@@ -178,7 +202,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-15W101B-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "392 x 268 mm (+1/0 mm)"
     },
     {
       "ref": "NA5-15W101S-V2",
@@ -203,7 +231,11 @@
         "url": "https://industrial.omron.eu/en/products/na",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/na"
+      "productUrl": "https://industrial.omron.eu/en/products/NA5-15W101S-V2",
+      "powerSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1#page=44",
+      "mountSourceUrl": "https://files.omron.eu/downloads/latest/manual/en/v128_na-series_programmable_terminal_hardware_%28-v2%29_users_manual_en.pdf?v=1",
+      "engineering": "Sysmac Studio",
+      "panelCutoutMm": "392 x 268 mm (+1/0 mm)"
     },
     {
       "ref": "NB3Q-TW00B-V1",
@@ -213,7 +245,6 @@
       "model": "NB3Q-TW00B-V1",
       "displaySizeIn": 3.5,
       "resolution": "320x240",
-      "maxPowerW": 3,
       "ethernetPorts": 0,
       "rs232": 1,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -228,7 +259,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 3,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "119 x 93 mm"
     },
     {
       "ref": "NB3Q-TW01B-V1",
@@ -238,7 +274,6 @@
       "model": "NB3Q-TW01B-V1",
       "displaySizeIn": 3.5,
       "resolution": "320x240",
-      "maxPowerW": 4,
       "ethernetPorts": 1,
       "rs232": 1,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -253,7 +288,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 4,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "119 x 93 mm"
     },
     {
       "ref": "NB5Q-TW00B-V1",
@@ -261,9 +301,8 @@
       "family": "NB-V1",
       "category": "hmi",
       "model": "NB5Q-TW00B-V1",
-      "displaySizeIn": 5.6,
+      "displaySizeIn": 5.7,
       "resolution": "320x240",
-      "maxPowerW": 6,
       "ethernetPorts": 0,
       "rs232": 2,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -278,7 +317,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 6,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "172.4 x 131 mm"
     },
     {
       "ref": "NB5Q-TW01B-V1",
@@ -286,9 +330,8 @@
       "family": "NB-V1",
       "category": "hmi",
       "model": "NB5Q-TW01B-V1",
-      "displaySizeIn": 5.6,
+      "displaySizeIn": 5.7,
       "resolution": "320x240",
-      "maxPowerW": 7,
       "ethernetPorts": 1,
       "rs232": 2,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -303,7 +346,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 7,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "172.4 x 131 mm"
     },
     {
       "ref": "NB7W-TW00B-V1",
@@ -313,7 +361,6 @@
       "model": "NB7W-TW00B-V1",
       "displaySizeIn": 7,
       "resolution": "800x480",
-      "maxPowerW": 7,
       "ethernetPorts": 0,
       "rs232": 2,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -328,7 +375,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 7,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "191 x 137 mm"
     },
     {
       "ref": "NB7W-TW01B-V1",
@@ -338,7 +390,6 @@
       "model": "NB7W-TW01B-V1",
       "displaySizeIn": 7,
       "resolution": "800x480",
-      "maxPowerW": 7,
       "ethernetPorts": 1,
       "rs232": 2,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -353,7 +404,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 7,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "191 x 137 mm"
     },
     {
       "ref": "NB10W-TW01B-V1",
@@ -363,7 +419,6 @@
       "model": "NB10W-TW01B-V1",
       "displaySizeIn": 10.1,
       "resolution": "1024x600",
-      "maxPowerW": 8,
       "ethernetPorts": 1,
       "rs232": 2,
       "serial": "RS422/RS485 capability (do not sum independently)",
@@ -378,7 +433,12 @@
         "url": "https://industrial.omron.eu/en/products/nb",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/nb"
+      "productUrl": "https://industrial.omron.eu/en/products/nb",
+      "powerConsumptionW": 8,
+      "powerSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "mountSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/v107_nb-series_setup_manual_en.pdf#page=90",
+      "engineering": "NB-Designer",
+      "panelCutoutMm": "258 x 200 mm"
     }
   ]
 }
