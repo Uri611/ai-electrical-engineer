@@ -271,7 +271,15 @@
     {
       "path": "schneider-gv-magnetic-drives.json",
       "count": 9
+    },
+    {
+      "path": "omron-j7mn.json",
+      "count": 26
+    },
+    {
+      "path": "schneider-general-extra.json",
+      "count": 18
     }
   ],
-  "total": 2891
+  "total": 2935
 }
