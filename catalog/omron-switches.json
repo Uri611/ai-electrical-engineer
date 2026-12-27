@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "scope": "Industrial Ethernet switch shortlist: 24 V DC, copper RJ45 in cabinet, non-PoE.",
+  "notes": [
+    "W4S1-05D: QoS EtherNet/IP, sense IGMP snooping, VLAN, STP o SNMP. Només candidat Ethernet / EtherNet/IP unicast declarat. No confondre amb unions EtherCAT."
+  ],
+  "products": [
+    {
+      "ref": "W4S1-05D",
+      "manufacturer": "Omron",
+      "family": "W4S1",
+      "category": "switch-industrial",
+      "model": "W4S1-05D",
+      "rj45Ports": 5,
+      "gigabitRJ45Ports": 0,
+      "managed": false,
+      "igmpSnooping": false,
+      "ethernetIPQoS": true,
+      "profinetClass": null,
+      "ethernetIPProfile": true,
+      "supplyVDC": 24,
+      "poe": false,
+      "switchCurrent24mA": 70,
+      "switchPowerBasis": "Consum de fitxa 70 mA / 1,68 W màxim a 24 V DC.",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.ia.omron.com/products/family/3829/specification.html",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://automation.omron.com/en/us/products/family/W4S1/W4S1-05D",
+      "powerSourceUrl": "https://www.ia.omron.com/products/family/3829/specification.html",
+      "supplyMinVDC": 20.4,
+      "supplyMaxVDC": 28.8,
+      "comboRJ45Ports": 0,
+      "opticalPorts": 0,
+      "profinetDiagnostics": false
+    }
+  ]
+}
