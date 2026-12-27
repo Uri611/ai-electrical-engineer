@@ -17,9 +17,9 @@
  const refCmp=(a,b)=>a.ref.localeCompare(b.ref);
  function estimate(motorRows,expectedCount){
   if(!Array.isArray(motorRows)||motorRows.length!==expectedCount)return {known:false,amps:null,knownMotors:0,totalMotors:expectedCount,estimated:true};
-  const amps=motorRows.map(r=>r.type==='G120C'?r.drive?.inputA:r.type==='directe'?r.motorA:null);
+  const amps=motorRows.map(r=>r.type==='directe'?r.motorA:r.drive?.inputA);
   const known=amps.filter(positive).length;
-  return {known:known===expectedCount,amps:known===expectedCount?amps.reduce((a,b)=>a+b,0):null,knownMotors:known,totalMotors:expectedCount,estimated:motorRows.some(r=>r.estimated||r.type==='G120C')};
+  return {known:known===expectedCount,amps:known===expectedCount?amps.reduce((a,b)=>a+b,0):null,knownMotors:known,totalMotors:expectedCount,estimated:motorRows.some(r=>r.estimated||r.type!=='directe')};
  }
  function settings(raw={}){
   return {ib:'',iz:'',ikMax:'',ikMin:'',poles:'',breakerType:'auto',curve:'',switchMode:'pending',switchKW:'',rcdMode:'pending',rcdType:'',rcdSensitivity:'',rcdTrip:'',rcdDesign:false,...raw};
@@ -82,7 +82,7 @@
   if(s.rcdMode==='pending')r.missing.push('Necessitat del diferencial general pendent de l’estudi de xarxa i defecte a terra.');
   else if(s.rcdMode==='not-required')r.notes.push('Diferencial general no requerit segons la declaració del projecte; no s’ha validat l’esquema de terra ni els circuits que requereixen diferencial.');
   else if(s.rcdMode==='specified'){
-   if(driveCount>0)r.missing.push('G120C presents: no es dimensiona automàticament un diferencial general compartit. Cal validar protecció tipus B, dispositiu recomanat, corrents de fuga i agrupació segons Siemens.');
+   if(driveCount>0)r.missing.push('Variadors presents: no es dimensiona automàticament un diferencial general compartit. Cal validar el tipus, dispositiu recomanat, corrents de fuga i agrupació segons fabricant (G120C: tipus B quan el manual ho exigeix).');
    else if(!r.breaker)r.missing.push('Diferencial pendent de la protecció de sobrecorrent.');
    else if(s.poles==='3P')r.missing.push('Alimentació sense neutre: connexió i circuit de prova del diferencial no verificats en aquest selector.');
    else if(!s.rcdDesign||!['A','F','B','B+'].includes(s.rcdType)||!positive(readNumber(s.rcdSensitivity))||!['instantaneous','short-time delayed (K)','super-resistant K','SIGRES K','selective (S)','selective S'].includes(s.rcdTrip))r.missing.push('Cal declarar tipus, sensibilitat, retard i haver verificat els requisits del diferencial.');
@@ -93,7 +93,7 @@
     else r.notes.push('5SV3 RCCB: no incorpora protecció de sobrecorrent. Verificar protecció assignada i poder condicional de curtcircuit amb la combinació exacta, corrent de fuga, IΔn, temps i selectivitat. No és una validació del diferencial.');
    }
   }else r.missing.push('Opció de diferencial no vàlida.');
-  if(driveCount>0)r.notes.push('Els variadors conserven la seva protecció individual d’entrada. No s’ha verificat la coordinació de l’interruptor general amb aquests dispositius; consultar el manual G120C.');
+  if(driveCount>0)r.notes.push('Els variadors conserven la seva protecció individual d’entrada. No s’ha verificat la coordinació de l’interruptor general amb aquests dispositius; consultar els manuals de cada fabricant.');
   return finish();
  }
  return {settings,choice,estimate,catalogFiles,sources};
