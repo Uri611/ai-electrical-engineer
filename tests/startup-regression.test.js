@@ -40,9 +40,9 @@ test('new cabinet settings save and reopen the same project without affecting ot
 test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
  const app=createApp([legacy]);
  const [c,e]=await app.run('loadCabData()');
- assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,2930);
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,2981);
  await app.run('loadCatalog()');
- assert.match(app.nodes.get('catalogCount').textContent,/2958 amb cotes/);
+ assert.match(app.nodes.get('catalogCount').textContent,/3009 amb cotes/);
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
@@ -99,4 +99,36 @@ test('cabinet extra material stays separate and case-insensitive duplicates are 
  assert.match(app.nodes.get('bom').innerHTML,/Equipament addicional declarat/);
  const o=JSON.parse(app.run('JSON.stringify(bomOverrideRows())'));assert.equal(o[1][1],'101');
  assert.deepEqual(app.writes,[]);
+});
+test('new motor editor restores all control types, protocol and preferences without changing stored data',async()=>{
+ const p={...legacy,motors:[
+  {name:'M1',type:'ATV320',kw:'7.5',plate:'14',formFactor:'compact',controlMode:'ethernet-ip',driveProtectionManufacturer:'Schneider Electric',driveProtectionRef:'GV2L32',protectionFeedback:true},
+  {name:'M2',type:'soft',kw:'2.2',plate:'4.15',softBrand:'Siemens',softDuty:'normal',softService:'S4',softStartSeconds:'3',softStartMultiplier:'3',softStartsPerHour:'3',softOnPercent:'20',softAmbientC:'30',softAltitudeM:'500',softControlSupply:'24dc',softControlCurrentmA:'60'},
+  {name:'M3',type:'directe',kw:'3',plate:'6',protectionManufacturer:'Omron',contactorManufacturer:'Schneider Electric'}
+ ],plcConfig:{manufacturer:'Schneider',family:'auto',driveNetwork:'ethernet-ip'}};
+ const app=createApp([p]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('t0').value,'variador');assert.equal(app.nodes.get('cMode0').value,'ethernet-ip');assert.equal(app.nodes.get('dpr0').value,'GV2L32');
+ assert.equal(app.nodes.get('t1').value,'soft');assert.equal(app.nodes.get('softl1').hidden,false);assert.equal(app.nodes.get('softsoftStartSeconds1').value,'3');
+ assert.equal(app.nodes.get('t2').value,'directe');assert.equal(app.nodes.get('vl2').hidden,true);
+ await app.run('calculate()');
+ const bom=JSON.parse(app.run('JSON.stringify(materials)'));
+ assert.equal(bom['ATV320U75N4C'].n,1);assert.equal(bom.VW3A3616.n,1);assert.equal(bom.VW3A3600.n,1);assert.equal(bom.GV2L32.n,1);assert.equal(bom.GVAN11.n,1);
+ assert.equal(bom['3RW3014-1BB04'].n,1);assert.equal(bom['3RV2011-1HA10'],undefined);assert.equal(bom['J77MN-11S'].n,1);
+ const r=app.nodes.get('motorResults').innerHTML;
+ assert.match(r,/Arrencador suau/);assert.match(r,/protecció tèrmica externa|protecció de sobrecàrrega externa/i);assert.match(r,/Ethernet · EtherNet\/IP/);
+ assert.match(app.nodes.get('power').innerHTML,/Comandament dels arrencadors suaus.*0.06 A/s);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
+ // Persist only when user saves, all fields restored on reopening.
+ app.run('save()');const after=JSON.parse(app.storage.get('aee_projects'));
+ assert.equal(after[0].motors[0].driveProtectionRef,'GV2L32');assert.equal(after[0].motors[1].softStartSeconds,'3');
+ const again=createApp(after);again.run('openSaved(0)');assert.equal(again.nodes.get('softsoftStartSeconds1').value,'3');
+});
+test('drive family change preserves compatible Ethernet request and never falls back to wired silently',()=>{
+ const app=createApp([{...legacy,motors:[{name:'M1',type:'ATV320',kw:'7.5',plate:'14',controlMode:'profinet'}]}]);app.run('openSaved(0)');
+ app.nodes.get('v0').value='ATV340';app.run('motorFamilyChanged(0)');assert.equal(app.nodes.get('cMode0').value,'profinet');
+ app.nodes.get('v0').value='MX2';app.run('motorFamilyChanged(0)');assert.equal(app.nodes.get('cMode0').value,'pending');
+});
+test('motor editor avoids reusing an existing motor identifier after removal',()=>{
+ const app=createApp([{...legacy,motors:[{...legacy.motors[0],name:'M1'},{...legacy.motors[0],name:'M3'}]}]);app.run('openSaved(0)');
+ app.run('addMotor()');assert.equal(app.nodes.get('n2').value,'M2');
 });

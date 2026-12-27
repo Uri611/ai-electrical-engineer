@@ -159,7 +159,7 @@
     },
     {
       "path": "schneider-atv340-630.json",
-      "count": 39
+      "count": 50
     },
     {
       "path": "schneider-iid.json",
@@ -271,7 +271,7 @@
     },
     {
       "path": "schneider-gv-magnetic-drives.json",
-      "count": 9
+      "count": 12
     },
     {
       "path": "omron-j7mn.json",
@@ -300,7 +300,19 @@
     {
       "path": "rittal-ax.json",
       "count": 28
+    },
+    {
+      "path": "motor-auxiliaries.json",
+      "count": 3
+    },
+    {
+      "path": "motor-network-accessories.json",
+      "count": 13
+    },
+    {
+      "path": "soft-starters.json",
+      "count": 28
     }
   ],
-  "total": 2983
+  "total": 3041
 }

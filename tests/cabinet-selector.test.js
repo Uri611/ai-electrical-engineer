@@ -9,7 +9,7 @@ test('28 unique manufacturer armari refs; physical plate and depth are smaller t
 });
 test('all dimension keys correspond to catalogue refs; manifest has no duplicate records',()=>{
  const man=require('../catalog/manifest.json'),p=man.files.flatMap(f=>{let rows=JSON.parse(fs.readFileSync(path.join(__dirname,'../catalog',f.path),'utf8')).products;assert.equal(rows.length,f.count);return rows;});
- assert.equal(p.length,2983);assert.equal(p.length,man.total);assert.equal(new Set(p.map(x=>x.ref)).size,p.length);
+ assert.equal(p.length,3041);assert.equal(p.length,man.total);assert.equal(new Set(p.map(x=>x.ref)).size,p.length);
  const refs=new Set(p.map(x=>x.ref));assert.ok(Object.keys(entries).every(k=>refs.has(k)));
 });
 test('known selection yields smallest candidate, explicit confirmation needed for BOM',()=>{
@@ -59,4 +59,11 @@ test('thermal no fake zero or airflow at tiny delta; altitude uses conservative 
  assert.equal(C.choose(cat,entries,material,{...tc,lossMode:'total',totalLoss:1000,target:34}).thermal.flow,null);
  assert.equal(C.choose(cat,entries,material,{...tc,lossMode:'total',totalLoss:1000,ventilation:false}).thermal.flow,null);
  assert.equal(C.choose(cat,entries,material,{...tc,lossMode:'total',totalLoss:1000,thermalConfirmed:false}).thermal.flow,null);
+});
+test('lateral motor accessories widen matched exact host, preserve BOM, leave thermal data pending',()=>{
+ const h='3RV2011-1GA10',a='3RV2901-1A',mats={[h]:{desc:'Guardamotor',n:2},[a]:{desc:'Auxiliar',n:2,attachedTo:{[h]:2},assembly:{w:9.5,h:90,d:70,source:'https://example.com/doc'}}};
+ const e={[h]:{w:45,h:97,d:92,zone:'power',mount:'din',lossW:3}};
+ const r=C.combineAuxiliaries(mats,e);assert.equal(r.entries[h].w,54.5);assert.equal(r.entries[h].h,97);assert.equal(r.entries[h].d,92);assert.equal(r.entries[h].lossW,null);assert.ok(!r.materials[a]);assert.equal(mats[a].n,2);assert.equal(e[h].w,45);
+ const mismatch=C.combineAuxiliaries({...mats,[h]:{...mats[h],n:3}},e);assert.ok(mismatch.materials[a]);assert.equal(mismatch.entries[h].w,45);
+ const manual=C.combineAuxiliaries(mats,e,[{type:'override',ref:a}]);assert.ok(manual.materials[a]);
 });

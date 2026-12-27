@@ -75,6 +75,7 @@ function choose(products,config={},ctx={}){
  if(!['budget','total'].includes(mode))missing.push('Mode de càlcul no vàlid.');
  if(mode==='total'){
   const total=val(config.total);add('Consum total declarat (totes les càrregues de la font)',valid(total,0.001,10000)?total:null);
+  if(ctx.soft?.active){notes.push('El consum total declarat ha d’incloure comandaments d’arrencadors suaus i interfícies a 24 V; no se sumen dues vegades.');if(!valid(ctx.soft.amps,0,10000))missing.push('Consum de comandament dels arrencadors suaus pendent; declara’l a Motors.');else if(total!==null&&total<ctx.soft.amps+(ctx.hmi?.amps??0)+(ctx.safety?.amps??0)+(ctx.network?.amps??0))missing.push('Consum total inferior al subtotal conegut de comandaments i altres equips.');}
   if(ctx.hmi?.enabled){notes.push('El mode total ha d’incloure la HMI seleccionada; no s’hi suma dues vegades.');if(ctx.hmi.amps!=null&&total!==null&&total<ctx.hmi.amps)missing.push('El consum total declarat és inferior al consum conegut de la HMI.');}
   if(ctx.safety?.active){notes.push('El consum total declarat ha d’incloure els equips de seguretat i la HMI, si n’hi ha; no se sumen dues vegades.');if(!valid(ctx.safety.amps,0.001,10000))missing.push('Consum de seguretat pendent.');else if(total!==null&&total<ctx.safety.amps+(ctx.hmi?.amps??0))missing.push('El consum total és inferior al subtotal conegut de seguretat i HMI.');}
   if(ctx.network?.active){notes.push('El consum total declarat ha d’incloure el switch de xarxa, si n’hi ha. No se suma dues vegades.');if(!valid(ctx.network.amps,0.001,10000))missing.push('Consum del switch pendent.');else if(total!==null&&total<ctx.network.amps+(ctx.hmi?.enabled?ctx.hmi.amps??0:0)+(ctx.safety?.active?ctx.safety.amps??0:0))missing.push('El consum total és inferior al subtotal conegut de switch, seguretat i HMI.');}
@@ -90,6 +91,7 @@ function choose(products,config={},ctx={}){
   if(!Array.isArray(config.loads)||!config.loads.length)missing.push('Revisa les càrregues externes; declara explícitament les que no existeixen.');
   if(ctx.hmi?.enabled){add(ctx.hmi.label??'HMI del projecte',ctx.hmi.amps??null,ctx.hmi.source);}
   if(ctx.safety?.active)add(ctx.safety.label??'Equips de seguretat · consum declarat',valid(ctx.safety.amps,0.001,10000)?ctx.safety.amps:null);
+  if(ctx.soft?.active){add('Comandament dels arrencadors suaus i interfícies (declarat a Motors)',valid(ctx.soft.amps,0,10000)?ctx.soft.amps:null);notes.push('Aquest consum ja és a la línia automàtica; no el dupliquis en càrregues manuals.');}
   if(ctx.network?.active)add(ctx.network.label??'Switch del projecte',valid(ctx.network.amps,0.001,10000)?ctx.network.amps:null,ctx.network.source);
   for(const row of Array.isArray(config.loads)?config.loads:[]){
    if(ctx.network?.active&&String(row?.name??'').trim().toLowerCase()==='switches i comunicacions'){if(!blank(row?.qty)&&Number(row.qty)!==0){hmiConflict=true;missing.push('La fila manual Switches i comunicacions pot duplicar el switch seleccionat. Deixa-la buida o a 0; afegeix altres equips de comunicació en una altra fila.');}continue;}
@@ -106,7 +108,7 @@ function choose(products,config={},ctx={}){
  if(!valid(reserve,0,100))missing.push('Reserva entre 0 i 100%.');
  if(!valid(available,1,100))missing.push('Capacitat disponible entre 1 i 100% després de desclassificació.');
  const known=ceilmA(lines.reduce((sum,row)=>sum+(row.amps??0),0));
- const loadComplete=(!ctx.network?.active||valid(ctx.network.amps,0.001,10000))&&(!ctx.safety?.active||valid(ctx.safety.amps,0.001,10000))&&!hmiConflict&&lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
+ const loadComplete=(!ctx.soft?.active||valid(ctx.soft.amps,0,10000))&&(!ctx.network?.active||valid(ctx.network.amps,0.001,10000))&&(!ctx.safety?.active||valid(ctx.safety.amps,0.001,10000))&&!hmiConflict&&lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
  const load=loadComplete?known:null;
  if(load===0)missing.push('El consum declarat és zero; no es proposa cap font.');
  const required=load!==null&&valid(reserve,0,100)?ceilmA(load*(1+reserve/100)):null;

@@ -52,6 +52,18 @@
     {
       "path": "cabinet-dimensions-weintek-1.json",
       "count": 17
+    },
+    {
+      "path": "cabinet-dimensions-siemens-7.json",
+      "count": 14
+    },
+    {
+      "path": "cabinet-dimensions-schneider-4.json",
+      "count": 36
+    },
+    {
+      "path": "cabinet-dimensions-omron-4.json",
+      "count": 1
     }
   ]
 }

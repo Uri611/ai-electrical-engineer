@@ -25,7 +25,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 1.8,
+      "ldInputA": 2.1,
+      "ndMccbRatingA": 5,
+      "ldMccbRatingA": 5,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4004-E",
@@ -113,7 +119,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 3.6,
+      "ldInputA": 4.3,
+      "ndMccbRatingA": 5,
+      "ldMccbRatingA": 10,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4007-E",
@@ -201,7 +213,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 5.2,
+      "ldInputA": 5.9,
+      "ndMccbRatingA": 10,
+      "ldMccbRatingA": 10,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4015-E",
@@ -289,7 +307,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 6.5,
+      "ldInputA": 8.1,
+      "ndMccbRatingA": 10,
+      "ldMccbRatingA": 15,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4022-E",
@@ -377,7 +401,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 7.7,
+      "ldInputA": 9.4,
+      "ndMccbRatingA": 15,
+      "ldMccbRatingA": 15,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4030-E",
@@ -465,7 +495,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 11,
+      "ldInputA": 13.3,
+      "ndMccbRatingA": 20,
+      "ldMccbRatingA": 20,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4040-E",
@@ -553,7 +589,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 16.9,
+      "ldInputA": 20,
+      "ndMccbRatingA": 30,
+      "ldMccbRatingA": 30,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4055-E",
@@ -619,7 +661,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 18.8,
+      "ldInputA": 24,
+      "ndMccbRatingA": 30,
+      "ldMccbRatingA": 50,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4075-E",
@@ -685,7 +733,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 29.4,
+      "ldInputA": 38,
+      "ndMccbRatingA": 50,
+      "ldMccbRatingA": 60,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4110-E",
@@ -751,7 +805,13 @@
         "url": "https://industrial.omron.eu/en/products/mx2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://industrial.omron.eu/en/products/mx2"
+      "productUrl": "https://industrial.omron.eu/en/products/mx2",
+      "ndInputA": 35.9,
+      "ldInputA": 44,
+      "ndMccbRatingA": 60,
+      "ldMccbRatingA": 75,
+      "inputSourceUrl": "https://assets.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf?v=1#page=103",
+      "inputNotes": "Calibre MCCB recomanat pel manual; referència i corba no verificades. No substituir per un guardamotor genèric."
     },
     {
       "ref": "3G3MX2-A4150-E",

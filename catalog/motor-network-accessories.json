@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "ref": "VW3A3627",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?filename=Instruction+sheet&p_Doc_Ref=S1A45591#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A3627/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "PROFINET",
+      "compatibility": "ATV320 B/C (C amb VW3A3600; FW variador ≥ V2.7IE23 i targeta ≥ V1.6IE01); ATV340 N4 modular o N4E >22 kW (≥ V1.1IE02 i ≥ V1.6IE01); ATV630 (≥ V1.1IE01 i ≥ V1.3IE01). Muntatge al variador; confirmar conjunt."
+    },
+    {
+      "ref": "VW3A3616",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://www.se.com/es/es/faqs/FA304878/",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A3616/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "EtherNet/IP / Modbus TCP",
+      "compatibility": "ATV320 B/C; C amb adaptador VW3A3600. Verificar firmware actual segons manual NVE41313 i taula S1A45591. Muntatge al variador; confirmar conjunt."
+    },
+    {
+      "ref": "VW3A3600",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://www.se.com/es/es/faqs/FAQ000174186/",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/uk/en/product/VW3A3600/mechanical-adapter-for-communication-module-for-atv320-compact-drive/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "Adaptador mecànic",
+      "compatibility": "ATV320 C compacte, necessari per connectar el mòdul de comunicació; no cal als B book. Muntatge al variador; confirmar conjunt."
+    },
+    {
+      "ref": "VW3A3720",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?filename=Instruction+sheet&p_Doc_Ref=S1A45591#page=3",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A3720/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "EtherNet/IP / Modbus TCP",
+      "compatibility": "ATV630: FW variador ≥ V1.5IE11/targeta ≥ V1.8IE12; des de V2.2IE24 targeta ≥ V1.15IE18. Modbus TCP natiu ja disponible sense targeta. Muntatge al variador; confirmar conjunt."
+    },
+    {
+      "ref": "3G3AX-MX2-EIP-A",
+      "manufacturer": "Omron",
+      "family": "MX2 EV2 · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://files.omron.eu/downloads/latest/manual/en/i361_mx2_ethernet_ip_option_board_users_manual_en.pdf?v=0#page=15",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/3G3MX2-A4075-EV2",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "EtherNet/IP",
+      "widthMm": 68,
+      "heightMm": 58,
+      "depthMm": 45,
+      "compatibility": "MX2 EV2; verificar revisió/firmware, fitxer EDS i dimensió total del conjunt. No és dispositiu de seguretat. Muntatge al variador."
+    },
+    {
+      "ref": "P1-PN",
+      "manufacturer": "Omron",
+      "family": "RX2 · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf#page=27",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/3G3RX2-A4075",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "PROFINET",
+      "compatibility": "RX2; targeta PROFINET. Verificar firmware, GSDML i conjunt muntat."
+    },
+    {
+      "ref": "P1-EN",
+      "manufacturer": "Omron",
+      "family": "RX2 · comunicacions",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf#page=27",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/3G3RX2-A4075",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "network": "Modbus TCP",
+      "compatibility": "RX2; targeta Modbus TCP; NO és EtherNet/IP. Verificar firmware i conjunt muntat."
+    },
+    {
+      "ref": "VW3A4551",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4551/",
+      "priceEUR": null,
+      "inductanceMH": 10,
+      "widthMm": 100,
+      "heightMm": 135,
+      "depthMm": 60,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    },
+    {
+      "ref": "VW3A4552",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4552/",
+      "priceEUR": null,
+      "inductanceMH": 4,
+      "widthMm": 130,
+      "heightMm": 155,
+      "depthMm": 90,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    },
+    {
+      "ref": "VW3A4553",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4553/",
+      "priceEUR": null,
+      "inductanceMH": 2,
+      "widthMm": 130,
+      "heightMm": 155,
+      "depthMm": 90,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    },
+    {
+      "ref": "VW3A4554",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4554/",
+      "priceEUR": null,
+      "inductanceMH": 1,
+      "widthMm": 155,
+      "heightMm": 170,
+      "depthMm": 135,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    },
+    {
+      "ref": "VW3A4555",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4555/",
+      "priceEUR": null,
+      "inductanceMH": 0.5,
+      "widthMm": 180,
+      "heightMm": 210,
+      "depthMm": 165,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    },
+    {
+      "ref": "VW3A4556",
+      "manufacturer": "Schneider Electric",
+      "family": "Altivar · reactàncies de línia",
+      "category": "accessori-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/VW3A4556/",
+      "priceEUR": null,
+      "inductanceMH": 0.3,
+      "widthMm": 270,
+      "heightMm": 210,
+      "depthMm": 180,
+      "dimensionsSourceUrl": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "compatibility": "Reactància obligatòria per a determinats ATV340 en règim ND. Verificar distàncies de muntatge, pèrdues i cablejat.",
+      "verification": "manufacturer_catalog_or_manual"
+    }
+  ]
+}

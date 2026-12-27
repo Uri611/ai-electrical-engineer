@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "3RV2901-1A": {
+      "w": 9.5,
+      "h": 90,
+      "d": 70,
+      "zone": null,
+      "mount": null,
+      "source": "https://simplicityhub.siemens.com/id/en/products/sirius-auxiliary-switch-can-be-mounted-on-the-side-1-no1-nc-screw-terminal-for-prod0000096447",
+      "basis": "Muntatge lateral al guardamotor; no és un equip DIN independent."
+    },
+    "3RW4024-1BB04": {
+      "w": 45,
+      "h": 125,
+      "d": 154,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 2,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4026-1BB04": {
+      "w": 45,
+      "h": 125,
+      "d": 154,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 8,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4027-1BB04": {
+      "w": 45,
+      "h": 125,
+      "d": 154,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 13,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4028-1BB04": {
+      "w": 45,
+      "h": 125,
+      "d": 154,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 19,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4036-1BB04": {
+      "w": 55,
+      "h": 144,
+      "d": 170,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 6,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4037-1BB04": {
+      "w": 55,
+      "h": 144,
+      "d": 170,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 12,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4038-1BB04": {
+      "w": 55,
+      "h": 144,
+      "d": 170,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 15,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4046-1BB04": {
+      "w": 70,
+      "h": 160,
+      "d": 188,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 12,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW4047-1BB04": {
+      "w": 70,
+      "h": 160,
+      "d": 188,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=86",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 21,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW3013-1BB04": {
+      "w": 45,
+      "h": 95,
+      "d": 151,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=97",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 0.25,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW3014-1BB04": {
+      "w": 45,
+      "h": 95,
+      "d": 151,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=97",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 0.5,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW3016-1BB04": {
+      "w": 45,
+      "h": 95,
+      "d": 151,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=97",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 1,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    },
+    "3RW3017-1BB04": {
+      "w": 45,
+      "h": 95,
+      "d": 151,
+      "zone": null,
+      "mount": null,
+      "source": "https://cache.industry.siemens.com/dl/files/998/109771998/att_1167307/v1/SIRIUS_IC10_chap06_English_2024_202401251610381706.pdf#page=97",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 2,
+      "lossSource": "https://support.industry.siemens.com/dl/files/095/38752095/att_1310811/v1/Manual_softstarter_3RW30_3RW40_en-US.pdf#page=85"
+    }
+  }
+}

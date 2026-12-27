@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "GVAN11": {
+      "w": 9.3,
+      "h": 89,
+      "d": 66,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.se.com/uk/en/product/GVAN11/tesys-gv2-gv3-auxiliary-contact-block-1-no-%2B-1-nc/",
+      "basis": "Muntatge lateral al guardamotor; no és un equip DIN independent."
+    },
+    "VW3A4551": {
+      "w": 100,
+      "h": 135,
+      "d": 60,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "VW3A4552": {
+      "w": 130,
+      "h": 155,
+      "d": 90,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "VW3A4553": {
+      "w": 130,
+      "h": 155,
+      "d": 90,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "VW3A4554": {
+      "w": 155,
+      "h": 170,
+      "d": 135,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "VW3A4555": {
+      "w": 180,
+      "h": 210,
+      "d": 165,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "VW3A4556": {
+      "w": 270,
+      "h": 210,
+      "d": 180,
+      "zone": "drive",
+      "mount": "plate",
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=67",
+      "basis": "Reactància de línia; verificar espais de muntatge i ventilació segons manual."
+    },
+    "ATS430D17S6": {
+      "w": 130,
+      "h": 273,
+      "d": 169,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 2,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430D32S6": {
+      "w": 130,
+      "h": 273,
+      "d": 169,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 6,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430D47S6": {
+      "w": 130,
+      "h": 273,
+      "d": 194,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 12,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430D62S6": {
+      "w": 160,
+      "h": 283,
+      "d": 230,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 6,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430D75S6": {
+      "w": 160,
+      "h": 283,
+      "d": 230,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 8,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430D88S6": {
+      "w": 160,
+      "h": 289,
+      "d": 230,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 11,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C11S6": {
+      "w": 160,
+      "h": 289,
+      "d": 230,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 18,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C14S6": {
+      "w": 160,
+      "h": 356,
+      "d": 231,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 19,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C17S6": {
+      "w": 160,
+      "h": 356,
+      "d": 231,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 28,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C21S6": {
+      "w": 206,
+      "h": 443,
+      "d": 261,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 35,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C25S6": {
+      "w": 206,
+      "h": 443,
+      "d": 261,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 47,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C32S6": {
+      "w": 206,
+      "h": 443,
+      "d": 261,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 46,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C41S6": {
+      "w": 206,
+      "h": 443,
+      "d": 261,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 76,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C48S6": {
+      "w": 304,
+      "h": 455,
+      "d": 296,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 81,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "ATS430C59S6": {
+      "w": 304,
+      "h": 455,
+      "d": 296,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=44",
+      "basis": "Cotes de fabricant; muntatge vertical i marges de ventilació del model a verificar.",
+      "lossW": 122,
+      "lossSource": "https://download.se.com/files?p_Doc_Ref=DIA2ED2240602EN&p_File_name=Catalog+Altivar+Soft+Starter+ATS430+for+standard+machine+in+industry.pdf#page=22"
+    },
+    "GV2L20": {
+      "w": 45,
+      "h": 89,
+      "d": 97,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://download.se.com/files?p_Doc_Ref=GV2L20_DATASHEET_WW_en-WW&p_File_Name=GV2L20_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+      "basis": "Unitat bàsica segons fitxa del fabricant; accessori lateral afegit al conjunt."
+    },
+    "GV3L65": {
+      "w": 55,
+      "h": 132,
+      "d": 136,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://download.se.com/files?p_Doc_Ref=GV3L65_DATASHEET_WW_en-WW&p_File_Name=GV3L65_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+      "basis": "Unitat bàsica segons fitxa del fabricant; accessori lateral afegit al conjunt."
+    },
+    "GV2L32": {
+      "w": 45,
+      "h": 89,
+      "d": 97,
+      "zone": "power",
+      "mount": "din",
+      "source": "https://download.se.com/files?p_Doc_Ref=GV2L32_DATASHEET_WW_en-WW&p_File_Name=GV2L32_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+      "basis": "Unitat bàsica segons fitxa del fabricant; accessori lateral afegit al conjunt."
+    },
+    "ATV340U07N4": {
+      "w": 85,
+      "h": 398,
+      "d": 232.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U15N4": {
+      "w": 85,
+      "h": 398,
+      "d": 232.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U22N4": {
+      "w": 85,
+      "h": 398,
+      "d": 232.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U30N4": {
+      "w": 85,
+      "h": 398,
+      "d": 232.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U40N4": {
+      "w": 85,
+      "h": 398,
+      "d": 232.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U55N4": {
+      "w": 110,
+      "h": 398,
+      "d": 234,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340U75N4": {
+      "w": 110,
+      "h": 398,
+      "d": 234,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340D11N4": {
+      "w": 180,
+      "h": 541,
+      "d": 249,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340D15N4": {
+      "w": 180,
+      "h": 541,
+      "d": 249,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340D18N4": {
+      "w": 180,
+      "h": 541,
+      "d": 249,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    },
+    "ATV340D22N4": {
+      "w": 180,
+      "h": 541,
+      "d": 249,
+      "zone": null,
+      "mount": null,
+      "source": "https://download.se.com/files?p_Doc_Ref=DIA2ED2160701EN&p_File_name=Catalog+Altivar+Machine+ATV340+Variable+speed+drives.pdf#page=63",
+      "basis": "Unitat modular amb placa EMC; afegir profunditat del mòdul i cablejat segons conjunt instal·lat. Muntatge pendent."
+    }
+  }
+}

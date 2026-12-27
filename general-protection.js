@@ -24,7 +24,7 @@
  const refCmp=(a,b)=>a.ref.localeCompare(b.ref);
  function estimate(motorRows,expectedCount){
   if(!Array.isArray(motorRows)||motorRows.length!==expectedCount)return {known:false,amps:null,knownMotors:0,totalMotors:expectedCount,estimated:true};
-  const amps=motorRows.map(r=>r.type==='directe'?r.motorA:r.drive?.inputA);
+  const amps=motorRows.map(r=>r.type==='directe'?r.motorA:r.type==='soft'?(r.softStarter&&!r.estimated?r.motorA:null):r.drive?.inputA);
   const known=amps.filter(positive).length;
   return {known:known===expectedCount,amps:known===expectedCount?amps.reduce((a,b)=>a+b,0):null,knownMotors:known,totalMotors:expectedCount,estimated:motorRows.some(r=>r.estimated||r.type!=='directe')};
  }
@@ -49,7 +49,7 @@
   return false;
  }
  function choice(data,raw={},context={}){
-  const s=settings(raw),ib=readNumber(s.ib),iz=readNumber(s.iz),ikMax=readNumber(s.ikMax),ikMin=readNumber(s.ikMin),switchKW=readNumber(s.switchKW),driveCount=context.driveCount??0;
+  const s=settings(raw),ib=readNumber(s.ib),iz=readNumber(s.iz),ikMax=readNumber(s.ikMax),ikMin=readNumber(s.ikMin),switchKW=readNumber(s.switchKW),driveCount=context.driveCount??0,softCount=context.softCount??0;
   const r={breaker:null,breakerAlternatives:[],isolator:null,rcd:null,missing:[],notes:[],complete:false,settings:s,ib,iz,ikMax,ikMin};
   const finish=()=>{r.complete=!!r.breaker&&r.missing.length===0;return r};
   if(!manufacturers.includes(s.manufacturer)){r.missing.push('Fabricant sense cobertura verificada al selector de proteccions generals; no es substitueix automàticament per una altra marca.');return finish()}
@@ -95,6 +95,7 @@
   else if(s.rcdMode==='not-required')r.notes.push('Diferencial general no requerit segons la declaració del projecte; no s’ha validat l’esquema de terra ni els circuits que requereixen diferencial.');
   else if(s.rcdMode==='specified'){
    if(driveCount>0)r.missing.push('Variadors presents: no es dimensiona automàticament un diferencial general compartit. Cal validar el tipus, dispositiu recomanat, corrents de fuga i agrupació segons fabricant (G120C: tipus B quan el manual ho exigeix).');
+   else if(softCount>0)r.missing.push('Arrencadors suaus presents: cal verificar condicions i tipus de diferencial amb els manuals i l’estudi de terra abans de seleccionar-lo.');
    else if(!r.breaker)r.missing.push('Diferencial pendent de la protecció de sobrecorrent.');
    else if(s.poles==='3P')r.missing.push('Alimentació sense neutre: connexió i circuit de prova del diferencial no verificats en aquest selector.');
    else if(!s.rcdDesign||!['A','F','B','B+'].includes(s.rcdType)||!positive(readNumber(s.rcdSensitivity))||!['instantaneous','short-time delayed (K)','super-resistant K','SIGRES K','selective (S)','selective S'].includes(s.rcdTrip))r.missing.push('Cal declarar tipus, sensibilitat, retard i haver verificat els requisits del diferencial.');
@@ -105,6 +106,7 @@
     else r.notes.push(r.rcd.family+' RCCB: no incorpora protecció de sobrecorrent. Verificar protecció assignada i poder condicional de curtcircuit amb la combinació exacta, corrent de fuga, IΔn, temps i selectivitat. No és una validació del diferencial.');
    }
   }else r.missing.push('Opció de diferencial no vàlida.');
+  if(softCount>0)r.notes.push('Els arrencadors suaus requereixen verificar la protecció de línia i la coordinació a l’arrencada. La suma nominal de corrent no inclou el pic d’arrencada.');
   if(driveCount>0)r.notes.push('Els variadors conserven la seva protecció individual d’entrada. No s’ha verificat la coordinació de l’interruptor general amb aquests dispositius; consultar els manuals de cada fabricant.');
   return finish();
  }

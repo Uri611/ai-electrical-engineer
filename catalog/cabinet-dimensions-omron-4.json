@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "3G3AX-MX2-EIP-A": {
+      "w": 68,
+      "h": 58,
+      "d": 45,
+      "zone": null,
+      "mount": null,
+      "source": "https://files.omron.eu/downloads/latest/manual/en/i361_mx2_ethernet_ip_option_board_users_manual_en.pdf?v=0#page=15",
+      "basis": "Targeta muntada al variador; cotes del conjunt pendents de confirmar."
+    }
+  }
+}

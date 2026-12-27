@@ -1,8 +1,5 @@
 {
   "schemaVersion": 1,
-  "manufacturer": "Schneider Electric",
-  "family": "TeSys GV2L / GV3L",
-  "category": "proteccio-variador",
   "products": [
     {
       "ref": "GV2L07",
@@ -15,11 +12,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L07_DATASHEET_WW_en-WW&p_File_Name=GV2L07_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L07/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 39
     },
     {
       "ref": "GV2L08",
@@ -32,11 +30,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L08_DATASHEET_WW_en-WW&p_File_Name=GV2L08_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L08/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 74
     },
     {
       "ref": "GV2L10",
@@ -49,11 +48,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L10_DATASHEET_WW_en-WW&p_File_Name=GV2L10_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L10/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 91
     },
     {
       "ref": "GV2L14",
@@ -66,11 +66,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L14_DATASHEET_WW_en-WW&p_File_Name=GV2L14_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L14/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 149
     },
     {
       "ref": "GV2L16",
@@ -83,11 +84,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L16_DATASHEET_WW_en-WW&p_File_Name=GV2L16_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L16/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 253.4
     },
     {
       "ref": "GV2L22",
@@ -100,11 +102,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L22_DATASHEET_WW_en-WW&p_File_Name=GV2L22_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV2L22/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 388.3
     },
     {
       "ref": "GV3L32",
@@ -117,11 +120,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV3L32_DATASHEET_WW_en-WW&p_File_Name=GV3L32_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV3L32/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 448
     },
     {
       "ref": "GV3L40",
@@ -134,11 +138,12 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV3L40_DATASHEET_WW_en-WW&p_File_Name=GV3L40_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV3L40/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 560
     },
     {
       "ref": "GV3L50",
@@ -151,11 +156,78 @@
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
       "source": {
-        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "url": "https://download.se.com/files?p_Doc_Ref=GV3L50_DATASHEET_WW_en-WW&p_File_Name=GV3L50_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
         "checkedOn": "2026-12-27"
       },
       "productUrl": "https://www.se.com/es/es/product/GV3L50/",
-      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora.",
+      "instantaneousTripA": 700
+    },
+    {
+      "ref": "GV2L20",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L20_DATASHEET_WW_en-WW&p_File_Name=GV2L20_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L20/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "ratedA": 18,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "instantaneousTripA": 341,
+      "breakingCapacity400VacKA": 50,
+      "widthMm": 45,
+      "heightMm": 89,
+      "depthMm": 97,
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora."
+    },
+    {
+      "ref": "GV3L65",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3L",
+      "category": "proteccio-variador",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=GV3L65_DATASHEET_WW_en-WW&p_File_Name=GV3L65_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3L65/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "ratedA": 65,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "instantaneousTripA": 910,
+      "breakingCapacity400VacKA": 50,
+      "widthMm": 55,
+      "heightMm": 132,
+      "depthMm": 136,
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora."
+    },
+    {
+      "ref": "GV2L32",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 32,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "instantaneousTripA": 537.6,
+      "breakingCapacity400VacKA": 50,
+      "widthMm": 45,
+      "heightMm": 89,
+      "depthMm": 97,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=GV2L32_DATASHEET_WW_en-WW&p_File_Name=GV2L32_DATASHEET_WW_en-WW.pdf&p_enDocType=Product+Data+Sheet",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L32/",
+      "notes": "Referència candidata només quan apareix a la taula OEM de combinació amb el variador; confirmar la versió exacta i la coordinació. El llindar magnètic de la fitxa de producte GV2L pot discrepar de taules antigues: no és una consigna verificadora."
     }
   ]
 }

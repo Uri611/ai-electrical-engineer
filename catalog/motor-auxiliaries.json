@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "ref": "3RV2901-1A",
+      "manufacturer": "Siemens",
+      "family": "SIRIUS 3RV2 · accessoris",
+      "category": "auxiliar-guardamotor",
+      "source": {
+        "url": "https://support.industry.siemens.com/cs/attachments/109747419/Katalog_Kernsortiment_2025-2026.pdf#page=56",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://simplicityhub.siemens.com/id/en/products/sirius-auxiliary-switch-can-be-mounted-on-the-side-1-no1-nc-screw-terminal-for-prod0000096447",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "auxNO": 1,
+      "auxNC": 1,
+      "assemblyWidthMm": 9.5,
+      "widthMm": 9.5,
+      "heightMm": 90,
+      "depthMm": 70,
+      "mountNote": "Muntatge lateral esquerre; contacte d'estat, no de dispar",
+      "dimensionsSourceUrl": "https://simplicityhub.siemens.com/id/en/products/sirius-auxiliary-switch-can-be-mounted-on-the-side-1-no1-nc-screw-terminal-for-prod0000096447",
+      "compatibleFrames": [
+        "S00",
+        "S0",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "ref": "GVAN11",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca · accessoris",
+      "category": "auxiliar-guardamotor",
+      "source": {
+        "url": "https://www.se.com/uk/en/product/GVAN11/tesys-gv2-gv3-auxiliary-contact-block-1-no-%2B-1-nc/",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GVAN11/",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "auxNO": 1,
+      "auxNC": 1,
+      "assemblyWidthMm": 9.3,
+      "widthMm": 9.3,
+      "heightMm": 89,
+      "depthMm": 66,
+      "mountNote": "Muntatge lateral esquerre; contacte d'estat, no de dispar; corrent mínim 5 mA i tensió mínima 17 V",
+      "compatibleFamilies": [
+        "TeSys Deca GV2ME",
+        "TeSys Deca GV2P",
+        "TeSys Deca GV3P",
+        "TeSys Deca GV2L",
+        "TeSys Deca GV3L"
+      ]
+    },
+    {
+      "ref": "J77MN-11S",
+      "manufacturer": "Omron",
+      "family": "J7MN · accessoris",
+      "category": "auxiliar-guardamotor",
+      "source": {
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j08e_j7mn_motor_protection_circuit_breaker_datasheet_en.pdf#page=3",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://industrial.omron.eu/en/products/j7mn",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "auxNO": 1,
+      "auxNC": 1,
+      "assemblyWidthMm": 9,
+      "mountNote": "Muntatge lateral esquerre; contacte d'estat, no de dispar; prolongació lateral 9 mm sobre envolupant del guardamotor segons dibuixos",
+      "dimensionsSourceUrl": "https://files.omron.eu/downloads/latest/datasheet/en/j08e_j7mn_motor_protection_circuit_breaker_datasheet_en.pdf#page=12",
+      "compatiblePrefixes": [
+        "J7MN-3P-",
+        "J7MN-3R-",
+        "J7MN-6R-",
+        "J7MN-9R-"
+      ]
+    }
+  ]
+}

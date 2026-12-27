@@ -4,6 +4,26 @@ const num=(v,min=0,max=100000)=>v!==''&&v!==null&&v!==undefined&&Number.isFinite
 const zones=['drive','power','plc','control','terminal','door'];
 const labels={drive:'Variadors',power:'Potència',plc:'PLC i mòduls locals',control:'Control',terminal:'Borns',door:'Porta'};
 const defaults={mode:'auto',ip:'55',reserve:20,edge:20,sideDuct:60,rowDuct:60,gap:10,front:30,doorGap:30,manualW:'',manualH:'',manualD:'',manualDoorW:'',manualDoorH:'',confirmed:false,rows:[],thermal:false,ambient:'',target:'',altitude:'',lossMode:'components',totalLoss:'',extraLoss:'',thermalConfirmed:false,ventilation:false};
+// A side-mounted auxiliary is counted in the BOM but placed with its exact host.
+// Only combine when ALL quantities can be matched, data are valid and no manual
+// override was declared for the accessory itself. Otherwise leave it pending.
+function combineAuxiliaries(materials,entries,rows=[]){
+ const result={materials:{...materials},entries:{...entries},notes:[]};
+ const overrides=new Set((rows??[]).filter(r=>r.type==='override').map(r=>String(r.ref??'').trim().toUpperCase()));
+ const used=new Set();
+ for(const [ref,m] of Object.entries(materials)){
+  const a=m.assembly,hosts=Object.entries(m.attachedTo??{});
+  if(!a||!hosts.length||overrides.has(ref.toUpperCase())||!Number.isFinite(a.w)||a.w<=0||typeof a.source!=='string'||!a.source.startsWith('https://'))continue;
+  if(hosts.reduce((n,[,qty])=>n+qty,0)!==m.n||hosts.some(([host,qty])=>used.has(host)||!Number.isInteger(qty)||qty!==materials[host]?.n||!['power','control'].includes(entries[host]?.zone)||!['din','plate'].includes(entries[host]?.mount)||!['w','h','d'].every(k=>Number.isFinite(entries[host]?.[k])&&entries[host][k]>0)))continue;
+  for(const [host] of hosts){
+   used.add(host);const d=result.entries[host];
+   // A host override is defined as total envelope; the catalogue baseline nevertheless includes the documented width.
+   result.entries[host]={...d,w:d.w+a.w,h:Math.max(d.h,a.h??0),d:Math.max(d.d,a.d??0),lossW:null,basis:(d.basis??'Cotes de catàleg')+' + '+a.w+' mm d’auxiliar lateral '+ref+'; validar conjunt.'};
+  }
+  delete result.materials[ref];result.notes.push(ref+': '+m.n+' auxiliars inclosos físicament dins l’envolupant dels guardamotors corresponents; es mantenen com a referència separada al material. '+a.source);
+ }
+ return result;
+}
 function dimensions(materials,entries,rows){
  const issues=[],items=[],overrides=new Map(),extras=[];
  for(const raw of rows??[]){
@@ -101,5 +121,5 @@ function choose(catalog,entries,materials,raw,upstreamPartial=false){
  const complete=!d.missing.length&&!d.issues.length&&config.confirmed===true&&!upstreamPartial&&parts.length>0;
  return {...d,thermal:t,config:c,parts,selected:fits[0]??null,alternatives:fits.slice(1,4),complete,upstreamPartial,addToBOM:complete&&!!fits[0]?.q.ref};
 }
-return {choose,fit,thermal,dimensions,defaults,labels};
+return {choose,fit,thermal,dimensions,combineAuxiliaries,defaults,labels};
 });
