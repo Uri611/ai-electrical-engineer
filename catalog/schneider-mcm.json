@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "scope": "Modicon MCM safety controller; exact base unit only.",
+  "notes": [
+    "Physical F-DI and OSSD pairs, not equivalent to individual relay contacts. Expansion, program and complete function validation pending."
+  ],
+  "products": [
+    {
+      "ref": "XPSMCMCP0802",
+      "manufacturer": "Schneider Electric",
+      "family": "Modicon MCM",
+      "category": "rele-seguretat",
+      "model": "XPSMCMCP0802",
+      "supply": "24VDC",
+      "fdi": 8,
+      "ossdPairs": 2,
+      "restartInputs": 2,
+      "testOutputs": 4,
+      "statusOutputs": 2,
+      "terminals": "screw",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://download.se.com/files?p_Doc_Ref=DIA3ED2140901EN&p_File_name=Modicon+MCM+Modular+Safety+Controller+Catalog.pdf#page=20",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/XPSMCMCP0802/"
+    }
+  ]
+}
