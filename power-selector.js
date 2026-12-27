@@ -51,8 +51,12 @@ function coilLoad(rows,expected){
  if(!Number.isInteger(expected)||expected<0||!Array.isArray(rows)||rows.length!==expected)return {label:'Bobines dels motors directes · pendent de seleccionar',amps:null};
  if(expected===0)return {label:'Bobines dels motors directes · cap',amps:0};
  const refs=rows.map(r=>r?.contactor?.ref);
- if(refs.some(ref=>ref!=='3RT2015-1BB41'))return {label:'Bobines directes ('+refs.map(r=>r||'pendent').join(', ')+') · consum pendent de fitxa',amps:null};
- return {label:expected+' × 3RT2015-1BB41 · 4 W/bobina a 24 V, totes simultànies',amps:ceilmA(expected*4/24),source:coilSource};
+ if(refs.every(ref=>ref==='3RT2015-1BB41'))return {label:expected+' × 3RT2015-1BB41 · 4 W/bobina a 24 V, totes simultànies',amps:ceilmA(expected*4/24),source:coilSource};
+ const coils=rows.map(r=>{const c=r?.contactor;if(c?.ref==='3RT2015-1BB41')return {ref:c.ref,w:4,source:coilSource};if(!c||!valid(c.coilPowerW24V,0.01,10000)||typeof c.coilPowerSourceUrl!=='string'||!/^https:\/\/(?:www\.se\.com|download\.se\.com|productinfo\.se\.com|industrial\.omron\.eu|assets\.omron\.eu|files\.omron\.eu|www\.ia\.omron\.com|sieportal\.siemens\.com|cache\.industry\.siemens\.com|simplicityhub\.siemens\.com)\//.test(c.coilPowerSourceUrl))return null;return {ref:c.ref,w:c.coilPowerW24V,source:c.coilPowerSourceUrl};});
+ if(coils.some(c=>!c))return {label:'Bobines directes ('+refs.map(r=>r||'pendent').join(', ')+') · consum pendent de fitxa',amps:null};
+ const groups={};for(const c of coils){groups[c.ref]??={w:c.w,n:0};groups[c.ref].n++;}
+ const watts=coils.reduce((n,c)=>n+c.w,0),sources=[...new Set(coils.map(c=>c.source))];
+ return {label:'Bobines directes · '+Object.entries(groups).map(([ref,c])=>c.n+' × '+ref+' ('+c.w+' W)').join('; ')+' · tancament/manteniment declarat, totes simultànies a 24 V',amps:ceilmA(watts/24),source:sources.length===1?sources[0]:undefined};
 }
 function allowed(product,feed,brand){
  if(!product||product.category!=='font'||product.outputVDC!==24||!brands.includes(product.manufacturer)||brand!=='auto'&&brand!==product.manufacturer||!valid(product.outputA,0.01,1000)||product.lifecycle)return false;
