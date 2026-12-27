@@ -27,7 +27,12 @@
         "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/HMIST6200/"
+      "productUrl": "https://www.se.com/es/es/product/HMIST6200/",
+      "panelCutoutMm": "118.5 x 92.5 mm",
+      "mountSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=26",
+      "powerSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24",
+      "frontIP": "IP65F",
+      "engineering": "EcoStruxure Operator Terminal Expert"
     },
     {
       "ref": "HMIST6400",
@@ -51,7 +56,12 @@
         "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/HMIST6400/"
+      "productUrl": "https://www.se.com/es/es/product/HMIST6400/",
+      "panelCutoutMm": "190 x 135 mm",
+      "mountSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=26",
+      "powerSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24",
+      "frontIP": "IP65F",
+      "engineering": "EcoStruxure Operator Terminal Expert"
     },
     {
       "ref": "HMIST6500",
@@ -75,7 +85,12 @@
         "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/HMIST6500/"
+      "productUrl": "https://www.se.com/es/es/product/HMIST6500/",
+      "panelCutoutMm": "255 x 185 mm",
+      "mountSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=26",
+      "powerSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24",
+      "frontIP": "IP65F",
+      "engineering": "EcoStruxure Operator Terminal Expert"
     },
     {
       "ref": "HMIST6600",
@@ -99,7 +114,12 @@
         "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/HMIST6600/"
+      "productUrl": "https://www.se.com/es/es/product/HMIST6600/",
+      "panelCutoutMm": "295 x 217 mm",
+      "mountSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=26",
+      "powerSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24",
+      "frontIP": "IP65F",
+      "engineering": "EcoStruxure Operator Terminal Expert"
     },
     {
       "ref": "HMIST6700",
@@ -123,7 +143,12 @@
         "url": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/BM_Aurora%20Magelis%20HMIST%20User%20Manual_57d08d23_T001969321.xml/$/TPC_Aurora_DisplaySpecs_57d08d23_T001966713",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/HMIST6700/"
+      "productUrl": "https://www.se.com/es/es/product/HMIST6700/",
+      "panelCutoutMm": "394 x 250 mm",
+      "mountSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=26",
+      "powerSourceUrl": "https://productinfo.se.com/harmony_st6/harmony-st6-user-manual/English/EIO0000003527-05.pdf#page=24",
+      "frontIP": "IP65F",
+      "engineering": "EcoStruxure Operator Terminal Expert"
     }
   ]
 }
