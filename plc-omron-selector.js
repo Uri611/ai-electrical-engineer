@@ -148,7 +148,7 @@ function select(data,requirements,settings={},context={}){
  if(pref!=='auto'&&(!prefEntry||s.family!=='auto'&&s.family!==prefEntry.family))return fail('CPU preferida no vàlida per a la família Omron.',base,needed);
  const active=s.family==='auto'?families:[s.family],problems=[],candidates=[];
  for(const family of active){
-  const pool=cpuOptions.filter(x=>x.family===family&&(pref==='auto'||pref===x.ref)).map(x=>byRef.get(x.ref)).filter(Boolean);
+  const pool=cpuOptions.filter(x=>x.family===family&&(pref==='auto'||pref===x.ref)).map(x=>byRef.get(x.ref)).filter(p=>p&&(s.hmiEthernet!==true||(p.ethernetPorts>0||p.ethernetIPPorts>0)));
   if(!pool.length){problems.push(family+': CPU no disponible al catàleg o no correspon a la preferència.');continue;}
   if(family==='CP2E'&&network.total){problems.push('CP2E: Ethernet FINS/TCP no és EtherNet/IP scanner; no controla els G120C en aquesta xarxa.');continue;}
   if(family==='NX1P2'){
