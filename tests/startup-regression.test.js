@@ -37,3 +37,13 @@ test('new cabinet settings save and reopen the same project without affecting ot
  const data=JSON.parse(app.storage.get('aee_projects'));assert.equal(data.length,2);assert.equal(data[0].cabinetConfig.enabled,true);assert.equal(data[0].cabinetConfig.ip,'66');assert.equal(data[0].cabinetConfig.reserve,'25');assert.deepEqual(data[1],other);
  const restored=createApp(data);restored.run('openSaved(0)');assert.equal(restored.nodes.get('cabEnabled').value,'yes');assert.equal(restored.nodes.get('cabIP').value,'66');
 });
+test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
+ const app=createApp([legacy]);
+ const [c,e]=await app.run('loadCabData()');
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,2930);
+ await app.run('loadCatalog()');
+ assert.match(app.nodes.get('catalogCount').textContent,/2958 amb cotes/);
+ app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
+ assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
+});

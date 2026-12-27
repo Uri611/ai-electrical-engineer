@@ -1686,7 +1686,7 @@
       "zone": "door",
       "mount": "door",
       "lossW": 9.6,
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4"
     },
     "MT8051iE": {
       "zone": "door",
@@ -1704,7 +1704,7 @@
       "zone": "door",
       "mount": "door",
       "lossW": 8.4,
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4"
     },
     "MT8071iE": {
       "w": 200.3,
@@ -1712,7 +1712,7 @@
       "d": 34.0,
       "zone": "door",
       "mount": "door",
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4",
       "lossW": 10.8,
       "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
     },
@@ -1720,7 +1720,7 @@
       "zone": "door",
       "mount": "door",
       "lossW": 14.4,
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4"
     },
     "MT8102iE": {
       "w": 271.0,
@@ -1728,7 +1728,7 @@
       "d": 36.4,
       "zone": "door",
       "mount": "door",
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5",
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4",
       "lossW": 15.6,
       "basis": "Gruix total (reserva conservadora de profunditat interior); potència elèctrica nominal, si consta."
     },
@@ -1736,7 +1736,7 @@
       "zone": "door",
       "mount": "door",
       "lossW": 15.6,
-      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=5"
+      "source": "https://dl.weintek.com/public/MT8000iE/Brochure/iE_XE_mTV_iP_Brochure_ENG_20190111.pdf#page=4"
     },
     "MT8090XE": {
       "zone": "door",

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "cabinet-dimensions-siemens-1.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-siemens-2.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-siemens-3.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-siemens-4.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-siemens-5.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-siemens-6.json",
+      "count": 135
+    },
+    {
+      "path": "cabinet-dimensions-schneider-1.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-schneider-2.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-schneider-3.json",
+      "count": 141
+    },
+    {
+      "path": "cabinet-dimensions-omron-1.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-omron-2.json",
+      "count": 250
+    },
+    {
+      "path": "cabinet-dimensions-omron-3.json",
+      "count": 97
+    },
+    {
+      "path": "cabinet-dimensions-weintek-1.json",
+      "count": 17
+    }
+  ]
+}
