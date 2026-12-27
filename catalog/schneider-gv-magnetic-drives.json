@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "manufacturer": "Schneider Electric",
+  "family": "TeSys GV2L / GV3L",
+  "category": "proteccio-variador",
+  "products": [
+    {
+      "ref": "GV2L07",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 2.5,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L07/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV2L08",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 4,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L08/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV2L10",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 6.3,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L10/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV2L14",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 10,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L14/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV2L16",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 14,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L16/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV2L22",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV2L",
+      "category": "proteccio-variador",
+      "ratedA": 25,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV2L22/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV3L32",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3L",
+      "category": "proteccio-variador",
+      "ratedA": 32,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3L32/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV3L40",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3L",
+      "category": "proteccio-variador",
+      "ratedA": 40,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3L40/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    },
+    {
+      "ref": "GV3L50",
+      "manufacturer": "Schneider Electric",
+      "family": "TeSys Deca GV3L",
+      "category": "proteccio-variador",
+      "ratedA": 50,
+      "poles": 3,
+      "technology": "magnetic only; no thermal overload protection",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://ckm-content.se.com/ckmContent/sfc/servlet.shepherd/document/download/0691H00000CqN1fQAF#page=2",
+        "checkedOn": "2026-12-27"
+      },
+      "productUrl": "https://www.se.com/es/es/product/GV3L50/",
+      "notes": "Candidat de combinació ATV320 segons taula Schneider; validar SCCR i condicions exactes. Protecció tèrmica del motor al variador."
+    }
+  ]
+}
