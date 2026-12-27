@@ -57,6 +57,7 @@
    if(outputType(s.variant)==='relay'&&!/relay/.test(cpu.variant||''))return false;
   }
   if(s.serialPorts>0&&(!int(cpu.serialPorts)||s.serialPorts>Math.min(s.serialType==='rs232'?1:Infinity,cpu.serialPorts)))return false;
+  if(s.hmiEthernet===true&&!(cpu.ethernetPorts>0))return false;
   if(devices>scannerLimit(cpu))return false;
   return [cpu.di,cpu.dq,cpu.ai,cpu.aq].every(int);
  }
