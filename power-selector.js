@@ -64,13 +64,14 @@ function allowed(product,feed,brand){
  return ['S8VK-G','S8VK-S','S8VK-T'].includes(product.family)&&!product.variant;
 }
 function choose(products,config={},ctx={}){
- const missing=[],lines=[],notes=[];
+ const missing=[],lines=[],notes=[];let hmiConflict=false;
  const mode=config.mode??(!blank(config.total)?'total':'budget');
  const feed=config.feed??'',brand=config.brand??'auto',reserve=val(config.reserve??20),available=val(config.available??100);
  const add=(label,amps,source)=>{lines.push({label,amps,source});if(amps===null)missing.push(label);};
  if(!['budget','total'].includes(mode))missing.push('Mode de càlcul no vàlid.');
  if(mode==='total'){
   const total=val(config.total);add('Consum total declarat (totes les càrregues de la font)',valid(total,0.001,10000)?total:null);
+  if(ctx.hmi?.enabled){notes.push('El mode total ha d’incloure la HMI seleccionada; no s’hi suma dues vegades.');if(ctx.hmi.amps!=null&&total!==null&&total<ctx.hmi.amps)missing.push('El consum total declarat és inferior al consum conegut de la HMI.');}
  }else{
   const plc=plcLoad(ctx.cpuRef),coils=coilLoad(ctx.directRows,ctx.directCount);
   for(const [auto,override,title] of [[plc,config.plcManual,'PLC i mòduls (valor manual)'],[coils,config.coilManual,'Bobines dels motors directes (valor manual)']]){
@@ -79,7 +80,9 @@ function choose(products,config={},ctx={}){
    else add(title,valid(n,0,10000)?n:null);
   }
   if(!Array.isArray(config.loads)||!config.loads.length)missing.push('Revisa les càrregues externes; declara explícitament les que no existeixen.');
+  if(ctx.hmi?.enabled){add(ctx.hmi.label??'HMI del projecte',ctx.hmi.amps??null,ctx.hmi.source);}
   for(const row of Array.isArray(config.loads)?config.loads:[]){
+   if(ctx.hmi?.enabled&&String(row?.name??'').trim().toLowerCase()==='pantalles hmi'){if(!blank(row?.qty)&&Number(row.qty)!==0){hmiConflict=true;missing.push('La fila manual Pantalles HMI duplica el selector HMI. Deixa-la buida o a 0; la pantalla ja es compta.');}continue;}
    const label=String(row?.name??'').trim()||'Càrrega sense nom',q=val(row?.qty),mA=val(row?.mA);
    const correct=Number.isInteger(q)&&valid(q,0,100000)&&(q===0||String(row?.name??'').trim().length>0)&& (q===0 ? blank(row?.mA)||valid(mA,0,1000000) : valid(mA,0.001,1000000));
    add(label+(correct?' · '+q+' × '+(q===0?'0':mA)+' mA':''),correct?ceilmA((q||0)*(mA||0)/1000):null);
@@ -91,7 +94,7 @@ function choose(products,config={},ctx={}){
  if(!valid(reserve,0,100))missing.push('Reserva entre 0 i 100%.');
  if(!valid(available,1,100))missing.push('Capacitat disponible entre 1 i 100% després de desclassificació.');
  const known=ceilmA(lines.reduce((sum,row)=>sum+(row.amps??0),0));
- const loadComplete=lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
+ const loadComplete=!hmiConflict&&lines.length>0&&lines.every(r=>r.amps!==null)&& (mode==='total'||config.confirmed===true)&&!(mode==='budget'&&(!Array.isArray(config.loads)||!config.loads.length));
  const load=loadComplete?known:null;
  if(load===0)missing.push('El consum declarat és zero; no es proposa cap font.');
  const required=load!==null&&valid(reserve,0,100)?ceilmA(load*(1+reserve/100)):null;
