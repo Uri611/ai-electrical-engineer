@@ -4,7 +4,7 @@ const root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'index.
 const scripts=[...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m=>m[1]);
 const legacy={name:'Projecte de prova guardat',client:'Client de prova',number:'123',machine:'Test',notes:'No esborrar',motors:[{name:'M1',kw:'7.5',type:'G120C',plate:'14.3'}],io:{DI:'12',DO:'3',AI:'1',AO:'0'},amps:''};
 function createApp(saved){
- const nodes=new Map(),storage=new Map([['aee_projects',JSON.stringify(saved)]]),writes=[];
+ const nodes=new Map(),storage=new Map([['aee_projects',JSON.stringify(saved)]]),writes=[],downloads=[],blobs=[];
  function parse(markup){
   for(const match of markup.matchAll(/<([\w-]+)\b([^>]*?)\bid="([^"]+)"([^>]*?)>/g)){
    const [,tag,pre,id,post]=match,attrs=pre+post;
@@ -15,11 +15,11 @@ function createApp(saved){
   for(const m of markup.matchAll(/<select\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)){const node=nodes.get(m[1]);const options=[...m[2].matchAll(/<option\b([^>]*)>([\s\S]*?)<\/option>/g)];const opt=options.find(o=>/\bselected\b/.test(o[1]))??options[0];if(node&&opt)node.value=opt[1].match(/\bvalue="([^"]*)"/)?.[1]??opt[2];}
  }
  parse(html.split('<script')[0]);
- const context={console,document:{getElementById:id=>nodes.get(id)??null,querySelectorAll:()=>[],addEventListener(){}},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{writes.push(k);storage.set(k,String(v));}},navigator:{},alert(){},fetch:async(url)=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,url.split('?')[0]),'utf8'))})};
+ const context={console,document:{getElementById:id=>nodes.get(id)??null,querySelectorAll:()=>[],addEventListener(){},createElement:()=>({click(){downloads.push({filename:this.download,blob:blobs.at(-1)})}})},TextEncoder,Blob,URL:{createObjectURL:blob=>{blobs.push(blob);return 'blob:test'},revokeObjectURL(){}},setTimeout(){},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{writes.push(k);storage.set(k,String(v));}},navigator:{},alert(){},fetch:async(url)=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,url.split('?')[0]),'utf8'))})};
  context.window=context;context.scrollTo=()=>{};vm.createContext(context);
  for(const script of scripts)vm.runInContext(fs.readFileSync(path.join(root,script),'utf8'),context,{filename:script});
  vm.runInContext(inline,context,{filename:'index.html'});
- return {context,nodes,writes,storage,run:s=>vm.runInContext(s,context)};
+ return {context,nodes,writes,storage,downloads,run:s=>vm.runInContext(s,context)};
 }
 test('real HTML IDs: startup fully executes, old saved project visible, storage is not written',()=>{
  const app=createApp([legacy]);
@@ -46,4 +46,57 @@ test('catalog loads the expanded physical dimensions and does not change saved p
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
+});
+
+test('full strict HTML startup, BOM groups, search, complete exports and no change to saved projects',async()=>{
+ const p={...legacy,motors:[...legacy.motors,{...legacy.motors[0],name:'M2'}]},app=createApp([p]);
+ app.run('openSaved(0)');const pending=app.run('calculate()');
+ assert.equal(app.nodes.get('exportExcel').disabled,true);
+ await pending;
+ assert.equal(app.nodes.get('exportExcel').disabled,false);
+ assert.equal(app.nodes.get('exportMaterials').disabled,false);
+ const rows=JSON.parse(app.run('JSON.stringify(bomRows())'));
+ const drive=rows.find(r=>r.ref==='6SL3210-1KE21-7AF1');
+ assert.equal(drive.qty,2);assert.equal(drive.brand,'Siemens');assert.equal(drive.group,'Variadors');assert.equal(drive.usage,'M1, M2');
+ assert.deepEqual([drive.dimension.w,drive.dimension.h,drive.dimension.d],[100,276,216]);
+ assert.ok(rows.every(r=>r.brand!=='Pendent'&&r.productUrl.startsWith('https://')));
+ app.nodes.get('bomSearch').value=drive.ref;app.run('bomFilterChanged()');
+ assert.match(app.nodes.get('bomCards').innerHTML,/1 referències visibles · 2 unitats/);
+ app.run('exportCSV()');app.run('exportExcel()');
+ assert.equal(app.downloads.length,2);
+ const csv=await app.downloads[0].blob.text();
+ assert.match(csv,/Referència.*Fabricant.*Grup funcional/);assert.match(csv,/6SL3210-1KE21-7AF1/);assert.match(csv,/M1, M2/);
+ // Search is display-only, exports include all candidates.
+ for(const r of rows)assert.ok(csv.includes(r.ref));
+ assert.match(app.downloads[1].filename,/materials-Projecte-de-prova-guardat-preliminars-parcial\.xlsx$/);
+ const binary=Buffer.from(await app.downloads[1].blob.arrayBuffer());assert.equal(binary.readUInt32LE(0),0x04034b50);
+ if(process.env.AEE_TEST_XLSX)fs.writeFileSync(process.env.AEE_TEST_XLSX,binary);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
+ // Opening another project cannot export previous project's list.
+ app.run('openSaved(0)');app.run('exportCSV()');assert.equal(app.downloads.length,2);
+});
+test('CSV escapes user-supplied formula-like motor tags, Excel writes literal strings',async()=>{
+ const app=createApp([{...legacy,motors:[{...legacy.motors[0],name:'=1+1'}]}]);
+ app.run('openSaved(0)');await app.run('calculate()');app.run('exportCSV()');
+ const csv=await app.downloads[0].blob.text();assert.match(csv,/"'=1\+1"/);
+ app.run('exportExcel()');const bytes=Buffer.from(await app.downloads[1].blob.arrayBuffer());assert.ok(bytes.includes(Buffer.from('t="inlineStr"><is><t xml:space="preserve">=1+1')));
+});
+test('filtered CSV exports only matching manufacturer/ref, with explicit filtered label',async()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');await app.run('calculate()');
+ const rows=JSON.parse(app.run('JSON.stringify(bomRows())')),ref=rows.find(r=>r.group==='Variadors').ref;
+ app.nodes.get('bomSearch').value=ref;app.run('bomFilterChanged()');app.run('exportCSV(true)');
+ const d=app.downloads[0],csv=await d.blob.text();assert.match(d.filename,/-filtrat\.csv$/);assert.match(csv,/EXPORTACIÓ FILTRADA/);
+ assert.equal(csv.split('\r\n').length,2);assert.ok(csv.includes(ref));
+ app.nodes.get('bomSearch').value='NO_EXISTEIX';app.run('bomFilterChanged()');assert.equal(app.nodes.get('exportFiltered').disabled,true);
+ app.run('exportCSV(true)');assert.equal(app.downloads.length,1);
+});
+test('cabinet extra material stays separate and case-insensitive duplicates are marked',async()=>{
+ const p={...legacy,cabinetConfig:{enabled:true,rows:[{type:'extra',ref:'6sl3210-1ke21-7af1',qty:'2',zone:'drive',mount:'plate',w:'100',h:'276',d:'216'},{type:'extra',ref:'Born genèric',qty:'20',zone:'terminal',mount:'din',w:'6',h:'40',d:'50'},{type:'override',ref:'6SL3210-1KE21-7AF1',w:'101'}]}};
+ const app=createApp([p]);app.run('openSaved(0)');await app.run('calculate()');
+ const extras=JSON.parse(app.run('JSON.stringify(bomManualRows())'));
+ assert.equal(extras.length,2);assert.match(extras[0].state,/Possible duplicat/);assert.equal(extras[1].qty,20);
+ assert.ok(!JSON.parse(app.run('JSON.stringify(bomRows())')).some(r=>r.ref==='Born genèric'));
+ assert.match(app.nodes.get('bom').innerHTML,/Equipament addicional declarat/);
+ const o=JSON.parse(app.run('JSON.stringify(bomOverrideRows())'));assert.equal(o[1][1],'101');
+ assert.deepEqual(app.writes,[]);
 });
