@@ -20,11 +20,16 @@
  const refOrder=(a,b)=>a.ref.localeCompare(b.ref);
  const bySize=(a,b)=>(frameRank[a.frameSize]??99)-(frameRank[b.frameSize]??99);
  const rvOK=p=>p.manufacturer==='Siemens'&&p.category==='guardamotor'&&/^3RV20[1-4][12]-/.test(p.ref)&&p.tripClass===10&&p.terminals==='screw'&&positive(p.minA)&&positive(p.maxA)&&p.maxA>=p.minA&&positive(p.ratedA)&&positive(p.breakingCapacity400VacKA);
- function chooseDirectProtection(rows,a){
-  return rows.filter(p=>rvOK(p)&&p.minA<=a&&p.maxA>=a).sort((x,y)=>x.maxA-y.maxA||bySize(x,y)||(x.auxiliaryContacts??0)-(y.auxiliaryContacts??0)||refOrder(x,y))[0]??null;
+ const starterBrands=['Siemens','Schneider Electric','Omron'];
+ const starterBrand=(m,key)=>m[key]||m.starterManufacturer||'Siemens';
+ const ratedProtector=p=>p.category==='guardamotor'&&p.poles===3&&p.technology==='thermal-magnetic'&&p.terminals==='screw'&&positive(p.minA)&&positive(p.maxA)&&p.maxA>=p.minA&&positive(p.ratedA)&&positive(p.breakingCapacity400VacKA);
+ function chooseDirectProtection(rows,a,brand='Siemens'){
+  const valid=p=>brand==='Siemens'?rvOK(p):p.manufacturer===brand&&ratedProtector(p)&&(brand==='Schneider Electric'?/^GV(?:2ME|2P|3P)\d{2}$/.test(p.ref):brand==='Omron'&&/^J7MN-[36][PR]-/.test(p.ref));
+  return (rows??[]).filter(p=>valid(p)&&p.minA<=a&&p.maxA>=a).sort((x,y)=>x.maxA-y.maxA||(brand==='Siemens'?bySize(x,y)||(x.auxiliaryContacts??0)-(y.auxiliaryContacts??0):y.breakingCapacity400VacKA-x.breakingCapacity400VacKA)||refOrder(x,y))[0]??null;
  }
- function chooseContactor(rows,kw,a){
-  return rows.filter(p=>p.manufacturer==='Siemens'&&p.category==='contactor'&&p.poles===3&&p.terminals==='screw'&&['DC','AC/DC electronic'].includes(p.coilType)&&p.coilMinV<=24&&p.coilMaxV>=24&&p.utilization==='AC-3/AC-3e'&&p.auxNO>=1&&positive(p.ratedA400Vac)&&positive(p.ratedKW400Vac)&&p.ratedA400Vac>=a&&p.ratedKW400Vac>=kw).sort((x,y)=>x.ratedA400Vac-y.ratedA400Vac||x.ratedKW400Vac-y.ratedKW400Vac||bySize(x,y)||(x.auxNO+x.auxNC)-(y.auxNO+y.auxNC)||refOrder(x,y))[0]??null;
+ function chooseContactor(rows,kw,a,brand='Siemens'){
+  const valid=p=>p.manufacturer===brand&&p.category==='contactor'&&p.poles===3&&p.terminals==='screw'&&['DC','AC/DC electronic','24VDC'].includes(p.coilType)&&p.coilMinV<=24&&p.coilMaxV>=24&&['AC-3','AC-3/AC-3e'].includes(p.utilization)&&p.auxNO>=1&&positive(p.ratedA400Vac)&&positive(p.ratedKW400Vac)&&p.ratedA400Vac>=a&&p.ratedKW400Vac>=kw&&!/reversing/i.test(p.variant??'')&&(brand==='Siemens'?p.utilization==='AC-3/AC-3e':brand==='Schneider Electric'?/^LC1D/.test(p.ref)&&p.lifecycle!=='replacement advisory':brand==='Omron'&&/^J7KN[UA]-/.test(p.ref));
+  return (rows??[]).filter(valid).sort((x,y)=>x.ratedA400Vac-y.ratedA400Vac||x.ratedKW400Vac-y.ratedKW400Vac||bySize(x,y)||(x.auxNO+x.auxNC)-(y.auxNO+y.auxNC)||refOrder(x,y))[0]??null;
  }
  function chooseDrive(rows,kw,a,duty,filter){
   const prefix=duty==='HO'?'ho':'lo';
@@ -117,11 +122,16 @@
   const result={name:String(m.name??''),kw,type:m.type,motorA,estimated,drive:null,protection:null,contactor:null,notes:[],missing:[],duty:m.duty==='HO'?'HO':'LO',filter:m.filter==='none'?'none':'class A',controlMode:controlMode(m.type,m.controlMode),formFactor:['book','compact'].includes(m.formFactor)?m.formFactor:'auto'};
   if(estimated)result.notes.push('Corrent estimat (cos φ 0,85, η 0,90); cal el valor real de placa.');
   if(m.type==='directe'){
-   result.protection=chooseDirectProtection(data.protectors,motorA);
-   result.contactor=chooseContactor(data.contactors,kw,motorA);
-   if(!result.protection)result.missing.push('Guardamotor 3RV2: cap rang del catàleg cobreix el corrent.');
-   if(!result.contactor)result.missing.push('Contactor 3RT2: cap candidat AC-3/AC-3e amb bobina 24 V DC i 1 NA cobreix kW i A.');
-   result.notes.push('Arrencada directa, servei AC-3/AC-3e i bobina 24 V DC. Verificar coordinació de curtcircuit, classe de dispar, corrent d’arrencada, cablejat i comandament; no es certifica la combinació 3RV2 + 3RT2.');
+   result.protectionManufacturer=starterBrand(m,'protectionManufacturer');
+   result.contactorManufacturer=starterBrand(m,'contactorManufacturer');
+   result.protection=chooseDirectProtection(data.protectors,motorA,result.protectionManufacturer);
+   result.contactor=chooseContactor(data.contactors,kw,motorA,result.contactorManufacturer);
+   if(!result.protection)result.missing.push('Guardamotor obligatori pendent ('+result.protectionManufacturer+'): cap rang magnetotèrmic verificat del catàleg cobreix el corrent.');
+   if(!result.contactor)result.missing.push('Contactor pendent ('+result.contactorManufacturer+'): cap candidat AC-3/AC-3e amb bobina 24 V DC i 1 NA cobreix kW i A.');
+   result.notes.push('Arrencada directa, servei AC-3/AC-3e i bobina 24 V DC. Verificar coordinació de curtcircuit, classe de dispar, corrent d’arrencada, cablejat i comandament; no es certifica la combinació de guardamotor i contactor.');
+   if(result.protectionManufacturer!==result.contactorManufacturer)result.notes.push('Marques diferents: coordinació entre dispositius no demostrada; cal verificar combinació i protecció de curtcircuit amb documentació o assaig aplicable.');
+   if(result.protection?.manufacturer==='Schneider Electric')result.notes.push('Equivalència de dispar tèrmic segons Schneider: GV2ME/GV2P classe 10A, GV3P classe 10; verificar cicle d’arrencada i poder de tall per al quadre.');
+   if(result.protection?.manufacturer==='Omron')result.notes.push('J7MN: rang tèrmic i poder de tall de la referència de catàleg; verificar corba de dispar, condicions de muntatge i curtcircuit real.');
    result.notes.push('Els contactes de senyalització del guardamotor i accessoris es dimensionen a part.');
   }else{
    if(m.type==='G120C'){
@@ -153,5 +163,5 @@
   result.complete=result.missing.length===0;
   return result;
  }
- return {select,chooseDrive,chooseDirectProtection,chooseContactor,chooseDriveProtection,chooseOtherDrive,controlMode,controlModes,plcNeeds,FAMILIES,types,PROTECTION_SOURCE,PM_SOURCE,ATV_SOURCE};
+ return {select,chooseDrive,chooseDirectProtection,chooseContactor,chooseDriveProtection,chooseOtherDrive,controlMode,controlModes,plcNeeds,FAMILIES,types,starterBrands,PROTECTION_SOURCE,PM_SOURCE,ATV_SOURCE};
 });
