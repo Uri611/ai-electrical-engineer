@@ -226,7 +226,7 @@
       "residualmA": 30,
       "ratedA": 25,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -234,7 +234,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R21425/"
+      "productUrl": "https://www.se.com/es/es/product/A9R21425/",
+      "selectorVerified": true,
+      "specSource": "https://shop.se.com/pro/ae/en/product/a9r21425-residual-current-circuit-breaker-rccb-acti9-iid-4p-25a-a-type-30ma/"
     },
     {
       "ref": "A9R21440",
@@ -247,7 +249,7 @@
       "residualmA": 30,
       "ratedA": 40,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -255,7 +257,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R21440/"
+      "productUrl": "https://www.se.com/es/es/product/A9R21440/",
+      "selectorVerified": true,
+      "specSource": "https://www.se.com/uk/en/product/A9R21440/"
     },
     {
       "ref": "A9R21463",
@@ -268,7 +272,7 @@
       "residualmA": 30,
       "ratedA": 63,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -276,7 +280,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R21463/"
+      "productUrl": "https://www.se.com/es/es/product/A9R21463/",
+      "selectorVerified": true,
+      "specSource": "https://www.se.com/uk/en/product/A9R21463/"
     },
     {
       "ref": "A9R21480",
@@ -373,7 +379,7 @@
       "residualmA": 300,
       "ratedA": 25,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -381,7 +387,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R24425/"
+      "productUrl": "https://www.se.com/es/es/product/A9R24425/",
+      "selectorVerified": true,
+      "specSource": "https://shop.se.com/pro/ae/en/product/a9r24425-residual-current-circuit-breaker-rccb-acti9-iid-4p-25a-a-type-300ma/"
     },
     {
       "ref": "A9R24440",
@@ -394,7 +402,7 @@
       "residualmA": 300,
       "ratedA": 40,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -402,7 +410,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R24440/"
+      "productUrl": "https://www.se.com/es/es/product/A9R24440/",
+      "selectorVerified": true,
+      "specSource": "https://shop.se.com/pro/ae/en/product/a9r24440-residual-current-circuit-breaker-rccb-acti9-iid-4p-40a-a-type-300ma/"
     },
     {
       "ref": "A9R24463",
@@ -415,7 +425,7 @@
       "residualmA": 300,
       "ratedA": 63,
       "overcurrentProtection": false,
-      "trip": null,
+      "trip": "instantaneous",
       "marketNote": "French NF and 2023 catalogue; Spanish stock/lifecycle unverified",
       "priceEUR": null,
       "verification": "manufacturer_catalog_or_manual",
@@ -423,7 +433,9 @@
         "url": "https://download.se.com/files?p_Doc_Ref=C_License-NF_iID#page=2",
         "checkedOn": "2026-12-25"
       },
-      "productUrl": "https://www.se.com/es/es/product/A9R24463/"
+      "productUrl": "https://www.se.com/es/es/product/A9R24463/",
+      "selectorVerified": true,
+      "specSource": "https://www.se.com/uk/en/product/A9R24463/"
     },
     {
       "ref": "A9R24480",
