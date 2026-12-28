@@ -352,3 +352,35 @@ test('new diagram renders individual bodies, separate lanes, ducts, inspection a
  app.run('cabZoom(50)');assert.equal(app.nodes.get('cabZoomLabel').textContent,'150%');assert.equal(app.nodes.get('cabMapInner').style.width,'150%');
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
 });
+
+test('project results are ten independent folded folders with accurate states and unchanged material exports',async()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ const pending=app.run('calculate()'),keys=JSON.parse(app.run('JSON.stringify(resultFolderKeys)'));
+ assert.equal(keys.length,10);assert.equal(app.nodes.get('resultFolders').hidden,false);
+ for(const key of keys){assert.equal(app.nodes.get('resultFolder-'+key).open,false);assert.equal(app.nodes.get('resultStatus-'+key).textContent,'Calculant…'.replace('…', key==='bom'?'…':''));}
+ app.run("openResultFolder('motors')");assert.equal(app.nodes.get('resultFolder-motors').open,true);
+ await pending;assert.equal(app.nodes.get('resultFolder-motors').open,true);
+ for(const key of keys.filter(k=>k!=='motors'))assert.equal(app.nodes.get('resultFolder-'+key).open,false);
+ assert.match(app.nodes.get('resultStatus-plc').textContent,/Candidat/);
+ assert.match(app.nodes.get('resultStatus-protection').textContent,/llista parcial/i);assert.equal(app.nodes.get('resultStatus-protection').className,'result-partial');
+ assert.match(app.nodes.get('resultStatus-bom').textContent,/referències.*unitats.*llista parcial/);
+ const rows=app.run('JSON.stringify(bomRows())');
+ app.run("openResultFolder('bom',true)");assert.equal(app.nodes.get('resultFolder-bom').open,true);
+ app.run('foldResults(true)');for(const key of keys)assert.equal(app.nodes.get('resultFolder-'+key).open,true);
+ app.run('foldResults(false)');for(const key of keys)assert.equal(app.nodes.get('resultFolder-'+key).open,false);
+ assert.equal(app.run('JSON.stringify(bomRows())'),rows);
+ app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/6SL3210-1KE21-7AF1/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
+});
+test('direct selector opens only its requested folder, full recalculate folds, invalid inputs hide stale results',async()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ await app.run("calculate('cabinet')");
+ assert.equal(app.nodes.get('resultFolder-cabinet').open,true);assert.equal(app.nodes.get('resultFolder-motors').open,false);
+ await app.run("calculate('protection')");
+ assert.equal(app.nodes.get('resultFolder-protection').open,true);assert.equal(app.nodes.get('resultFolder-aux').open,true);assert.equal(app.nodes.get('resultFolder-cabinet').open,false);
+ await app.run('calculate()');assert.equal(app.nodes.get('resultFolder-protection').open,false);
+ app.nodes.get('k0').value='0';await app.run('calculate()');
+ assert.equal(app.nodes.get('resultFolders').hidden,true);assert.equal(app.nodes.get('exportExcel').disabled,true);
+ assert.match(app.nodes.get('summary').innerHTML,/Revisa les dades/);
+ assert.deepEqual(app.writes,[]);
+});
