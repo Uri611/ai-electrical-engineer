@@ -182,3 +182,36 @@ test('PLC result free channels are always capacity minus requirement including r
  assert.match(h,/5 lliures després de reserva/);assert.match(h,/3 lliures després de reserva/);
  assert.doesNotMatch(h,/8 lliures després de reserva/);
 });
+
+test('compact project navigation has ten sections, one PLC / IO entry, and working adjacent navigation',()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ const menu=app.nodes.get('projectPartSelect');
+ assert.equal(menu.value,'general');assert.equal(app.nodes.get('projectPartCount').textContent,'1 de 10');
+ assert.equal(app.nodes.get('projectPartPrev').disabled,true);
+ assert.equal((menu.innerHTML.match(/<option /g)||[]).length,10);
+ assert.doesNotMatch(menu.innerHTML,/value="io"/);
+ app.run('stepProjectPart(1)');assert.equal(menu.value,'motors');
+ app.run('stepProjectPart(1)');assert.equal(menu.value,'plc');assert.equal(app.nodes.get('projectPartCount').textContent,'3 de 10');
+ app.run('stepProjectPart(1)');assert.equal(menu.value,'power');
+ app.run("showProjectPart('io')");assert.equal(menu.value,'plc');
+ assert.equal(app.nodes.get('DI').value,'12');assert.deepEqual(app.writes,[]);
+});
+
+test('PLC contains the only editable machine IO controls and recalculates totals, saves and reloads them',async()=>{
+ const plcMarkup=html.match(/<section data-part="plc">([\s\S]*?)<\/section>/)[1];
+ assert.match(plcMarkup,/id="io"/);assert.match(plcMarkup,/id="plcReserve"/);
+ assert.doesNotMatch(html,/<section data-part="io">/);
+ const p={...legacy,motors:[{name:'M1',type:'directe',kw:'3',plate:'6'}]},app=createApp([p]);
+ app.run('openSaved(0)');app.run("showProjectPart('plc')");
+ app.nodes.get('DI').value='14';app.nodes.get('DO').value='6';app.nodes.get('AI').value='2';app.nodes.get('AO').value='1';app.nodes.get('plcReserve').value='20';
+ app.run('refreshPlcPresentation()');
+ const preview=app.nodes.get('plcPreviewIO').innerHTML;
+ assert.match(preview,/Base 15 · Reserva \+3/);assert.match(preview,/Base 7 · Reserva \+2/);
+ app.run('stepProjectPart(1)');app.run('stepProjectPart(-1)');assert.equal(app.nodes.get('DI').value,'14');
+ await app.run('calculate()');assert.match(app.nodes.get('plc').innerHTML,/Base 15 · Reserva \+3/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));
+ app.run('save()');const persisted=JSON.parse(app.storage.get('aee_projects'));
+ assert.deepEqual(persisted[0].io,{DI:'14',DO:'6',AI:'2',AO:'1'});
+ const reopened=createApp(persisted);reopened.run('openSaved(0)');reopened.run("showProjectPart('plc')");
+ assert.equal(reopened.nodes.get('DI').value,'14');assert.equal(reopened.nodes.get('plcReserve').value,'20');
+});
