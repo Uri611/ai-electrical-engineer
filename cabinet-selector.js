@@ -2,8 +2,9 @@
 'use strict';
 const num=(v,min=0,max=100000)=>v!==''&&v!==null&&v!==undefined&&Number.isFinite(Number(v))&&Number(v)>=min&&Number(v)<=max?Number(v):null;
 const zones=['drive','power','plc','control','terminal','door'];
-const labels={drive:'Variadors',power:'Potència',plc:'PLC i mòduls locals',control:'Control',terminal:'Borns',door:'Porta'};
-const defaults={mode:'auto',ip:'55',reserve:20,edge:20,sideDuct:60,rowDuct:60,gap:10,front:30,doorGap:30,manualW:'',manualH:'',manualD:'',manualDoorW:'',manualDoorH:'',confirmed:false,rows:[],thermal:false,ambient:'',target:'',altitude:'',lossMode:'components',totalLoss:'',extraLoss:'',thermalConfirmed:false,ventilation:false};
+const labels={drive:'Variadors',power:'Potència',plc:'PLC i mòduls locals',control:'Maniobra i control',terminal:'Borns',door:'Porta',wall:'Envolupant'};
+const columnLabels={power:'Potència · esquerra',control:'Maniobra · dreta',full:'Placa única',terminal:'Borns · inferior',door:'Porta'};
+const defaults={mode:'auto',layout:'split',split:'auto',centralDuct:60,terminalReserve:100,ip:'55',reserve:20,edge:20,sideDuct:60,rowDuct:60,gap:10,front:30,doorGap:30,manualW:'',manualH:'',manualD:'',manualDoorW:'',manualDoorH:'',manualLeftW:'',manualRightW:'',confirmed:false,rows:[],thermal:false,ambient:'',target:'',altitude:'',lossMode:'components',totalLoss:'',extraLoss:'',thermalConfirmed:false,ventilation:false};
 // A side-mounted auxiliary is counted in the BOM but placed with its exact host.
 // Only combine when ALL quantities can be matched, data are valid and no manual
 // override was declared for the accessory itself. Otherwise leave it pending.
@@ -37,12 +38,12 @@ function dimensions(materials,entries,rows){
   }else if(raw.type==='extra'){const qty=num(raw.qty,1,1000);if(!Number.isInteger(qty)){issues.push('Quantitat incorrecta: '+ref);continue;}extras.push({ref,desc:'Material addicional',qty,raw});}
   else issues.push('Tipus de fila manual desconegut: '+ref);
  }
- for(const [ref,m] of Object.entries(materials))items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref)});
+ for(const [ref,m] of Object.entries(materials))items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref),layoutGroup:m.layoutGroup,layoutZone:m.layoutZone,layoutUsages:m.layoutUsages??[]});
  items.push(...extras);
  for(const x of items){
   const found=x.desc==='Material addicional'?{}:(entries[x.ref]??{}),raw=x.raw??{}, manual=!!x.raw;
   const dim=k=>raw[k]!==''&&raw[k]!=null?num(raw[k],0.1,10000):num(found[k],0.1,10000);
-  const zone=raw.zone&&raw.zone!=='auto'?raw.zone:found.zone;
+  const zone=raw.zone&&raw.zone!=='auto'?raw.zone:x.layoutZone??found.zone;
   const mount=raw.mount&&raw.mount!=='auto'?raw.mount:found.mount;
   Object.assign(x,{w:dim('w'),h:dim('h'),d:dim('d'),zone,mount,lossW:raw.lossW!==''&&raw.lossW!=null?num(raw.lossW):num(found.lossW),source:found.source,manual,basis:found.basis??'',top:Math.max(found.top??0,num(raw.top)??0),bottom:Math.max(found.bottom??0,num(raw.bottom)??0),side:Math.max(found.side??0,num(raw.side)??0),front:Math.max(found.front??0,num(raw.front)??0)});
   x.valid=Number.isInteger(x.qty)&&x.qty>0&&x.qty<=1000&&x.w!==null&&x.h!==null&&x.d!==null&&zones.includes(zone)&&((zone==='door'&&mount==='door')||(zone!=='door'&&['din','plate'].includes(mount)));
@@ -50,50 +51,180 @@ function dimensions(materials,entries,rows){
  }
  return {items,issues,missing:items.filter(i=>!i.valid),known:items.filter(i=>i.valid)};
 }
+function role(i){
+ if(i.zone==='drive')return 'drive';
+ if(i.zone==='plc')return 'plc';
+ if(i.zone==='terminal')return 'terminal';
+ if(i.zone==='door')return 'door';
+ const g=i.layoutGroup??'',d=String(i.desc??'');
+ if(i.zone==='power'){
+  if(g==='Proteccions generals'||/Interruptor general|Seccionador general|Diferencial general/i.test(d))return 'incomer';
+  if(g==='Proteccions de motor'||/Guardamotor|Protecció entrada|Protecció d’entrada/i.test(d))return 'motorProtection';
+  if(g==='Contactors'||/Contactor/i.test(d))return 'contactor';
+  if(g==='Arrencadors suaus')return 'starter';
+  return 'power';
+ }
+ if(g==='Fonts 24 V DC'||/Font 24 V/i.test(d))return 'supply';
+ if(g==='Distribució 24 V DC')return 'distribution';
+ if(g==='Seguretat')return 'safety';
+ if(g==='Xarxa')return 'network';
+ if(g==='Ventilació')return 'ventilation';
+ return 'control';
+}
+const roleLabels={incomer:'Entrada i proteccions generals',motorProtection:'Guardamotors i proteccions de motor',contactor:'Contactors',starter:'Arrencadors',power:'Potència auxiliar',drive:'Variadors',supply:'Fonts 24 V',distribution:'Distribució 24 V',plc:'PLC i mòduls locals',safety:'Seguretat',network:'Xarxa i comunicacions',ventilation:'Control de ventilació',control:'Maniobra i control',terminal:'Borns',door:'Porta'};
+const leftRoles=['incomer','power','motorProtection','contactor','starter','drive'];
+const rightRoles=['supply','distribution','plc','safety','network','control','ventilation'];
+const isPower=b=>b.zone==='power'||b.zone==='drive';
 function blocks(items,c){
  const result=[],plcs=[];
  for(const i of items){
   if(i.zone==='plc'){plcs.push(i);continue;}
-  for(let n=0;n<i.qty;n++)result.push({zone:i.zone,mount:i.mount,ref:i.ref,w:i.w+2*i.side,h:i.h+i.top+i.bottom,d:i.d+Math.max(i.front,c.front)});
+  for(let n=0;n<i.qty;n++){
+   const body={ref:i.ref,desc:i.desc,usage:i.layoutUsages?.[n]??'',w:i.w,h:i.h,d:i.d,x:i.side,y:i.top};
+   result.push({zone:i.zone,role:role(i),mount:i.mount,ref:i.ref,usage:body.usage,w:i.w+2*i.side,h:i.h+i.top+i.bottom,d:i.d+Math.max(i.front,c.front),members:[body]});
+  }
  }
- if(plcs.length){ // Never split a CPU/local I/O group across rails
-  const side=Math.max(...plcs.map(i=>i.side));
-  result.push({zone:'plc',mount:'din',ref:plcs.map(i=>i.ref).join(' + '),w:plcs.reduce((s,i)=>s+i.w*i.qty,0)+2*side,h:Math.max(...plcs.map(i=>i.h))+Math.max(...plcs.map(i=>i.top))+Math.max(...plcs.map(i=>i.bottom)),d:Math.max(...plcs.map(i=>i.d+Math.max(i.front,c.front)))});
+ if(plcs.length){ // Never split a CPU/local I/O group across rails.
+  const side=Math.max(...plcs.map(i=>i.side)),top=Math.max(...plcs.map(i=>i.top)),members=[];let x=side;
+  for(const i of plcs)for(let n=0;n<i.qty;n++){members.push({ref:i.ref,desc:i.desc,usage:i.layoutUsages?.[n]??'',w:i.w,h:i.h,d:i.d,x,y:top});x+=i.w}
+  result.push({zone:'plc',role:'plc',mount:'din',ref:plcs.map(i=>i.ref).join(' + '),w:x+side,h:Math.max(...plcs.map(i=>i.h))+top+Math.max(...plcs.map(i=>i.bottom)),d:Math.max(...plcs.map(i=>i.d+Math.max(i.front,c.front))),members});
  }
  return result;
 }
-function shelves(blocks,width,gap){
+function shelves(blocks,width,gap,ordered=false){
  if(width<=0)return null;
- const rows=[];
- for(const b of [...blocks].sort((a,b)=>b.h-a.h||b.w-a.w)){
-  if(b.w>width)return null;
-  let row=rows.find(r=>r.used+gap+b.w<=width);
-  if(!row){row={zone:b.zone,mount:b.mount,used:0,height:0,parts:[]};rows.push(row);}
+ const rows=[],sorted=ordered?[...blocks].sort((a,b)=>String(a.usage??'').localeCompare(String(b.usage??''),undefined,{numeric:true})||String(a.ref).localeCompare(String(b.ref))):[...blocks].sort((a,b)=>b.h-a.h||b.w-a.w);
+ for(const b of sorted){
+  if(b.w>width+1e-8)return null;
+  let row=ordered?rows.at(-1):rows.find(r=>r.used+gap+b.w<=width);
+  if(row&&row.used+gap+b.w>width)row=null;
+  if(!row){row={zone:b.zone,role:b.role??b.zone,mount:b.mount,used:0,height:0,parts:[]};rows.push(row);}
   row.used+=b.w+(row.parts.length?gap:0);row.height=Math.max(row.height,b.h);row.parts.push(b);
  }
  return rows;
 }
+function reservedWidth(width,c){return Math.ceil(width*c.reserve/100);}
+function rowGroups(parts,width,c,compact=false){
+ const rows=[];
+ const groups=compact?zones.filter(z=>!['door','terminal'].includes(z)):[...leftRoles,...rightRoles];
+ for(const group of groups)for(const mount of ['din','plate']){
+  const selected=parts.filter(b=>(compact?b.zone:b.role)===group&&b.mount===mount);
+  if(selected.length){const rr=shelves(selected,width,c.gap,['motorProtection','contactor','starter','drive'].includes(group));if(!rr)return null;rows.push(...rr);}
+ }
+ return rows;
+}
+function rowBand(rows,duct){return rows.length?rows.reduce((s,r)=>s+r.height,0)+duct*(rows.length+1):0;}
+function placeRows(rows,col,x,y,width,gap,duct){
+ let at=y+duct;
+ return rows.map((r,index)=>{
+  let px=x;const parts=r.parts.map((b,i)=>{if(i)px+=gap;const q={...b,x:px,y:at+(r.height-b.h)/2};px+=b.w;return q;});
+  const result={...r,parts,x,y:at,width,col,index:index+1};at+=r.height+duct;return result;
+ });
+}
+function rect(x,y,w,h,kind){return w>0&&h>0?{x,y,w,h,kind}:null}
 function fit(q,parts,c){
+ c={...defaults,...c};
  const pw=num(q.plateWidthMm,1,10000),ph=num(q.plateHeightMm,1,10000),depth=num(q.installationDepthMm,1,10000);
- if(pw===null||ph===null||depth===null)return null;
- const channelW=pw-2*c.edge-2*c.sideDuct,reserved=Math.ceil(channelW*c.reserve/100),usable=channelW-reserved;
- if(usable<=0||ph<=2*c.edge)return null;
- const door=parts.filter(b=>b.zone==='door'),internal=parts.filter(b=>b.zone!=='door');
- const doorRows=door.length?shelves(door,num(q.doorClearWidthMm,1,10000)-2*c.doorGap,c.doorGap):[];
- if(!doorRows||doorRows.reduce((s,r)=>s+r.height,0)+Math.max(0,doorRows.length-1)*c.doorGap+2*c.doorGap>(door.length?num(q.doorClearHeightMm,1,10000):Infinity))return null;
+ if(pw===null||ph===null||depth===null||ph<=2*c.edge)return null;
+ const door=parts.filter(b=>b.zone==='door'),internal=parts.filter(b=>b.zone!=='door'),terminal=internal.filter(b=>b.zone==='terminal'),ordinary=internal.filter(b=>b.zone!=='terminal');
+ const dw=num(q.doorClearWidthMm,1,10000),dh=num(q.doorClearHeightMm,1,10000);
+ const doorRowsRaw=door.length&&dw!==null&&dh!==null?shelves(door,dw-2*c.doorGap,c.doorGap):door.length?null:[];
+ if(!doorRowsRaw||doorRowsRaw.reduce((s,r)=>s+r.height,0)+Math.max(0,doorRowsRaw.length-1)*c.doorGap+2*c.doorGap>(door.length?dh:Infinity))return null;
  const doorDepth=door.length?Math.max(...door.map(b=>b.d)):0;
  const requiredDepth=Math.max(0,...internal.map(b=>b.d))+doorDepth;
  if(requiredDepth>depth)return null;
- let rows=[];
- for(const zone of zones.filter(z=>z!=='door'))for(const mount of ['plate','din']){
-  const group=internal.filter(p=>p.zone===zone&&p.mount===mount);
-  if(group.length){const rr=shelves(group,usable,c.gap);if(!rr)return null;rows.push(...rr);}
+ let doorY=c.doorGap;
+ const doorRows=doorRowsRaw.map((r,index)=>{let x=c.doorGap;const parts=r.parts.map((b,i)=>{if(i)x+=c.doorGap;const pos={...b,x,y:doorY+(r.height-b.h)/2};x+=b.w;return pos});const row={...r,x:c.doorGap,y:doorY,width:dw-2*c.doorGap,col:'door',index:index+1,parts};doorY+=r.height+c.doorGap;return row});
+ const wantedSplit=q.panels?.length===2||c.layout==='split'&&ordinary.some(isPower)&&ordinary.some(b=>!isPower(b));
+ const side=c.edge+c.sideDuct,usableWidth=pw-2*side,interiorH=ph-2*c.edge;
+ if(usableWidth<=0)return null;
+ function lane(key,x,w,blocks,compact=false){
+  if(w<=0)return null;
+  const reserved=reservedWidth(w,c),usable=w-reserved,rows=rowGroups(blocks,usable,c,compact);
+  return rows?{key,x,w,reserved,usable,rows,band:rowBand(rows,c.rowDuct)}:null;
  }
- const usedHeight=rows.reduce((s,r)=>s+r.height,0)+c.rowDuct*(rows.length+1)+2*c.edge;
- if(usedHeight>ph)return null;
- let y=c.edge+c.rowDuct;
- for(const r of rows){r.x=c.edge+c.sideDuct;r.y=y;y+=r.height+c.rowDuct;}
- return {q,rows,doorRows,reserved,usable,channelW,usedHeight,requiredDepth,doorDepth,railMm:rows.filter(r=>r.mount==='din').length*channelW,ductMm:2*(ph-2*c.edge)+(rows.length+1)*channelW,freeHeight:ph-usedHeight};
+ function terminalLane(x,w,list,key='terminal'){
+  const reserved=reservedWidth(w,c),usable=w-reserved;
+  const rows=list.length?shelves(list,usable,c.gap,true):[];
+  if(!rows)return null;
+  const actual=rowBand(rows,c.rowDuct),band=Math.max(c.terminalReserve,actual);
+  return {key,x,w,reserved,usable,rows,actual,band,y:ph-c.edge-band};
+ }
+ function finalize(cols,terminals,central,panels,compact){
+  const rows=[],ducts=[],reserves=[],borders=[];
+  let freeHeight=Infinity,usedHeight=0,railMm=0,ductMm=0;
+  const addD=(x,y,w,h,kind)=>{const d=rect(x,y,w,h,kind);if(d){ducts.push(d);ductMm+=kind==='vertical'?h:w}}
+  const addR=(x,y,w,h,kind)=>{const d=rect(x,y,w,h,kind);if(d)reserves.push(d)};
+  for(const panel of panels){borders.push({x:panel.x,y:0,w:panel.w,h:ph});addD(panel.x+c.edge,c.edge,c.sideDuct,interiorH,'vertical');addD(panel.x+panel.w-c.edge-c.sideDuct,c.edge,c.sideDuct,interiorH,'vertical')}
+  for(const col of cols){
+   const t=terminals.find(t=>t.for===col.key)??terminals.find(t=>t.for==='all');
+   const terminalBand=t?.band??0,available=interiorH-terminalBand;
+   if(col.band>available+1e-8)return null;
+   freeHeight=Math.min(freeHeight,available-col.band);
+   usedHeight=Math.max(usedHeight,2*c.edge+terminalBand+col.band);
+   col.topFree=available-col.band;col.usedHeight=col.band;col.terminalBand=terminalBand;
+   if(col.rows.length){
+    const placed=placeRows(col.rows,col.key,col.x,c.edge,col.w,c.gap,c.rowDuct);rows.push(...placed);
+    addD(col.x,c.edge,col.w,c.rowDuct,'horizontal');
+    for(const r of placed){addD(col.x,r.y+r.height,col.w,c.rowDuct,'horizontal');if(r.mount==='din')railMm+=col.w;}
+   }
+   addR(col.x+col.usable,c.edge,col.reserved,available,'lateral');
+  }
+  for(const t of terminals){
+   if(t.band<=0)continue;
+   if(t.y<c.edge)return null;
+   const start=ph-c.edge-t.actual;
+   if(t.rows.length){
+    const placed=placeRows(t.rows,t.key,t.x,start,t.w,c.gap,c.rowDuct);rows.push(...placed);
+    addD(t.x,start,t.w,c.rowDuct,'horizontal');
+    for(const r of placed){addD(t.x,r.y+r.height,t.w,c.rowDuct,'horizontal');if(r.mount==='din')railMm+=t.w}
+   }
+   if(t.band>t.actual)addR(t.x,t.y,t.w,t.band-t.actual,'terminal');
+   if(t.actual)addR(t.x+t.usable,start,t.reserved,t.actual,'lateral');
+  }
+  if(central)addD(central.x,c.edge,central.w,Math.max(0,central.bottom-c.edge),'vertical');
+  const reserved=cols.reduce((n,x)=>n+x.reserved,0),channelW=cols.reduce((n,x)=>n+x.w,0);
+  return {q,rows,doorRows,reserved,usable:channelW-reserved,channelW,usedHeight,requiredDepth,doorDepth,railMm,ductMm,freeHeight:Number.isFinite(freeHeight)?freeHeight:0,columns:cols.map(({rows,...rest})=>rest),terminals:terminals.map(({rows,...rest})=>({...rest,count:rows.reduce((n,r)=>n+r.parts.length,0)})),ducts,reserves,panels:borders,layout:compact?'rows':wantedSplit?'split':'single'};
+ }
+ if(q.panels?.length===2){
+  const [a,b]=q.panels,laneW=a.w-2*side,rightW=b.w-2*side;
+  const L=lane('power',a.x+side,laneW,ordinary.filter(isPower)),R=lane('control',b.x+side,rightW,ordinary.filter(x=>!isPower(x)));
+  if(!L||!R)return null;
+  // A terminal rail cannot cross an enclosure boundary. Try distributing the
+  // groups across both separate mounting plates based on free bottom space.
+  const picked=[[],[]],columns=[L,R];
+  for(const block of [...terminal].sort((a,b)=>b.w-a.w||b.h-a.h)){
+   const choices=columns.flatMap((col,j)=>{if(block.w>col.usable)return [];const t=terminalLane(col.x,col.w,[...picked[j],block],col.key+'-terminal');return t&&t.band+col.band<=interiorH?[{j,t,free:interiorH-col.band-t.band}]:[]}).sort((a,b)=>b.free-a.free||a.j-b.j);
+   if(!choices.length)return null;picked[choices[0].j].push(block);
+  }
+  const terms=columns.map((col,j)=>{const t=terminalLane(col.x,col.w,picked[j],col.key+'-terminal');return t?{...t,for:col.key}:null});
+  if(terms.some(t=>!t))return null;
+  return finalize(columns,terms,null,q.panels,false);
+ }
+ const t=terminalLane(side,usableWidth,terminal);if(!t||t.band>interiorH)return null;
+ const terms=[{...t,for:'all'}],onePanel=[{x:0,w:pw}];
+ if(!wantedSplit){
+  const one=lane('full',side,usableWidth,ordinary,c.layout==='rows');if(!one)return null;
+  return finalize([one],terms,null,onePanel,c.layout==='rows');
+ }
+ const available=usableWidth-c.centralDuct;if(available<=0||c.centralDuct<=0)return null;
+ const left=ordinary.filter(isPower),right=ordinary.filter(b=>!isPower(b));
+ const minWidth=bs=>{const required=Math.max(1,...bs.map(b=>b.w));let width=Math.ceil(required/(1-c.reserve/100));while(width-reservedWidth(width,c)<required)width++;return width;};
+ const lo=minWidth(left),hi=available-minWidth(right);if(lo>hi)return null;
+ let widths;
+ if(c.split==='auto'){
+  const vals=[lo,hi,available/2];
+  for(let i=0;i<=24;i++)vals.push(lo+(hi-lo)*i/24);
+  widths=[...new Set(vals.map(v=>Math.max(lo,Math.min(hi,Math.round(v)))))];
+ }else widths=[available*Number(c.split)/100];
+ const fits=[];
+ for(const w of widths){
+  const L=lane('power',side,w,left),R=lane('control',side+w+c.centralDuct,available-w,right);
+  if(!L||!R)continue;
+  const f=finalize([L,R],terms,{x:side+w,w:c.centralDuct,bottom:ph-c.edge-t.band},onePanel,false);
+  if(f)fits.push(f);
+ }
+ return fits.sort((a,b)=>a.usedHeight-b.usedHeight||Math.abs(a.columns[0].usedHeight-a.columns[1].usedHeight)-Math.abs(b.columns[0].usedHeight-b.columns[1].usedHeight)||Math.abs(a.columns[0].w-available/2)-Math.abs(b.columns[0].w-available/2))[0]??null;
 }
 function thermal(items,config){
  if(!config.thermal)return {enabled:false};
@@ -110,16 +241,23 @@ function thermal(items,config){
 }
 function choose(catalog,entries,materials,raw,upstreamPartial=false){
  const config={...defaults,...raw}, c={};
- for(const [k,min,max] of [['reserve',0,80],['edge',0,200],['sideDuct',0,300],['rowDuct',0,300],['gap',0,100],['front',0,300],['doorGap',0,200]]){c[k]=num(config[k],min,max);if(c[k]===null)return {error:'Revisa les distàncies i la reserva del quadre.'};}
+ for(const [k,min,max] of [['reserve',0,80],['centralDuct',0,300],['terminalReserve',0,1000],['edge',0,200],['sideDuct',0,300],['rowDuct',0,300],['gap',0,100],['front',0,300],['doorGap',0,200]]){c[k]=num(config[k],min,max);if(c[k]===null)return {error:'Revisa les distàncies i la reserva del quadre.'};}
+ if(!['split','rows'].includes(config.layout)||!['auto','40','50','60','70'].includes(String(config.split)))return {error:'Revisa el tipus de distribució i repartiment de les zones.'};
+ c.layout=config.layout;c.split=String(config.split);
  const d=dimensions(materials,entries,config.rows),t=thermal(d.items,config);
  if(d.known.reduce((n,i)=>n+i.qty,0)>3000)return {...d,thermal:t,error:'Massa components per a un únic quadre compacte.'};
  const parts=blocks(d.known,c);
  let candidates=[];
  if(config.mode==='manual')candidates=[{ref:null,model:'Armari existent',plateWidthMm:config.manualW,plateHeightMm:config.manualH,installationDepthMm:config.manualD,doorClearWidthMm:config.manualDoorW,doorClearHeightMm:config.manualDoorH}];
+ else if(config.mode==='two-plates'){
+  const left=num(config.manualLeftW,1,5000),right=num(config.manualRightW,1,5000);
+  if(left===null||right===null)return {...d,thermal:t,error:'Declara les amplades útils de les dues plaques.'};
+  candidates=[{ref:null,model:'Dos armaris / plaques existents',plateWidthMm:left+right,plateHeightMm:config.manualH,installationDepthMm:config.manualD,doorClearWidthMm:config.manualDoorW,doorClearHeightMm:config.manualDoorH,panels:[{x:0,w:left},{x:left,w:right}]}];
+ }
  else if(config.mode==='auto'&&['55','66'].includes(String(config.ip)))candidates=catalog.filter(q=>Number(q.ipRating.slice(2))>=Number(config.ip)).sort((a,b)=>a.widthMm*a.heightMm*a.depthMm-b.widthMm*b.heightMm*b.depthMm||a.widthMm*a.heightMm-b.widthMm*b.heightMm||a.depthMm-b.depthMm);
  const fits=parts.length?candidates.map(q=>fit(q,parts,c)).filter(Boolean):[];
  const complete=!d.missing.length&&!d.issues.length&&config.confirmed===true&&!upstreamPartial&&parts.length>0;
  return {...d,thermal:t,config:c,parts,selected:fits[0]??null,alternatives:fits.slice(1,4),complete,upstreamPartial,addToBOM:complete&&!!fits[0]?.q.ref};
 }
-return {choose,fit,thermal,dimensions,combineAuxiliaries,defaults,labels};
+return {choose,fit,thermal,dimensions,combineAuxiliaries,defaults,labels,columnLabels,roleLabels};
 });

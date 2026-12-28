@@ -67,3 +67,70 @@ test('lateral motor accessories widen matched exact host, preserve BOM, leave th
  const mismatch=C.combineAuxiliaries({...mats,[h]:{...mats[h],n:3}},e);assert.ok(mismatch.materials[a]);assert.equal(mismatch.entries[h].w,45);
  const manual=C.combineAuxiliaries(mats,e,[{type:'override',ref:a}]);assert.ok(manual.materials[a]);
 });
+
+const sampleMaterials={
+ D:{n:2,desc:'Variador',layoutGroup:'Variadors',layoutUsages:['M1','M2']},
+ G:{n:2,desc:'Guardamotor',layoutGroup:'Proteccions de motor',layoutUsages:['M1','M2']},
+ K:{n:2,desc:'Contactor',layoutGroup:'Contactors',layoutUsages:['M1','M2']},
+ P:{n:1,desc:'Font 24 V',layoutGroup:'Fonts 24 V DC'},
+ C:{n:1,desc:'CPU',layoutGroup:'PLC i E/S'},
+ I:{n:2,desc:'Mòdul',layoutGroup:'PLC i E/S'},
+ X:{n:24,desc:'Borns',layoutGroup:'Altres'},
+ F:{n:1,desc:'Magnetotèrmic DC',layoutGroup:'Distribució 24 V DC',layoutZone:'control'}
+};
+const sm={
+ D:{w:100,h:180,d:130,top:50,bottom:40,side:5,zone:'drive',mount:'plate'},
+ G:{w:45,h:90,d:80,zone:'power',mount:'din'},
+ K:{w:45,h:60,d:60,zone:'power',mount:'din'},
+ P:{w:50,h:100,d:90,zone:'control',mount:'din'},
+ C:{w:80,h:100,d:80,side:20,top:25,bottom:25,zone:'plc',mount:'din'},
+ I:{w:30,h:80,d:80,side:20,top:25,bottom:25,zone:'plc',mount:'din'},
+ X:{w:6,h:50,d:45,zone:'terminal',mount:'din'},
+ F:{w:18,h:90,d:70,zone:'power',mount:'din'}
+};
+const gm={...cfg,mode:'manual',layout:'split',split:'auto',centralDuct:60,terminalReserve:100,manualW:1100,manualH:1200,manualD:300};
+const overlap=(a,b)=>a.x<b.x+b.w-1e-8&&a.x+a.w>b.x+1e-8&&a.y<b.y+b.h-1e-8&&a.y+a.h>b.y+1e-8;
+function checkFit(f){
+ const parts=f.rows.flatMap(r=>r.parts),w=Number(f.q.plateWidthMm),h=Number(f.q.plateHeightMm);
+ for(const p of parts){assert.ok(p.x>=0&&p.y>=0&&p.x+p.w<=w+1e-8&&p.y+p.h<=h+1e-8,p.ref);for(const d of f.ducts)assert.ok(!overlap(p,d),p.ref+' duct overlap');for(const m of p.members)assert.ok(m.x>=0&&m.y>=0&&m.x+m.w<=p.w+1e-8&&m.y+m.h<=p.h+1e-8,m.ref);}
+ for(let i=0;i<parts.length;i++)for(let j=i+1;j<parts.length;j++)assert.ok(!overlap(parts[i],parts[j]),parts[i].ref+' overlaps '+parts[j].ref);
+ assert.equal(parts.flatMap(p=>p.members).length,Object.values(sampleMaterials).reduce((n,x)=>n+x.n,0));
+ for(const r of f.rows){assert.ok(r.used<=r.width+1e-8);const col=f.columns.find(c=>c.key===r.col);if(col)assert.ok(r.used<=col.usable+1e-8);}
+}
+test('split layout places all real envelopes without overlapping ducts, power left, control right, terminals below',()=>{
+ const r=C.choose([],sm,sampleMaterials,gm),f=r.selected;assert.ok(f);assert.equal(f.layout,'split');
+ assert.deepEqual(f.columns.map(x=>x.key),['power','control']);assert.ok(f.columns[0].x+f.columns[0].w<=f.columns[1].x);
+ assert.ok(f.rows.filter(x=>['drive','power'].includes(x.zone)).every(x=>x.col==='power'));
+ assert.ok(f.rows.filter(x=>['plc','control'].includes(x.zone)).every(x=>x.col==='control'));
+ assert.equal(r.known.find(x=>x.ref==='F').zone,'control');
+ const lower=f.rows.filter(x=>x.zone==='terminal');assert.ok(lower.every(x=>x.y>Math.max(...f.rows.filter(x=>x.zone!=='terminal').map(x=>x.y+x.height))));
+ assert.ok(f.ducts.some(d=>d.kind==='vertical'&&d.w===60&&d.x===f.columns[0].x+f.columns[0].w));
+ const plc=f.rows.find(x=>x.role==='plc').parts[0];assert.deepEqual(plc.members.map(m=>m.ref),['C','I','I']);assert.equal(plc.members[1].x,plc.members[0].x+plc.members[0].w);
+ checkFit(f);
+});
+test('fixed ratios preserve continuous reserves; insufficient depth or split cannot yield a fake fit',()=>{
+ const r=C.choose([],sm,sampleMaterials,{...gm,split:'60'});assert.ok(r.selected);
+ const [l,rr]=r.selected.columns;assert.ok(Math.abs(l.w/(l.w+rr.w)-.6)<1e-8);assert.equal(l.reserved,Math.ceil(l.w*.2));assert.equal(rr.reserved,Math.ceil(rr.w*.2));
+ assert.equal(C.choose([],sm,sampleMaterials,{...gm,centralDuct:0}).selected,null);
+ assert.equal(C.choose([],sm,sampleMaterials,{...gm,manualD:140}).selected,null);
+ assert.equal(C.choose([],sm,sampleMaterials,{...gm,manualW:350}).selected,null);
+});
+test('two mounting plates keep terminal rails and each equipment wholly inside its own enclosure',()=>{
+ const r=C.choose([],sm,sampleMaterials,{...gm,mode:'two-plates',manualLeftW:650,manualRightW:650,manualH:1300});assert.ok(r.selected);
+ const f=r.selected;assert.equal(f.panels.length,2);assert.equal(f.q.ref,null);assert.equal(r.addToBOM,false);assert.equal(f.terminals.length,2);
+ for(const row of f.rows){const bound=row.x<650?650:1300;assert.ok(row.x+row.width<=bound+1e-8);for(const b of row.parts)assert.ok(b.x+b.w<=bound+1e-8);}
+ assert.equal(f.terminals.reduce((n,t)=>n+t.count,0),24);
+ checkFit(f);
+ assert.equal(C.choose([],sm,sampleMaterials,{...gm,mode:'two-plates',manualLeftW:150,manualRightW:650,manualH:1300}).selected,null);
+});
+test('compact mode and one-zone mode preserve a bottom terminal zone but do not force an empty column',()=>{
+ const f=C.choose([],sm,sampleMaterials,{...gm,layout:'rows'}).selected;assert.ok(f);assert.equal(f.columns.length,1);assert.equal(f.layout,'rows');checkFit(f);
+ const a=C.choose([],sm,{C:sampleMaterials.C},{...gm,manualW:500,manualH:600});
+ assert.ok(a.selected);assert.equal(a.selected.columns.length,1);assert.equal(a.selected.layout,'single');assert.equal(a.selected.terminals[0].count,0);assert.ok(a.selected.reserves.some(x=>x.kind==='terminal'));
+});
+test('wall-mount accessories have real cotes but cannot be placed on the mounting plate or complete the cabinet',()=>{
+ const entries={...sm,FAN:{zone:'wall',mount:'wall',w:204,h:204,d:105}};
+ const r=C.choose([],entries,{...sampleMaterials,FAN:{n:1,desc:'Ventilador'}},gm);
+ assert.ok(r.selected);assert.ok(r.missing.some(x=>x.ref==='FAN'&&x.zone==='wall'));assert.equal(r.complete,false);
+ assert.ok(r.selected.rows.every(x=>x.parts.every(p=>p.ref!=='FAN')));
+});

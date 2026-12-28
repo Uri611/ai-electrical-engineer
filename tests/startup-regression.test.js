@@ -331,3 +331,24 @@ test('auxiliary configured circuits are saved, calculated and exported with phys
  app.nodes.get('auxDcMode').value='mcb';app.run('auxDcChanged()');assert.equal(app.nodes.get('axdcfault0').hidden,false);assert.equal(app.nodes.get('axdcname0').value,'Sensors');assert.equal(app.nodes.get('auxDcConfirmed').checked,false);
  app.run('save()');const restored=createApp(JSON.parse(app.storage.get('aee_projects')));restored.run('openSaved(0)');assert.equal(restored.nodes.get('auxDcMode').value,'mcb');assert.equal(restored.nodes.get('axdcname0').value,'Sensors');
 });
+
+test('cabinet distribution settings round-trip including a manual pair of independent plates',()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('cabLayout').value,'split');
+ app.nodes.get('cabEnabled').value='yes';app.nodes.get('cabMode').value='two-plates';app.run('cabChanged()');
+ assert.equal(app.nodes.get('cabManual').hidden,false);assert.equal(app.nodes.get('cabManualWLabel').hidden,true);assert.equal(app.nodes.get('cabManualLeftWLabel').hidden,false);assert.equal(app.nodes.get('cabSplitLabel').hidden,true);
+ app.nodes.get('cabManualLeftW').value='650';app.nodes.get('cabManualRightW').value='600';app.nodes.get('cabManualH').value='1200';app.nodes.get('cabManualD').value='350';app.nodes.get('cabTerminalReserve').value='120';app.run('save()');
+ const data=JSON.parse(app.storage.get('aee_projects'));assert.equal(data[0].cabinetConfig.mode,'two-plates');assert.equal(data[0].cabinetConfig.manualLeftW,'650');assert.equal(data[0].cabinetConfig.manualRightW,'600');assert.equal(data[0].cabinetConfig.terminalReserve,'120');
+ const a=createApp(data);a.run('openSaved(0)');assert.equal(a.nodes.get('cabManualLeftW').value,'650');assert.equal(a.nodes.get('cabManualRightW').value,'600');assert.equal(a.nodes.get('cabManualLeftWLabel').hidden,false);
+});
+test('new diagram renders individual bodies, separate lanes, ducts, inspection and zoom on the actual frontend',async()=>{
+ const p={...legacy,motors:[{name:'M1',type:'G120C',kw:'7.5',plate:'14',controlMode:'profinet'}],cabinetConfig:{enabled:true,mode:'manual',layout:'split',split:'auto',manualW:1100,manualH:1400,manualD:400,terminalReserve:100,rows:[{type:'extra',ref:'Born genèric',qty:'12',zone:'terminal',mount:'din',w:'6',h:'50',d:'45'}]}},app=createApp([p]);
+ app.run('openSaved(0)');await app.run('calculate()');
+ const html=app.nodes.get('cabinetResults').innerHTML;
+ assert.match(html,/Croquis de distribució a escala/);assert.match(html,/Potència · esquerra/);assert.match(html,/Maniobra · dreta/);assert.match(html,/Borns · inferior/);
+ assert.match(html,/cabDuctVertical/);assert.match(html,/cabDuctHorizontal/);assert.match(html,/cab-device/);assert.match(html,/Referències per fila/);
+ const n=app.run('cabInspectRecords.length');assert.ok(n>=12);
+ app.run('cabInspectPart(1)');assert.match(app.nodes.get('cabInspect').textContent,/Núm\. 1/);
+ app.run('cabZoom(50)');assert.equal(app.nodes.get('cabZoomLabel').textContent,'150%');assert.equal(app.nodes.get('cabMapInner').style.width,'150%');
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
+});
