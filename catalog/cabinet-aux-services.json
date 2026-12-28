@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "scope": "Components auxiliars AC i 24 V, candidats preliminars. Cotes de cos; validar muntatge i condicions.",
+  "products": [
+    {
+      "ref": "5TE6800",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5TE6",
+      "category": "endoll-quadre",
+      "ratedA": 16,
+      "ratedVAC": 230,
+      "poles": "2P+T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/886/45315886/att_871029/v1/SENTRON_LV10-PH09_complete_English_10-2015_201603161112222287.pdf?download=true#page=12",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5TE6800"
+    },
+    {
+      "ref": "A9A15310",
+      "manufacturer": "Schneider Electric",
+      "family": "Acti9 iPC",
+      "category": "endoll-quadre",
+      "ratedA": 16,
+      "ratedVAC": 250,
+      "poles": "2P+T",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.se.com/uk/en/product/A9A15310/din-socket-acti9-ipc-2p%2Be-16a-250vac/",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.se.com/es/es/product/A9A15310/"
+    },
+    {
+      "ref": "5SV1316-7KK10",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SV1 RCBO",
+      "category": "rcbo-servei",
+      "ratedA": 10,
+      "curve": "C",
+      "poles": "1P+N",
+      "residualmA": 30,
+      "rcdType": "A",
+      "breakingCapacityIcnKA": 6,
+      "ratedVAC": 230,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://support.industry.siemens.com/cs/attachments/109750639/04_Fehlerstrom-Schutzeinrichtungen_LV10_2025_DE_202502101815379331.pdf#page=52",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SV1316-7KK10"
+    },
+    {
+      "ref": "5SV1316-7KK16",
+      "manufacturer": "Siemens",
+      "family": "SENTRON 5SV1 RCBO",
+      "category": "rcbo-servei",
+      "ratedA": 16,
+      "curve": "C",
+      "poles": "1P+N",
+      "residualmA": 30,
+      "rcdType": "A",
+      "breakingCapacityIcnKA": 6,
+      "ratedVAC": 230,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://support.industry.siemens.com/cs/attachments/109750639/04_Fehlerstrom-Schutzeinrichtungen_LV10_2025_DE_202502101815379331.pdf#page=52",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/5SV1316-7KK16"
+    },
+    {
+      "ref": "A9DXC3616",
+      "manufacturer": "Schneider Electric",
+      "family": "Acti9 iCVm40N",
+      "category": "rcbo-servei",
+      "ratedA": 16,
+      "curve": "C",
+      "poles": "1P+N",
+      "residualmA": 30,
+      "rcdType": "A",
+      "breakingCapacityIcnKA": 6,
+      "ratedVAC": 230,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.se.com/es/es/product/A9DXC3616/interruptor-autom%C3%A1tico-diferencial-combinado-rcbo-acti9-icvm40n-1p%2Bn-16a-curva-c-6000a-tipo-a-30ma/",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.se.com/es/es/product/A9DXC3616/"
+    },
+    {
+      "ref": "3238700",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "ventilador-quadre",
+      "supplyVAC": 230,
+      "frequencyHz": "50/60",
+      "ratedIP": "IP54",
+      "freeFlowM3h": 63,
+      "pairedFlowM3h": 49,
+      "maxCurrentA": 0.1,
+      "powerW": 14.7,
+      "preFuseA": 2,
+      "filterRef": "3238300",
+      "cutoutMm": "124 × 124",
+      "intrusionMm": 64,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3238700",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3238700"
+    },
+    {
+      "ref": "3239700",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "ventilador-quadre",
+      "supplyVAC": 230,
+      "frequencyHz": "50/60",
+      "ratedIP": "IP54",
+      "freeFlowM3h": 110,
+      "pairedFlowM3h": 92,
+      "maxCurrentA": 0.1,
+      "powerW": 14.7,
+      "preFuseA": 2,
+      "filterRef": "3239300",
+      "cutoutMm": "177 × 177",
+      "intrusionMm": 84,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3239700",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3239700"
+    },
+    {
+      "ref": "3240700",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "ventilador-quadre",
+      "supplyVAC": 230,
+      "frequencyHz": "50/60",
+      "ratedIP": "IP54",
+      "freeFlowM3h": 218,
+      "pairedFlowM3h": 191,
+      "maxCurrentA": 0.2,
+      "powerW": 33.1,
+      "preFuseA": 2,
+      "filterRef": "3240300",
+      "cutoutMm": "224 × 224",
+      "intrusionMm": 108,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3240700",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3240700"
+    },
+    {
+      "ref": "3241700",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "ventilador-quadre",
+      "supplyVAC": 230,
+      "frequencyHz": "50/60",
+      "ratedIP": "IP54",
+      "freeFlowM3h": 272,
+      "pairedFlowM3h": 242,
+      "maxCurrentA": 0.27,
+      "powerW": 43.2,
+      "preFuseA": 4,
+      "filterRef": "3240300",
+      "cutoutMm": "224 × 224",
+      "intrusionMm": 108,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3241700",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3241700"
+    },
+    {
+      "ref": "3238300",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "filtre-sortida-quadre",
+      "ratedIP": "IP54",
+      "cutoutMm": "124 × 124",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/pdf-creator/variant/mx-es/3238300#page=2",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3238300"
+    },
+    {
+      "ref": "3239300",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "filtre-sortida-quadre",
+      "ratedIP": "IP54",
+      "cutoutMm": "177 × 177",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3239300",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3239300"
+    },
+    {
+      "ref": "3240300",
+      "manufacturer": "Rittal",
+      "family": "Blue e+",
+      "category": "filtre-sortida-quadre",
+      "ratedIP": "IP54",
+      "cutoutMm": "224 × 224",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3240300",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3240300"
+    },
+    {
+      "ref": "3110000",
+      "manufacturer": "Rittal",
+      "family": "SK",
+      "category": "termostat-quadre",
+      "rangeC": "5–60",
+      "contact": "1 commutador",
+      "ratedACResistiveA": 5,
+      "ratedACInductiveA": 4,
+      "inductivePowerFactor": 0.6,
+      "ratedDCMaxW": 30,
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.rittal.com/es-es/products/PG20231215SCH101/PG20231512SCH301/PRO0026?variantId=3110000",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://www.rittal.com/es-es/products/PG20231215SCH101/PG20231512SCH301/PRO0026?variantId=3110000"
+    },
+    {
+      "ref": "6EP4437-7FB00-3CX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1200",
+      "category": "proteccio-electronica-24v",
+      "channels": 4,
+      "thresholdMinA": 2,
+      "thresholdMaxA": 10,
+      "stepA": 1,
+      "inputMaxA": 40,
+      "tripMode": "switching",
+      "typLossW": 12,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4437-7FB00-3CX0"
+    },
+    {
+      "ref": "6EP4437-7FB00-3DX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1200",
+      "category": "proteccio-electronica-24v",
+      "channels": 8,
+      "thresholdMinA": 1,
+      "thresholdMaxA": 5,
+      "stepA": 1,
+      "inputMaxA": 40,
+      "tripMode": "switching",
+      "typLossW": 12,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4437-7FB00-3DX0"
+    },
+    {
+      "ref": "6EP4438-7FB00-3DX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1200",
+      "category": "proteccio-electronica-24v",
+      "channels": 8,
+      "thresholdMinA": 2,
+      "thresholdMaxA": 10,
+      "stepA": 1,
+      "inputMaxA": 60,
+      "tripMode": "switching",
+      "typLossW": 15,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4438-7FB00-3DX0"
+    },
+    {
+      "ref": "6EP4437-7EB00-3CX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1400",
+      "category": "proteccio-electronica-24v",
+      "channels": 4,
+      "thresholdMinA": 2,
+      "thresholdMaxA": 10,
+      "stepA": 1,
+      "inputMaxA": 40,
+      "tripMode": "limiting",
+      "typLossW": 15,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4437-7EB00-3CX0"
+    },
+    {
+      "ref": "6EP4437-7EB00-3DX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1400",
+      "category": "proteccio-electronica-24v",
+      "channels": 8,
+      "thresholdMinA": 1,
+      "thresholdMaxA": 5,
+      "stepA": 1,
+      "inputMaxA": 40,
+      "tripMode": "limiting",
+      "typLossW": 15,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4437-7EB00-3DX0"
+    },
+    {
+      "ref": "6EP4438-7EB00-3DX0",
+      "manufacturer": "Siemens",
+      "family": "SITOP SEL1400",
+      "category": "proteccio-electronica-24v",
+      "channels": 8,
+      "thresholdMinA": 2,
+      "thresholdMaxA": 10,
+      "stepA": 1,
+      "inputMaxA": 60,
+      "tripMode": "limiting",
+      "typLossW": 15,
+      "inputVDC": "20.4–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP4438-7EB00-3DX0"
+    },
+    {
+      "ref": "6EP1961-2BA31",
+      "manufacturer": "Siemens",
+      "family": "SITOP PSE200U",
+      "category": "proteccio-electronica-24v",
+      "channels": 4,
+      "thresholdMinA": 0.5,
+      "thresholdMaxA": 3,
+      "stepA": 0.5,
+      "inputMaxA": 12,
+      "tripMode": "switching",
+      "typLossW": 9,
+      "inputVDC": "22–30",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://support.industry.siemens.com/teddatasheet/?caller=SIOS&format=pdf&language=en&mlfbs=6EP1961-2BA31#page=1",
+        "checkedOn": "2026-12-28"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-gb/products-services/detail/6EP1961-2BA31"
+    }
+  ]
+}

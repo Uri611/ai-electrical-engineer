@@ -40,9 +40,9 @@ test('new cabinet settings save and reopen the same project without affecting ot
 test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
  const app=createApp([legacy]);
  const [c,e]=await app.run('loadCabData()');
- assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,2981);
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3001);
  await app.run('loadCatalog()');
- assert.match(app.nodes.get('catalogCount').textContent,/3009 amb cotes/);
+ assert.match(app.nodes.get('catalogCount').textContent,/3029 amb cotes/);
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
@@ -307,4 +307,27 @@ test('lock failure returns controls to usable state without modifying local data
  app.context.navigator.locks={request:()=>Promise.reject(Error('lock rejected'))};
  assert.equal(await app.run('save()'),false);assert.equal(app.nodes.get('projectSave').disabled,false);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
+});
+
+test('auxiliary services preserve disabled legacy settings; new project has habitual auxiliary requirements',()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('auxPsuEnabled').checked,false);
+ assert.equal(app.nodes.get('auxSocketFields').hidden,true);
+ assert.deepEqual(app.writes,[]);
+ app.run('newProject()');assert.equal(app.nodes.get('auxPsuEnabled').checked,true);assert.equal(app.nodes.get('auxFanEnabled').checked,true);assert.equal(app.nodes.get('auxDcEnabled').checked,true);
+});
+test('auxiliary configured circuits are saved, calculated and exported with physical dimensions, without modifying others',async()=>{
+ const p={...legacy,amps:'4',powerConfig:{mode:'total',feed:'230-1',brand:'Siemens',reserve:0,available:100},auxConfig:{brand:'Siemens',ac230:true,psu:{enabled:true,ib:'1',inA:'6',iz:'10',ik:'3',poles:'1P+N',curve:'C',confirmed:true,manual:true},socket:{enabled:true,ib:'10',inA:'16',iz:'20',ik:'4',poles:'1P+N',curve:'C',confirmed:true,rcd:'dedicated',rcdConfirmed:true},fan:{enabled:true,ref:'3239700',qty:'1',flow:'90',inA:'2',iz:'3',ik:'3',poles:'1P+N',curve:'C',confirmed:true,switchConfirmed:true,thermalConfirmed:true},dc:{enabled:true,mode:'electronic',style:'switch',overheadA:'.5',confirmed:true,rows:[{name:'Sensors',load:'.4',setting:'.5',iz:'1'},{name:'PLC',load:'1',setting:'2',iz:'3'}]}}};
+ const app=createApp([p]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('auxSocketRcd').value,'dedicated');assert.equal(app.nodes.get('axdcname0').value,'Sensors');
+ await app.run('calculate()');
+ const refs=JSON.parse(app.run('JSON.stringify(bomRows())'));
+ for(const ref of ['5TE6800','5SV1316-7KK16','3239700','3239300','3110000','6EP1961-2BA31']){const r=refs.find(x=>x.ref===ref);assert.ok(r,ref);assert.ok(r.dimension,ref);}
+ assert.match(app.nodes.get('auxiliaryResults').innerHTML,/Components proposats/);
+ assert.match(app.nodes.get('bom').innerHTML,/Distribució 24 V DC/);
+ assert.equal(app.nodes.get('exportExcel').disabled,false);
+ app.run('exportCSV()');const csv=await app.downloads[0].blob.text();assert.match(csv,/6EP1961-2BA31/);assert.match(csv,/Sensors, PLC/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));
+ app.nodes.get('auxDcMode').value='mcb';app.run('auxDcChanged()');assert.equal(app.nodes.get('axdcfault0').hidden,false);assert.equal(app.nodes.get('axdcname0').value,'Sensors');assert.equal(app.nodes.get('auxDcConfirmed').checked,false);
+ app.run('save()');const restored=createApp(JSON.parse(app.storage.get('aee_projects')));restored.run('openSaved(0)');assert.equal(restored.nodes.get('auxDcMode').value,'mcb');assert.equal(restored.nodes.get('axdcname0').value,'Sensors');
 });

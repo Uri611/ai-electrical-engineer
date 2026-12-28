@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "5TE6800": {
+      "w": 45,
+      "h": 74,
+      "d": 65,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/886/45315886/att_871029/v1/SENTRON_LV10-PH09_complete_English_10-2015_201603161112222287.pdf?download=true#page=12",
+      "basis": "Envolupant conservadora amb clip DIN; verificar espai d’endoll i cable."
+    },
+    "A9A15310": {
+      "w": 45,
+      "h": 81,
+      "d": 55,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://www.se.com/uk/en/product/A9A15310/din-socket-acti9-ipc-2p%2Be-16a-250vac/",
+      "basis": "Cos de la presa DIN; verificar endoll i cable."
+    },
+    "5SV1316-7KK10": {
+      "w": 18,
+      "h": 90,
+      "d": 77,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://simplicityhub.siemens.com/my/en/products/sentron-rcbo-compact-1-mw-1-polen-6-ka-type-a-30-ma-c10-prod0000105271",
+      "basis": "5SV1 compacte, cos 18×90×77; profunditat de muntatge 70 mm."
+    },
+    "5SV1316-7KK16": {
+      "w": 18,
+      "h": 90,
+      "d": 77,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://media.distrelec.com/Web/Downloads/_t/ds/5SV1316-7KK16_eng_tds.pdf#page=3",
+      "basis": "5SV1 compacte, cos 18×90×77; profunditat de muntatge 70 mm."
+    },
+    "3238700": {
+      "w": 148.5,
+      "h": 148.5,
+      "d": 82.5,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3238700",
+      "basis": "Mecanitzat a l’envolupant, no a la placa. Verificar intrusió i IP."
+    },
+    "3239700": {
+      "w": 204,
+      "h": 204,
+      "d": 105,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3239700",
+      "basis": "Mecanitzat a l’envolupant, no a la placa. Verificar intrusió i IP."
+    },
+    "3240700": {
+      "w": 255,
+      "h": 255,
+      "d": 129,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3240700",
+      "basis": "Mecanitzat a l’envolupant, no a la placa. Verificar intrusió i IP."
+    },
+    "3241700": {
+      "w": 255,
+      "h": 255,
+      "d": 129,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1007/PRO136517?variantId=3241700",
+      "basis": "Mecanitzat a l’envolupant, no a la placa. Verificar intrusió i IP."
+    },
+    "3238300": {
+      "w": 148.5,
+      "h": 148.5,
+      "d": 34.2,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/pdf-creator/variant/mx-es/3238300#page=2",
+      "basis": "Mecanitzat a l’envolupant, no a la placa."
+    },
+    "3239300": {
+      "w": 204,
+      "h": 204,
+      "d": 45.8,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3239300",
+      "basis": "Mecanitzat a l’envolupant, no a la placa."
+    },
+    "3240300": {
+      "w": 255,
+      "h": 255,
+      "d": 45.2,
+      "zone": null,
+      "mount": null,
+      "source": "https://www.rittal.com/es-es/products/PG20231215KLI101/PG20231215KLI1008/PG20240123KLI205/PRO136590?variantId=3240300",
+      "basis": "Mecanitzat a l’envolupant, no a la placa."
+    },
+    "3110000": {
+      "w": 71,
+      "h": 71,
+      "d": 33.5,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://www.rittal.com/es-es/products/PG20231215SCH101/PG20231512SCH301/PRO0026?variantId=3110000",
+      "basis": "Muntatge carril DIN o placa segons manual; al tram superior i lluny de focus tèrmics."
+    },
+    "6EP4437-7FB00-3CX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP4437-7FB00-3DX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP4438-7FB00-3DX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP4437-7EB00-3CX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP4437-7EB00-3DX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP4438-7EB00-3DX0": {
+      "w": 45,
+      "h": 135,
+      "d": 125,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cache.industry.siemens.com/dl/files/355/109972355/att_1289957/v1/A5E46496083-3-76_MANUAL_SITOP-SEL1200-1400_en-US.pdf#page=54",
+      "basis": "Muntatge vertical; 45 mm lliures per sobre i sota, validar temperatura i borns.",
+      "top": 45,
+      "bottom": 45
+    },
+    "6EP1961-2BA31": {
+      "w": 72,
+      "h": 80,
+      "d": 72,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://support.industry.siemens.com/teddatasheet/?caller=SIOS&format=pdf&language=en&mlfbs=6EP1961-2BA31#page=1",
+      "basis": "Muntatge DIN; 50 mm lliures superior i inferior.",
+      "top": 50,
+      "bottom": 50
+    },
+    "A9DXC3616": {
+      "w": 18,
+      "h": 96,
+      "d": 73,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://cdn-reichelt.de/documents/datenblatt/D700/A9DXC3616_DB_DE.pdf#page=2",
+      "basis": "Cotes de la fitxa del fabricant (PDF distribuïdor)."
+    }
+  }
+}
