@@ -4,7 +4,7 @@ const root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'index.
 const scripts=[...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m=>m[1]);
 const legacy={name:'Projecte de prova guardat',client:'Client de prova',number:'123',machine:'Test',notes:'No esborrar',motors:[{name:'M1',kw:'7.5',type:'G120C',plate:'14.3'}],io:{DI:'12',DO:'3',AI:'1',AO:'0'},amps:''};
 function createApp(saved){
- const nodes=new Map(),storage=new Map([['aee_projects',JSON.stringify(saved)]]),writes=[],downloads=[],blobs=[];
+ const nodes=new Map(),storage=new Map([['aee_projects',JSON.stringify(saved)]]),writes=[],downloads=[],blobs=[],alerts=[];
  function parse(markup){
   for(const match of markup.matchAll(/<([\w-]+)\b([^>]*?)\bid="([^"]+)"([^>]*?)>/g)){
    const [,tag,pre,id,post]=match,attrs=pre+post;
@@ -15,11 +15,11 @@ function createApp(saved){
   for(const m of markup.matchAll(/<select\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)){const node=nodes.get(m[1]);const options=[...m[2].matchAll(/<option\b([^>]*)>([\s\S]*?)<\/option>/g)];const opt=options.find(o=>/\bselected\b/.test(o[1]))??options[0];if(node&&opt)node.value=opt[1].match(/\bvalue="([^"]*)"/)?.[1]??opt[2];}
  }
  parse(html.split('<script')[0]);
- const context={console,document:{getElementById:id=>nodes.get(id)??null,querySelectorAll:()=>[],addEventListener(){},createElement:()=>({click(){downloads.push({filename:this.download,blob:blobs.at(-1)})}})},TextEncoder,Blob,URL:{createObjectURL:blob=>{blobs.push(blob);return 'blob:test'},revokeObjectURL(){}},setTimeout(){},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{writes.push(k);storage.set(k,String(v));}},navigator:{},alert(){},fetch:async(url)=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,url.split('?')[0]),'utf8'))})};
+ const context={console,document:{getElementById:id=>nodes.get(id)??null,querySelectorAll:()=>[],addEventListener(){},createElement:()=>({click(){downloads.push({filename:this.download,blob:blobs.at(-1)})}})},TextEncoder,Blob,URL:{createObjectURL:blob=>{blobs.push(blob);return 'blob:test'},revokeObjectURL(){}},setTimeout(){},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{writes.push(k);storage.set(k,String(v));}},navigator:{},alert(message){alerts.push(message)},fetch:async(url)=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,url.split('?')[0]),'utf8'))})};
  context.window=context;context.scrollTo=()=>{};vm.createContext(context);
  for(const script of scripts)vm.runInContext(fs.readFileSync(path.join(root,script),'utf8'),context,{filename:script});
  vm.runInContext(inline,context,{filename:'index.html'});
- return {context,nodes,writes,storage,downloads,run:s=>vm.runInContext(s,context)};
+ return {context,nodes,writes,storage,downloads,alerts,run:s=>vm.runInContext(s,context)};
 }
 test('real HTML IDs: startup fully executes, old saved project visible, storage is not written',()=>{
  const app=createApp([legacy]);
@@ -214,4 +214,97 @@ test('PLC contains the only editable machine IO controls and recalculates totals
  assert.deepEqual(persisted[0].io,{DI:'14',DO:'6',AI:'2',AO:'1'});
  const reopened=createApp(persisted);reopened.run('openSaved(0)');reopened.run("showProjectPart('plc')");
  assert.equal(reopened.nodes.get('DI').value,'14');assert.equal(reopened.nodes.get('plcReserve').value,'20');
+});
+
+test('two new projects with identical names and different numbers and motors get independent IDs',()=>{
+ const app=createApp([]);
+ assert.equal(app.nodes.get('projectCopy').hidden,true);
+ app.run('newProject()');app.nodes.get('number').value='QA-01';app.run('addMotor()');app.run('addMotor()');
+ assert.equal(app.run('save()'),true);
+ assert.equal(app.nodes.get('projectCopy').hidden,false);
+ const first=JSON.parse(app.storage.get('aee_projects'))[0];
+ app.run('newProject()');assert.equal(app.nodes.get('projectCopy').hidden,true);
+ app.nodes.get('number').value='QA-02';app.run('addMotor()');
+ assert.equal(app.run('save()'),true);
+ const rows=JSON.parse(app.storage.get('aee_projects'));
+ assert.equal(rows.length,2);assert.deepEqual(rows[0],first);assert.equal(rows[1].name,'Nou projecte');
+ assert.equal(rows[0].number,'QA-01');assert.equal(rows[1].number,'QA-02');assert.equal(rows[0].motors.length,2);assert.equal(rows[1].motors.length,1);
+ assert.ok(rows.every(p=>p.projectId));assert.notEqual(rows[0].projectId,rows[1].projectId);
+ assert.match(app.nodes.get('projectList').innerHTML,/QA-01/);assert.match(app.nodes.get('projectList').innerHTML,/QA-02/);
+ const restored=createApp(rows);restored.run('openSaved(0)');assert.equal(restored.nodes.get('number').value,'QA-01');
+ restored.run('openSaved(1)');assert.equal(restored.nodes.get('number').value,'QA-02');assert.deepEqual(restored.writes,[]);
+});
+
+test('legacy same-name records are not migrated on open; rename updates exactly the opened record',()=>{
+ const a={...legacy,name:'Mateix nom',number:'QA-01',unknownLegacyField:'conserva-ho'},b={...legacy,name:'Mateix nom',number:'QA-02',io:{DI:'7',DO:'5',AI:'1',AO:'0'}},app=createApp([a,b]);
+ app.run('openSaved(1)');assert.deepEqual(app.writes,[]);assert.equal(app.nodes.get('projectCopy').hidden,false);
+ app.nodes.get('name').value='Canvi de nom';app.nodes.get('notes').value='Notes noves';
+ assert.equal(app.run('save()'),true);
+ const saved=JSON.parse(app.storage.get('aee_projects'));assert.equal(saved.length,2);assert.deepEqual(saved[0],a);assert.equal(saved[1].name,'Canvi de nom');assert.equal(saved[1].number,'QA-02');assert.equal(saved[1].io.DI,'7');
+ const id=saved[1].projectId;assert.ok(id);
+ app.nodes.get('name').value='Mateix nom';assert.equal(app.run('save()'),true);
+ const renamed=JSON.parse(app.storage.get('aee_projects'));assert.equal(renamed.length,2);assert.equal(renamed[1].projectId,id);assert.deepEqual(renamed[0],a);
+ app.run('openSaved(0)');app.nodes.get('notes').value='canvi';assert.equal(app.run('save()'),true);assert.equal(JSON.parse(app.storage.get('aee_projects'))[0].unknownLegacyField,'conserva-ho');
+});
+
+test('explicit copy preserves source, receives a new ID, and subsequent saves update only copy',()=>{
+ const app=createApp([legacy]);
+ app.run('openSaved(0)');assert.equal(app.run('save()'),true);
+ const original=JSON.parse(app.storage.get('aee_projects'))[0];
+ app.nodes.get('DI').value='17';assert.equal(app.run('save(true)'),true);
+ const rows=JSON.parse(app.storage.get('aee_projects'));assert.equal(rows.length,2);
+ assert.deepEqual(rows[0],original);assert.equal(rows[1].name,legacy.name+' (còpia)');assert.equal(rows[1].io.DI,'17');assert.notEqual(rows[1].projectId,original.projectId);
+ assert.equal(app.nodes.get('name').value,rows[1].name);
+ app.nodes.get('name').value='Renombrada';app.nodes.get('DI').value='18';assert.equal(app.run('save()'),true);
+ const edited=JSON.parse(app.storage.get('aee_projects'));assert.equal(edited.length,2);assert.deepEqual(edited[0],original);assert.equal(edited[1].projectId,rows[1].projectId);assert.equal(edited[1].io.DI,'18');
+});
+
+test('a stale saved record cannot overwrite a change from another tab, but may be copied',()=>{
+ const p={...legacy,projectId:'id-one'},app=createApp([p]);
+ app.run('openSaved(0)');app.nodes.get('name').value='El meu canvi';
+ const external={...p,notes:'Canvi extern'};app.storage.set('aee_projects',JSON.stringify([external]));
+ assert.equal(app.run('save()'),false);assert.equal(app.storage.get('aee_projects'),JSON.stringify([external]));assert.deepEqual(app.writes,[]);
+ assert.match(app.alerts.at(-1),/No s’ha sobreescrit res/);
+ assert.equal(app.run('save(true)'),true);
+ const saved=JSON.parse(app.storage.get('aee_projects'));assert.deepEqual(saved[0],external);assert.equal(saved[1].name,'El meu canvi');
+});
+
+test('unreadable project storage and write failure leave original bytes untouched',()=>{
+ const app=createApp([legacy]);app.storage.set('aee_projects','{malmès');app.run("show('projects')");
+ assert.match(app.nodes.get('projectList').innerHTML,/No s’han pogut llegir/);
+ app.run('newProject()');assert.equal(app.run('save()'),false);assert.equal(app.storage.get('aee_projects'),'{malmès');assert.deepEqual(app.writes,[]);
+ const another=createApp([legacy]);another.run('openSaved(0)');another.context.localStorage.setItem=()=>{throw Error('QuotaExceededError')};
+ another.nodes.get('name').value='Nou nom';assert.equal(another.run('save()'),false);
+ assert.equal(another.storage.get('aee_projects'),JSON.stringify([legacy]));assert.match(another.alerts.at(-1),/No s’ha pogut desar/);
+});
+
+test('example is always independent, and malformed project records are retained verbatim',()=>{
+ const a={...legacy,name:'Depuradora Roda'},bad={unrecognized:'retain me'},app=createApp([a,bad]);
+ assert.match(app.nodes.get('projectList').innerHTML,/No s’han pogut llegir tots/);
+ app.run('example()');assert.equal(app.nodes.get('projectCopy').hidden,true);
+ assert.equal(app.run('save()'),true);
+ const rows=JSON.parse(app.storage.get('aee_projects'));assert.equal(rows.length,3);assert.deepEqual(rows[0],a);assert.deepEqual(rows[1],bad);assert.equal(rows[2].name,'Depuradora Roda');assert.equal(rows[2].motors.length,5);
+});
+
+test('lock-aware save captures the intended editor, prevents a duplicate click, and leaves subsequent editor independent',async()=>{
+ const app=createApp([]);let release;
+ app.context.navigator.locks={request:(key,cb)=>{assert.equal(key,'aee-project-storage');return new Promise(resolve=>{release=()=>resolve(cb())})}};
+ app.run('newProject()');app.nodes.get('name').value='Primera';
+ const pending=app.run('save()');assert.equal(app.nodes.get('projectSave').disabled,true);assert.equal(app.run('save()'),false);
+ app.run('newProject()');app.nodes.get('name').value='Segona';
+ release();assert.equal(await pending,true);
+ const rows=JSON.parse(app.storage.get('aee_projects'));assert.equal(rows.length,1);assert.equal(rows[0].name,'Primera');
+ assert.equal(app.nodes.get('name').value,'Segona');assert.equal(app.nodes.get('projectCopy').hidden,true);
+ assert.equal(app.nodes.get('projectSave').disabled,false);
+ const second=app.run('save()');release();assert.equal(await second,true);
+ assert.equal(JSON.parse(app.storage.get('aee_projects')).length,2);
+});
+
+test('lock failure returns controls to usable state without modifying local data',async()=>{
+ const app=createApp([legacy]);app.run('openSaved(0)');
+ app.context.navigator.locks={request:()=>{throw Error('lock unavailable')}};
+ assert.equal(app.run('save()'),false);assert.equal(app.nodes.get('projectSave').disabled,false);
+ app.context.navigator.locks={request:()=>Promise.reject(Error('lock rejected'))};
+ assert.equal(await app.run('save()'),false);assert.equal(app.nodes.get('projectSave').disabled,false);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
 });
