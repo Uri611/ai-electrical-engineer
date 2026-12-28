@@ -5,7 +5,7 @@ const all=read('manifest.json').files.flatMap(f=>read(f.path).products);
 const products=new Map(all.map(p=>[p.ref,p]));
 const base=read('cabinet-dimensions.json').entries,index=read('cabinet-dimensions-index.json'),extra={};
 const full=d=>['w','h','d'].every(k=>Number.isFinite(d?.[k])&&d[k]>0);
-test('dimension index covers 3065 catalogue references with no duplicate or unknown refs',()=>{
+test('dimension index covers 3091 catalogue references with no duplicate or unknown refs',()=>{
  for(const f of index.files){
   const chunk=read(f.path);assert.equal(chunk.schemaVersion,1);assert.equal(Object.keys(chunk.entries).length,f.count);
   for(const [ref,d] of Object.entries(chunk.entries)){
@@ -18,7 +18,7 @@ test('dimension index covers 3065 catalogue references with no duplicate or unkn
  const aux=read('cabinet-aux-dimensions.json').entries;
  for(const [ref,d] of Object.entries(aux)){assert.ok(products.has(ref));assert.ok(full(d));assert.ok(!base[ref]&&!extra[ref]);assert.ok(d.source&&d.basis);}
  const entries={...base,...extra,...aux};
- assert.equal(all.filter(p=>p.category==='armari'||full(entries[p.ref])).length,3065);
+ assert.equal(all.filter(p=>p.category==='armari'||full(entries[p.ref])).length,3091);
  assert.equal(all.filter(p=>p.category!=='armari'&&!full(entries[p.ref])).length,32);
  assert.deepEqual([entries['5SY4101-5'].w,entries['5SY4101-5'].h,entries['5SY4101-5'].d],[18,90,70]);
  assert.deepEqual([entries.TM3DI8.w,entries.TM3DI8.h,entries.TM3DI8.d],[27.4,90,84.6]);

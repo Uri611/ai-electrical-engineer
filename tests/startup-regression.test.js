@@ -40,9 +40,9 @@ test('new cabinet settings save and reopen the same project without affecting ot
 test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
  const app=createApp([legacy]);
  const [c,e]=await app.run('loadCabData()');
- assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3037);
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3063);
  await app.run('loadCatalog()');
- assert.match(app.nodes.get('catalogCount').textContent,/3065 amb cotes/);
+ assert.match(app.nodes.get('catalogCount').textContent,/3091 amb cotes/);
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
@@ -402,4 +402,19 @@ test('terminal selector on actual frontend adds independent groups, accessories,
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
  app.nodes.get('trbrand0').value='Phoenix Contact';app.run('terminalBrandChanged(0)');assert.equal(app.nodes.get('trref0').value,'');assert.equal(app.nodes.get('trqty0').value,'21');assert.equal(app.nodes.get('terminalConfirmed').checked,false);
  app.nodes.get('trref0').value='3210499';app.run('save()');const persisted=JSON.parse(app.storage.get('aee_projects'));const restored=createApp(persisted);restored.run('openSaved(0)');assert.equal(restored.nodes.get('trref0').value,'3210499');assert.equal(restored.nodes.get('trqty0').value,'21');
+});
+
+test('large terminal frontend lists 25 mm² compatible options and exports closed power terminals without a cover',async()=>{
+ const p={...legacy,terminalConfig:{enabled:true,confirmed:true,rows:[{name:'Potència',brand:'Weidmüller',ref:'2551510000',mode:'bodies',qty:'3',spare:'0'},{name:'Sortida',brand:'Phoenix Contact',ref:'3212138',mode:'positions',qty:'4',spare:'1'},{name:'Alimentació',brand:'Phoenix Contact',ref:'3009118',mode:'bodies',qty:'2',spare:'0'}]},cabinetConfig:{enabled:true,mode:'manual',layout:'split',manualW:1200,manualH:1400,manualD:400}};
+ const app=createApp([p]);app.run('openSaved(0)');
+ assert.match(app.nodes.get('terminalRows').innerHTML,/35 mm² \(també 25 mm²\)/);
+ await app.run("calculate('terminals')");
+ assert.match(app.nodes.get('terminalResults').innerHTML,/Admet conductor de 25 o 35 mm²/);
+ const m=JSON.parse(app.run('JSON.stringify(bomRows())')),qty=ref=>m.find(x=>x.ref===ref)?.qty;
+ assert.equal(qty('2551510000'),3);assert.equal(qty('2661280000'),2);assert.equal(qty('3212138'),5);assert.equal(qty('3212060'),1);assert.equal(qty('3009118'),2);assert.equal(qty('1201662'),2);
+ assert.equal(m.filter(x=>x.group==='Accessoris de borns').reduce((n,r)=>n+r.qty,0),7);
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Croquis de distribució a escala/);
+ assert.equal(app.run("cabInspectRecords.filter(r=>r.ref==='2551510000').length"),3);
+ app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/1201662/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
 });

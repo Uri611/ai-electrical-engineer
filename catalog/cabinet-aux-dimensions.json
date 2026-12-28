@@ -518,6 +518,240 @@
       "mount": "din",
       "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pt-10-3212057",
       "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "2494000000": {
+      "w": 12,
+      "h": 80.5,
+      "d": 52.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-16/p/2494000000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "2494100000": {
+      "w": 12,
+      "h": 80.5,
+      "d": 52.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-16-bl/p/2494100000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "2494010000": {
+      "w": 12,
+      "h": 80.5,
+      "d": 52.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-16-pe/p/2494010000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "2551510000": {
+      "w": 16,
+      "h": 101.5,
+      "d": 79,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-35/p/2551510000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "2552090000": {
+      "w": 16,
+      "h": 101.5,
+      "d": 79,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-35-bl/p/2552090000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "2551520000": {
+      "w": 16,
+      "h": 101,
+      "d": 79,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-35-pe/p/2551520000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "2663250000": {
+      "w": 20,
+      "h": 101.5,
+      "d": 88,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-5070/p/2663250000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "2663260000": {
+      "w": 20,
+      "h": 101.5,
+      "d": 88,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-5070-bl/p/2663260000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "2663280000": {
+      "w": 20,
+      "h": 101.5,
+      "d": 88,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-5070-pe/p/2663280000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge."
+    },
+    "9512190000": {
+      "w": 20.5,
+      "h": 75,
+      "d": 86,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/wdu-70n35/p/9512190000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "9512420000": {
+      "w": 20.5,
+      "h": 75,
+      "d": 86,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/wdu-70n35-bl/p/9512420000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "9512200000": {
+      "w": 20.5,
+      "h": 75,
+      "d": 86,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/wpe-70n35/p/9512200000",
+      "basis": "Profunditat al carril DIN TS 35 segons fitxa; comprovar cablejat."
+    },
+    "1059000000": {
+      "w": 12,
+      "h": 56,
+      "d": 70,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/wew-351/p/1059000000",
+      "basis": "Profunditat de cos segons fitxa + 7,5 mm de marge conservador per carril; validar muntatge. Topall específic de la sèrie WDU/WPE 70N/35."
+    },
+    "3212138": {
+      "w": 12.2,
+      "h": 75.4,
+      "d": 52.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-16-n-3212138",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3212142": {
+      "w": 12.2,
+      "h": 75.4,
+      "d": 52.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-16-n-bu-3212142",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3212147": {
+      "w": 12.2,
+      "h": 75.4,
+      "d": 52.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/es-es/productos/borne-de-conexion-a-tierra-pt-16-n-pe-3212147",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3212060": {
+      "w": 2.2,
+      "h": 75.4,
+      "d": 45.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pt-16-n-3212060",
+      "basis": "Cotes de cos; tapa final PT 16 N."
+    },
+    "3044225": {
+      "w": 16,
+      "h": 61.2,
+      "d": 65.7,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-ut-35-3044225",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3044238": {
+      "w": 16,
+      "h": 61.2,
+      "d": 65.7,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-ut-35-bu-3044238",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3044241": {
+      "w": 16,
+      "h": 61.2,
+      "d": 65.7,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-ut-35-pe-3044241",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3009118": {
+      "w": 20,
+      "h": 70.5,
+      "d": 76.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/high-current-terminal-block-ukh-50-3009118",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3009105": {
+      "w": 20,
+      "h": 70.5,
+      "d": 83.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/high-current-terminal-block-ukh-50-bu-3009105",
+      "basis": "Profunditat en NS 35/15 segons fitxa; verificar perfil, suport i cablejat."
+    },
+    "0443049": {
+      "w": 20,
+      "h": 70.5,
+      "d": 83.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-uslkg-50-0443049",
+      "basis": "Profunditat en NS 35/15 segons fitxa; verificar perfil, suport i cablejat."
+    },
+    "3213140": {
+      "w": 20.3,
+      "h": 70.5,
+      "d": 80,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/high-current-terminal-block-ukh-70-3213140",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "3244601": {
+      "w": 20.3,
+      "h": 70.5,
+      "d": 80,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/high-current-terminal-block-ukh-70-bu-3244601",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat."
+    },
+    "1201662": {
+      "w": 10,
+      "h": 59,
+      "d": 45.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-block-eal-ns-35-1201662",
+      "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat. Topall reforçat per UKH 50–240; validar carril i fixació."
     }
   }
 }

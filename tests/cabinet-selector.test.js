@@ -9,7 +9,7 @@ test('28 unique manufacturer armari refs; physical plate and depth are smaller t
 });
 test('all dimension keys correspond to catalogue refs; manifest has no duplicate records',()=>{
  const man=require('../catalog/manifest.json'),p=man.files.flatMap(f=>{let rows=JSON.parse(fs.readFileSync(path.join(__dirname,'../catalog',f.path),'utf8')).products;assert.equal(rows.length,f.count);return rows;});
- assert.equal(p.length,3097);assert.equal(p.length,man.total);assert.equal(new Set(p.map(x=>x.ref)).size,p.length);
+ assert.equal(p.length,3123);assert.equal(p.length,man.total);assert.equal(new Set(p.map(x=>x.ref)).size,p.length);
  const refs=new Set(p.map(x=>x.ref));assert.ok(Object.keys(entries).every(k=>refs.has(k)));
 });
 test('known selection yields smallest candidate, explicit confirmation needed for BOM',()=>{

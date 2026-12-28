@@ -88,7 +88,7 @@ function blocks(items,c){
    result.push({zone:i.zone,role:role(i),mount:i.mount,ref:i.ref,usage:body.usage,w:i.w+2*i.side,h:i.h+i.top+i.bottom,d:i.d+Math.max(i.front,c.front),members:[body]});
   }
  }
- // Each declared homogeneous terminal group includes two end brackets and one cover.
+ // Each declared homogeneous terminal group includes two end brackets and a cover only if required.
  // Keep it together as an indivisible rail block, with zero pitch gap between bodies.
  for(const [usage,group] of terminalGroups){
   const ends=group.filter(i=>i.layoutTerminalKind==='clamp'),centres=group.filter(i=>i.layoutTerminalKind==='terminal'),covers=group.filter(i=>i.layoutTerminalKind==='cover');
