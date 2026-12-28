@@ -100,12 +100,12 @@ function checkFit(f){
 test('split layout places all real envelopes without overlapping ducts, power left, control right, terminals below',()=>{
  const r=C.choose([],sm,sampleMaterials,gm),f=r.selected;assert.ok(f);assert.equal(f.layout,'split');
  assert.deepEqual(f.columns.map(x=>x.key),['power','control']);assert.ok(f.columns[0].x+f.columns[0].w<=f.columns[1].x);
- assert.ok(f.rows.filter(x=>['drive','power'].includes(x.zone)).every(x=>x.col==='power'));
- assert.ok(f.rows.filter(x=>['plc','control'].includes(x.zone)).every(x=>x.col==='control'));
+ assert.ok(f.rows.every(r=>r.parts.every(p=>!['drive','power'].includes(p.zone)||r.col==='power')));
+ assert.ok(f.rows.every(r=>r.parts.every(p=>!['plc','control'].includes(p.zone)||r.col==='control')));
  assert.equal(r.known.find(x=>x.ref==='F').zone,'control');
  const lower=f.rows.filter(x=>x.zone==='terminal');assert.ok(lower.every(x=>x.y>Math.max(...f.rows.filter(x=>x.zone!=='terminal').map(x=>x.y+x.height))));
  assert.ok(f.ducts.some(d=>d.kind==='vertical'&&d.w===60&&d.x===f.columns[0].x+f.columns[0].w));
- const plc=f.rows.find(x=>x.role==='plc').parts[0];assert.deepEqual(plc.members.map(m=>m.ref),['C','I','I']);assert.equal(plc.members[1].x,plc.members[0].x+plc.members[0].w);
+ const plc=f.rows.flatMap(x=>x.parts).find(x=>x.role==='plc');assert.deepEqual(plc.members.map(m=>m.ref),['C','I','I']);assert.equal(plc.members[1].x,plc.members[0].x+plc.members[0].w);
  checkFit(f);
 });
 test('fixed ratios preserve continuous reserves; insufficient depth or split cannot yield a fake fit',()=>{
@@ -133,4 +133,29 @@ test('wall-mount accessories have real cotes but cannot be placed on the mountin
  const r=C.choose([],entries,{...sampleMaterials,FAN:{n:1,desc:'Ventilador'}},gm);
  assert.ok(r.selected);assert.ok(r.missing.some(x=>x.ref==='FAN'&&x.zone==='wall'));assert.equal(r.complete,false);
  assert.ok(r.selected.rows.every(x=>x.parts.every(p=>p.ref!=='FAN')));
+});
+test('functional 24 V supply is on the control side despite inconsistent catalogue zone; manual override respected',()=>{
+ const wrong={...sm,P:{...sm.P,zone:'power'}};
+ const a=C.choose([],wrong,sampleMaterials,gm);
+ assert.equal(a.known.find(x=>x.ref==='P').zone,'control');
+ assert.ok(a.selected.rows.some(r=>r.col==='control'&&r.parts.some(p=>p.ref==='P')));
+ assert.ok(a.selected.rows.some(r=>r.col==='power'&&r.parts.some(p=>p.ref==='D')));
+ assert.equal(C.choose([],wrong,sampleMaterials,{...gm,rows:[{type:'override',ref:'P',zone:'power'}]}).known.find(x=>x.ref==='P').zone,'power');
+});
+test('compatible control DIN groups share a row, keep clearances, power and terminals separate',()=>{
+ const mats={...sampleMaterials,K:{...sampleMaterials.K,n:2}};
+ const a=C.choose([],sm,mats,{...gm,manualW:1100,manualH:900});
+ assert.ok(a.selected);assert.ok(a.selected.rows.some(r=>r.col==='control'&&r.roles?.length>=2));
+ assert.ok(a.selected.rows.every(r=>r.parts.every(p=>p.mount===r.mount)));
+ checkFit(a.selected);
+});
+test('manual failure reasons distinguish missing door, width and height, depth and terminal groups',()=>{
+ const manual={...gm,manualW:1100,manualH:1200,manualD:300};
+ const a=C.choose(cat,entries,{...m(ref),...m('cMT2078X')},manual);
+ assert.equal(a.selected,null);assert.match(a.diagnostics.join(' '),/Falten.*porta.*cMT2078X/);
+ const b=C.choose(cat,entries,{...m(ref),...m('cMT2078X')},{...manual,manualDoorW:140,manualDoorH:500});
+ assert.match(b.diagnostics.join(' '),/Porta massa estreta/);
+ assert.match(C.choose([],sm,sampleMaterials,{...gm,manualD:100}).diagnostics.join(' '),/Profunditat insuficient/);
+ assert.match(C.choose([],sm,sampleMaterials,{...gm,manualH:250}).diagnostics.join(' '),/Alçada insuficient/);
+ assert.match(C.choose([],sm,sampleMaterials,{...gm,manualW:350}).diagnostics.join(' '),/Amplada insuficient|regleta/i);
 });

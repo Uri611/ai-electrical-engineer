@@ -418,3 +418,44 @@ test('large terminal frontend lists 25 mm² compatible options and exports close
  app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/1201662/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
 });
+
+// Three anonymised synthetic audit projects, not user's saved data.
+const qaTerm=(name,brand,ref,qty,mode='bodies',spare=0)=>({name,brand,ref,qty,mode,spare});
+const qaBranch={enabled:true,ib:1,inA:6,iz:10,ik:4,poles:'1P+N',curve:'C',confirmed:true};
+const qaAux={brand:'Siemens',ac230:true,psu:{...qaBranch,manual:true},socket:{...qaBranch,ib:10,inA:16,iz:20,rcd:'dedicated',rcdConfirmed:true},fan:{...qaBranch,ref:'3239700',qty:1,flow:90,inA:2,iz:3,switchConfirmed:true,thermalConfirmed:true},dc:{enabled:true,mode:'electronic',style:'switch',overheadA:'.5',confirmed:true,rows:[{name:'Sensors',load:'.4',setting:'.5',iz:'1'},{name:'PLC',load:'1',setting:'2',iz:'3'}]}};
+const qaHmi={enabled:true,brand:'Weintek',family:'auto',size:7,sizeMode:'exact',qty:1,protocol:'auto',firmware:'4.1.2'};
+const qaNet={enabled:true,mode:'project',topology:'star',confirmed:true,brand:'auto',profile:'auto',management:'auto',speed:100,other:0,uplinks:1,reservePct:20,minSpare:1};
+const qaMotor=(name,kw,plate,type='directe',extras={})=>({name,kw,plate,type,...extras});
+const qaBase={...legacy,client:'Fictici - només proves',notes:'No utilitzar per construir',number:'QA',generalConfig:{manufacturer:'Siemens',ib:12,iz:25,ikMax:4,ikMin:1,poles:'3P',breakerType:'mcb',curve:'C',switchMode:'not-required',rcdMode:'not-required'},powerConfig:{mode:'total',feed:'230-1',brand:'Siemens',reserve:20,available:100,confirmed:true},amps:'4',plcConfig:{manufacturer:'Siemens',family:'G2',variant:'DC/DC/DC',preferredCpu:'auto',aiMode:'voltage',aoMode:'voltage',reserve:20,driveNetwork:'profinet'},cabinetConfig:{enabled:true,mode:'manual',layout:'split',manualW:800,manualH:1000,manualD:300,confirmed:true},safetyConfig:{mode:'relay',assessed:true,rows:[{name:'Emergència',device:'estop',brand:'Siemens',signal:'nc2',qty:1,outputs:2,level:'PLr d',reset:'manual-edm',stop:'instant'}],powermA:150},hmiConfig:{enabled:false},switchConfig:{enabled:false},terminalConfig:{enabled:true,confirmed:true,rows:[qaTerm('Senyals','Weidmüller','1547610000',12,'positions',1),qaTerm('Motors','Phoenix Contact','3209510',6),qaTerm('PE','Phoenix Contact','3209536',2)]}};
+const qaProjects=[
+ {...qaBase,name:'QA1 – Bomba i ventilador',motors:[qaMotor('M1',2.2,4.2),qaMotor('M2',3,5.8)],io:{DI:8,DO:4,AI:0,AO:0},auxConfig:qaAux},
+ {...qaBase,name:'QA2 – Depuradora multivariador',motors:[qaMotor('M1',7.5,14.2,'G120C',{controlMode:'profinet'}),qaMotor('M2',7.5,14,'G120C',{controlMode:'profinet'}),qaMotor('M3',11,20.5,'G120C',{controlMode:'profinet'}),qaMotor('M4',3,5.8),qaMotor('M5',2.2,4.2)],io:{DI:24,DO:16,AI:4,AO:2},hmiConfig:qaHmi,switchConfig:qaNet,amps:'8',generalConfig:{...qaBase.generalConfig,ib:55,iz:80,breakerType:'auto'},cabinetConfig:{...qaBase.cabinetConfig,manualW:1200,manualH:1400,manualD:400,manualDoorW:600,manualDoorH:1200},auxConfig:{...qaAux,fan:{...qaAux.fan,qty:2},dc:{...qaAux.dc,rows:[{name:'Sens.',load:1,setting:2,iz:3},{name:'PLC/HMI',load:2,setting:3,iz:4},{name:'Maniobra',load:1,setting:2,iz:3}]}},terminalConfig:{enabled:true,confirmed:true,rows:[qaTerm('DI/DO','Weidmüller','1547610000',40,'positions',2),qaTerm('AI/AO','Phoenix Contact','3210499',12,'positions',1),qaTerm('Potència','Weidmüller','2494000000',15),qaTerm('PE','Weidmüller','2494010000',5)]}},
+ {...qaBase,name:'QA3 – Línia transportadora Schneider',motors:[...Array.from({length:6},(_,i)=>qaMotor('M'+(i+1),7.5,14,'ATV320',{controlMode:'ethernet-ip',formFactor:'compact',driveProtectionManufacturer:'Schneider Electric',driveProtectionRef:'GV2L32'})),...Array.from({length:3},(_,i)=>qaMotor('M'+(i+7),3,5.8,'directe',{protectionManufacturer:'Schneider Electric',contactorManufacturer:'Schneider Electric'})),qaMotor('M10',2.2,4.15,'soft',{softBrand:'Siemens',softDuty:'normal',softService:'S4',softStartSeconds:3,softStartMultiplier:3,softStartsPerHour:3,softOnPercent:20,softAmbientC:30,softAltitudeM:500,softControlSupply:'24dc',softControlCurrentmA:60})],io:{DI:64,DO:48,AI:8,AO:4},plcConfig:{...qaBase.plcConfig,manufacturer:'Schneider',family:'M241',driveNetwork:'ethernet-ip'},hmiConfig:{...qaHmi,brand:'Schneider Electric',size:10.1,qty:2},switchConfig:{...qaNet,other:3},amps:'16',powerConfig:{...qaBase.powerConfig,feed:'400-3'},generalConfig:{...qaBase.generalConfig,manufacturer:'Schneider Electric',ib:110,iz:150,ikMax:15,breakerType:'mccb'},cabinetConfig:{...qaBase.cabinetConfig,manualW:1600,manualH:1800,manualD:500,manualDoorW:700,manualDoorH:1500},auxConfig:{...qaAux,psu:{...qaAux.psu,poles:'3P',inA:6},dc:{...qaAux.dc,rows:[{name:'PLC',load:2,setting:3,iz:4},{name:'HMI',load:2,setting:3,iz:4},{name:'Maniobra',load:3,setting:4,iz:5},{name:'Sensors',load:1,setting:2,iz:3}]}},terminalConfig:{enabled:true,confirmed:true,rows:[qaTerm('Senyals','Phoenix Contact','3210499',120,'positions',4),qaTerm('Potència','Weidmüller','2551510000',30),qaTerm('PE','Weidmüller','2551520000',10)]}}
+];
+const qaOverlap=(a,b)=>a.x<b.x+b.w-1e-8&&a.x+a.w>b.x+1e-8&&a.y<b.y+b.h-1e-8&&a.y+a.h>b.y+1e-8;
+for(const [i,p] of qaProjects.entries())test('synthetic end-to-end project '+(i+1)+': compact layout, unchanged BOM, saved data and exports',async()=>{
+ const app=createApp([p,legacy]);app.run('openSaved(0)');await app.run('calculate()');
+ const rr=JSON.parse(app.run('JSON.stringify(bomRows())')),qty=rr.reduce((n,r)=>n+r.qty,0);
+ assert.equal(rr.length,[23,34,22][i]);assert.equal(qty,[42,93,139][i]);
+ const r=JSON.parse(await app.run(`(async()=>{const p=read(),[catalog,dims]=await loadCabData(),a=AEECabinet.combineAuxiliaries(materials,dims,p.cabinetConfig.rows);return JSON.stringify(AEECabinet.choose(catalog,a.entries,a.materials,p.cabinetConfig,true))})()`));
+ const f=r.selected;
+ if(process.env.AEE_QA_REPORT)console.log(p.name, f?{usedHeight:f.usedHeight,rows:f.rows.length,free:f.freeHeight,rail:f.railMm,duct:f.ductMm,split:f.columns.map(c=>[c.key,c.w,c.usedHeight]),roles:f.rows.map(r=>r.roles)}:r.diagnostics);
+ assert.ok(f,JSON.stringify(r.diagnostics));assert.equal(r.addToBOM,false);
+ assert.ok(f.rows.every(row=>row.parts.every(b=>b.zone==='terminal'||(row.col==='power'?['power','drive'].includes(b.zone):['control','plc'].includes(b.zone)))));
+ const blocks=f.rows.flatMap(row=>row.parts);
+ for(let j=0;j<blocks.length;j++){let b=blocks[j];assert.ok(b.x>=0&&b.y>=0&&b.x+b.w<=Number(f.q.plateWidthMm)+1e-8&&b.y+b.h<=Number(f.q.plateHeightMm)+1e-8);assert.ok(f.ducts.every(d=>!qaOverlap(b,d)));assert.ok(blocks.slice(j+1).every(d=>!qaOverlap(b,d)));}
+ if(i<2)assert.ok(f.rows.some(r=>r.col==='control'&&r.parts.some(b=>b.role==='supply')));
+ assert.ok(f.rows.filter(r=>r.col==='terminal').every(row=>row.parts.every(b=>b.role==='terminal')));
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Croquis de distribució a escala/);
+ assert.equal(app.run('bomPartial()'),true);
+ app.run('exportCSV()');app.run('exportExcel()');assert.equal(app.downloads.length,2);const csv=await app.downloads[0].blob.text();assert.ok(rr.every(x=>csv.includes(x.ref)));
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p,legacy]));assert.deepEqual(app.writes,[]);
+ app.run('save()');const saved=JSON.parse(app.storage.get('aee_projects'));assert.deepEqual(saved[1],legacy);
+ const restored=createApp(saved);restored.run('openSaved(0)');await restored.run('calculate()');assert.equal(restored.run('JSON.stringify(bomRows())'),app.run('JSON.stringify(bomRows())'));
+});
+test('cabinet actual frontend explains missing door dimensions without falsely suggesting only a larger cabinet',async()=>{
+ const p={...qaProjects[1],cabinetConfig:{...qaProjects[1].cabinetConfig,manualDoorW:'',manualDoorH:''}},app=createApp([p]);app.run('openSaved(0)');await app.run('calculate()');
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Què impedeix la distribució/);
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Falten l’amplada i\/o l’alçada útils de la porta.*cMT2078X/);
+ assert.doesNotMatch(app.nodes.get('cabinetResults').innerHTML,/Croquis de distribució a escala/);
+});
