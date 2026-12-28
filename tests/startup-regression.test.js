@@ -40,9 +40,9 @@ test('new cabinet settings save and reopen the same project without affecting ot
 test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
  const app=createApp([legacy]);
  const [c,e]=await app.run('loadCabData()');
- assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3001);
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3037);
  await app.run('loadCatalog()');
- assert.match(app.nodes.get('catalogCount').textContent,/3029 amb cotes/);
+ assert.match(app.nodes.get('catalogCount').textContent,/3065 amb cotes/);
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
@@ -353,10 +353,10 @@ test('new diagram renders individual bodies, separate lanes, ducts, inspection a
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
 });
 
-test('project results are ten independent folded folders with accurate states and unchanged material exports',async()=>{
+test('project results are eleven independent folded folders with accurate states and unchanged material exports',async()=>{
  const app=createApp([legacy]);app.run('openSaved(0)');
  const pending=app.run('calculate()'),keys=JSON.parse(app.run('JSON.stringify(resultFolderKeys)'));
- assert.equal(keys.length,10);assert.equal(app.nodes.get('resultFolders').hidden,false);
+ assert.equal(keys.length,11);assert.equal(app.nodes.get('resultFolders').hidden,false);
  for(const key of keys){assert.equal(app.nodes.get('resultFolder-'+key).open,false);assert.equal(app.nodes.get('resultStatus-'+key).textContent,'Calculant…'.replace('…', key==='bom'?'…':''));}
  app.run("openResultFolder('motors')");assert.equal(app.nodes.get('resultFolder-motors').open,true);
  await pending;assert.equal(app.nodes.get('resultFolder-motors').open,true);
@@ -383,4 +383,23 @@ test('direct selector opens only its requested folder, full recalculate folds, i
  assert.equal(app.nodes.get('resultFolders').hidden,true);assert.equal(app.nodes.get('exportExcel').disabled,true);
  assert.match(app.nodes.get('summary').innerHTML,/Revisa les dades/);
  assert.deepEqual(app.writes,[]);
+});
+
+test('terminal selector on actual frontend adds independent groups, accessories, dimensions, and exports without mutating saved project',async()=>{
+ const p={...legacy,terminalConfig:{enabled:true,confirmed:true,rows:[{name:'Sensors',brand:'Weidmüller',ref:'1547610000',mode:'positions',qty:'21',spare:'1'},{name:'Motor',brand:'Phoenix Contact',ref:'3211757',mode:'bodies',qty:'4',spare:'0'}]},cabinetConfig:{enabled:true,mode:'manual',layout:'split',manualW:1200,manualH:1400,manualD:400}};
+ const app=createApp([p]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('terminalEnabled').value,'yes');assert.equal(app.nodes.get('trqty0').value,'21');assert.equal(app.nodes.get('trref1').value,'3211757');
+ await app.run("calculate('terminals')");
+ assert.equal(app.nodes.get('resultFolder-terminals').open,true);
+ assert.match(app.nodes.get('terminalResults').innerHTML,/16 borns|Borns físics/);
+ const m=JSON.parse(app.run('JSON.stringify(bomRows())')),qty=ref=>m.find(x=>x.ref===ref)?.qty;
+ assert.equal(qty('1547610000'),12);assert.equal(qty('1547690000'),1);assert.equal(qty('2661280000'),2);
+ assert.equal(qty('3211757'),4);assert.equal(qty('3030420'),1);assert.equal(qty('3022276'),2);
+ assert.ok(m.filter(x=>x.group==='Borns'||x.group==='Accessoris de borns').every(x=>x.dimension&&x.productUrl));
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Croquis de distribució a escala/);
+ assert.equal(app.run("cabInspectRecords.filter(r=>r.ref==='1547610000').length"),12);
+ app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/1547690000/);
+ assert.equal(app.storage.get('aee_projects'),JSON.stringify([p]));assert.deepEqual(app.writes,[]);
+ app.nodes.get('trbrand0').value='Phoenix Contact';app.run('terminalBrandChanged(0)');assert.equal(app.nodes.get('trref0').value,'');assert.equal(app.nodes.get('trqty0').value,'21');assert.equal(app.nodes.get('terminalConfirmed').checked,false);
+ app.nodes.get('trref0').value='3210499';app.run('save()');const persisted=JSON.parse(app.storage.get('aee_projects'));const restored=createApp(persisted);restored.run('openSaved(0)');assert.equal(restored.nodes.get('trref0').value,'3210499');assert.equal(restored.nodes.get('trqty0').value,'21');
 });

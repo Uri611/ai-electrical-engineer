@@ -316,7 +316,11 @@
     {
       "path": "cabinet-aux-services.json",
       "count": 20
+    },
+    {
+      "path": "terminals.json",
+      "count": 36
     }
   ],
-  "total": 3061
+  "total": 3097
 }

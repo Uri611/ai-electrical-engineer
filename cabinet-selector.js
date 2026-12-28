@@ -35,10 +35,10 @@ function dimensions(materials,entries,rows){
    if(!key){issues.push('Referència manual no present a la llista: '+ref);continue;}
    if(overrides.has(key)){issues.push('Referència duplicada: '+ref);continue;}
    overrides.set(key,raw);
-  }else if(raw.type==='extra'){const qty=num(raw.qty,1,1000);if(!Number.isInteger(qty)){issues.push('Quantitat incorrecta: '+ref);continue;}extras.push({ref,desc:'Material addicional',qty,raw});}
+  }else if(raw.type==='extra'){if(Object.entries(materials).some(([k,v])=>k.toUpperCase()===ref.toUpperCase()&&v.layoutTerminalKind)){issues.push('Born o accessori ja inclòs al selector: '+ref+'; no es duplica al croquis.');continue;}const qty=num(raw.qty,1,1000);if(!Number.isInteger(qty)){issues.push('Quantitat incorrecta: '+ref);continue;}extras.push({ref,desc:'Material addicional',qty,raw});}
   else issues.push('Tipus de fila manual desconegut: '+ref);
  }
- for(const [ref,m] of Object.entries(materials))items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref),layoutGroup:m.layoutGroup,layoutZone:m.layoutZone,layoutUsages:m.layoutUsages??[]});
+ for(const [ref,m] of Object.entries(materials))items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref),layoutGroup:m.layoutGroup,layoutZone:m.layoutZone,layoutTerminalKind:m.layoutTerminalKind,layoutUsages:m.layoutUsages??[]});
  items.push(...extras);
  for(const x of items){
   const found=x.desc==='Material addicional'?{}:(entries[x.ref]??{}),raw=x.raw??{}, manual=!!x.raw;
@@ -76,13 +76,27 @@ const leftRoles=['incomer','power','motorProtection','contactor','starter','driv
 const rightRoles=['supply','distribution','plc','safety','network','control','ventilation'];
 const isPower=b=>b.zone==='power'||b.zone==='drive';
 function blocks(items,c){
- const result=[],plcs=[];
+ const result=[],plcs=[],terminalGroups=new Map();
  for(const i of items){
   if(i.zone==='plc'){plcs.push(i);continue;}
+  if(i.zone==='terminal'&&i.mount==='din'&&['terminal','cover','clamp'].includes(i.layoutTerminalKind)&&i.layoutUsages?.length===i.qty&&i.layoutUsages.every(Boolean)){
+   for(const usage of i.layoutUsages){if(!terminalGroups.has(usage))terminalGroups.set(usage,[]);terminalGroups.get(usage).push({...i,usage});}
+   continue;
+  }
   for(let n=0;n<i.qty;n++){
    const body={ref:i.ref,desc:i.desc,usage:i.layoutUsages?.[n]??'',w:i.w,h:i.h,d:i.d,x:i.side,y:i.top};
    result.push({zone:i.zone,role:role(i),mount:i.mount,ref:i.ref,usage:body.usage,w:i.w+2*i.side,h:i.h+i.top+i.bottom,d:i.d+Math.max(i.front,c.front),members:[body]});
   }
+ }
+ // Each declared homogeneous terminal group includes two end brackets and one cover.
+ // Keep it together as an indivisible rail block, with zero pitch gap between bodies.
+ for(const [usage,group] of terminalGroups){
+  const ends=group.filter(i=>i.layoutTerminalKind==='clamp'),centres=group.filter(i=>i.layoutTerminalKind==='terminal'),covers=group.filter(i=>i.layoutTerminalKind==='cover');
+  const members=[],ordered=[...ends.slice(0,1),...centres,...covers,...ends.slice(1)];
+  const side=Math.max(...group.map(i=>i.side)),top=Math.max(...group.map(i=>i.top)),bottom=Math.max(...group.map(i=>i.bottom));
+  const h=Math.max(...group.map(i=>i.h));let x=side;
+  for(const i of ordered){members.push({ref:i.ref,desc:i.desc,usage,w:i.w,h:i.h,d:i.d,x,y:top+(h-i.h)/2});x+=i.w;}
+  result.push({zone:'terminal',role:'terminal',mount:'din',ref:usage,usage,w:x+side,h:h+top+bottom,d:Math.max(...group.map(i=>i.d+Math.max(i.front,c.front))),members});
  }
  if(plcs.length){ // Never split a CPU/local I/O group across rails.
   const side=Math.max(...plcs.map(i=>i.side)),top=Math.max(...plcs.map(i=>i.top)),members=[];let x=side;
@@ -184,7 +198,7 @@ function fit(q,parts,c){
   }
   if(central)addD(central.x,c.edge,central.w,Math.max(0,central.bottom-c.edge),'vertical');
   const reserved=cols.reduce((n,x)=>n+x.reserved,0),channelW=cols.reduce((n,x)=>n+x.w,0);
-  return {q,rows,doorRows,reserved,usable:channelW-reserved,channelW,usedHeight,requiredDepth,doorDepth,railMm,ductMm,freeHeight:Number.isFinite(freeHeight)?freeHeight:0,columns:cols.map(({rows,...rest})=>rest),terminals:terminals.map(({rows,...rest})=>({...rest,count:rows.reduce((n,r)=>n+r.parts.length,0)})),ducts,reserves,panels:borders,layout:compact?'rows':wantedSplit?'split':'single'};
+  return {q,rows,doorRows,reserved,usable:channelW-reserved,channelW,usedHeight,requiredDepth,doorDepth,railMm,ductMm,freeHeight:Number.isFinite(freeHeight)?freeHeight:0,columns:cols.map(({rows,...rest})=>rest),terminals:terminals.map(({rows,...rest})=>({...rest,count:rows.reduce((n,r)=>n+r.parts.reduce((k,b)=>k+(b.members?.length??1),0),0)})),ducts,reserves,panels:borders,layout:compact?'rows':wantedSplit?'split':'single'};
  }
  if(q.panels?.length===2){
   const [a,b]=q.panels,laneW=a.w-2*side,rightW=b.w-2*side;

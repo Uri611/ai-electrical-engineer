@@ -1,0 +1,37 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const T=require('../terminal-selector'),C=require('../cabinet-selector'),cat=require('../catalog/terminals.json'),dims=require('../catalog/cabinet-aux-dimensions.json').entries;
+const row=(brand,ref,qty,mode='bodies',spare=0,name='Sensors')=>({brand,ref,qty,mode,spare,name});
+test('terminal browser data agrees with catalogue and exact manufacturer dimensions and accessories',()=>{
+ assert.deepEqual(T.products,cat.products);assert.equal(T.types.length,22);
+ for(const p of T.products){assert.ok(/^https:\/\//.test(p.productUrl));const d=dims[p.ref];assert.deepEqual([d.w,d.h,d.d],[p.widthMm,p.heightMm,p.depthMm]);assert.equal(d.zone,'terminal');assert.equal(d.mount,'din');}
+ for(const make of ['Weidmüller','Phoenix Contact'])assert.deepEqual([...new Set(T.types.filter(x=>x.manufacturer===make).map(x=>x.levels))].sort(),[1,2,3]);
+ for(const p of T.types){for(const [key,kind] of [['endCover','cover'],['endClamp','clamp']]){const a=T.products.find(q=>q.ref===p[key]);assert.equal(a.manufacturer,p.manufacturer);assert.equal(a.terminalKind,kind);}}
+});
+test('counting positions rounds up by physical levels and counts covers/topalls per separate rail group',()=>{
+ const r=T.select({enabled:true,confirmed:true,rows:[row('Weidmüller','2902530000',11,'positions',1),row('Phoenix Contact','3210567',10,'bodies',2),row('Weidmüller','1521680000',3)]});
+ assert.equal(r.complete,true);assert.equal(r.total,20);assert.equal(r.positions,42);
+ assert.equal(r.groups[0].qty,5);assert.equal(r.groups[0].positions,15);assert.ok(Math.abs(r.groups[0].width-39.6)<1e-8);
+ assert.deepEqual(r.groups[0].parts.map(x=>[x.product.ref,x.qty]),[['2902530000',5],['2902630000',1],['2661280000',2]]);
+ assert.deepEqual(r.groups[1].parts.map(x=>[x.product.ref,x.qty]),[['3210567',12],['3211634',1],['3022276',2]]);
+ assert.equal(new Set(r.groups.map(x=>x.group)).size,3);
+});
+test('invalid brand/ref, invalid quantities and unconfirmed config cannot become complete',()=>{
+ assert.equal(T.select({enabled:false}).enabled,false);
+ assert.equal(T.select({enabled:true,confirmed:true,rows:[]}).complete,false);
+ for(const q of [0,1.2,-1,'',501])assert.equal(T.select({enabled:true,confirmed:true,rows:[row('Weidmüller','1521850000',q)]}).total,0);
+ assert.equal(T.select({enabled:true,confirmed:true,rows:[row('Phoenix Contact','1521850000',2)]}).total,0);
+ assert.equal(T.select({enabled:true,confirmed:true,rows:[row('Phoenix Contact','3211647',2)]}).total,0);
+ assert.equal(T.select({enabled:true,rows:[row('Phoenix Contact','3209510',2)]}).complete,false);
+});
+test('cabinet geometry keeps each terminal group together, without pitch gaps and with a bracket at each end',()=>{
+ const r=T.select({enabled:true,confirmed:true,rows:[row('Weidmüller','1547610000',10),row('Weidmüller','1521850000',12)]}),m={};
+ for(const g of r.groups)for(const {product:p,qty} of g.parts){const v=m[p.ref]??={desc:p.model,n:0,layoutTerminalKind:p.terminalKind,layoutUsages:[]};v.n+=qty;v.layoutUsages.push(...Array(qty).fill(g.group));}
+ const opt={...C.defaults,mode:'manual',manualW:500,manualH:700,manualD:300,confirmed:true};
+ const out=C.choose([],dims,m,opt,false);
+ assert.equal(out.parts.length,2);assert.ok(out.selected);assert.ok(out.complete);
+ for(const g of r.groups){const b=out.parts.find(x=>x.usage===g.group);assert.ok(b);assert.ok(Math.abs(b.w-g.width)<1e-8);assert.equal(b.members[0].ref,'2661280000');assert.equal(b.members.at(-1).ref,'2661280000');assert.equal(b.members.at(-2).ref,g.p.endCover);assert.equal(b.members.length,g.qty+3);}
+ assert.equal(C.choose([],dims,m,{...opt,manualW:100},false).selected,null);
+ const dupe=C.choose([],dims,m,{...opt,rows:[{type:'extra',ref:'1521850000',qty:5,zone:'terminal',mount:'din',w:5.1,h:55,d:37}]},false);
+ assert.ok(dupe.issues.some(x=>x.includes('no es duplica')));assert.equal(dupe.complete,false);
+});

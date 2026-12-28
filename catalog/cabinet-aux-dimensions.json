@@ -194,6 +194,330 @@
       "mount": "din",
       "source": "https://cdn-reichelt.de/documents/datenblatt/D700/A9DXC3616_DB_DE.pdf#page=2",
       "basis": "Cotes de la fitxa del fabricant (PDF distribuïdor)."
+    },
+    "1521850000": {
+      "w": 5.1,
+      "h": 55,
+      "d": 37,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-2-5/p/1521850000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1521880000": {
+      "w": 5.1,
+      "h": 55,
+      "d": 37,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-2-5-bl/p/1521880000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1521680000": {
+      "w": 5.1,
+      "h": 55,
+      "d": 37,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-2-5-pe/p/1521680000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "2051180000": {
+      "w": 6.1,
+      "h": 60,
+      "d": 40.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-4/p/2051180000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "2051360000": {
+      "w": 6.1,
+      "h": 60,
+      "d": 40.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-4-pe/p/2051360000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1547610000": {
+      "w": 5.1,
+      "h": 90,
+      "d": 51,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2t-2-5/p/1547610000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "2902530000": {
+      "w": 5.1,
+      "h": 119,
+      "d": 96.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/s3t-2-5/p/2902530000",
+      "basis": "Cos de 89 mm de profunditat + 7,5 mm de marge conservador per al carril; validar muntatge."
+    },
+    "1514400000": {
+      "w": 2.1,
+      "h": 52.75,
+      "d": 29.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aep-2c-2-5/p/1514400000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "2051680000": {
+      "w": 2.1,
+      "h": 58,
+      "d": 32.35,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aep-2c-4/p/2051680000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "1547690000": {
+      "w": 2.1,
+      "h": 88.25,
+      "d": 43.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aep-2t-2-5/p/1547690000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "2902630000": {
+      "w": 2.1,
+      "h": 118.5,
+      "d": 81.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/sep-3t-2-5/p/2902630000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "2661280000": {
+      "w": 6,
+      "h": 52.6,
+      "d": 37,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aeb-35-scl1-v0/p/2661280000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3209510": {
+      "w": 5.2,
+      "h": 48.6,
+      "d": 36.8,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-25-3209510",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3209523": {
+      "w": 5.2,
+      "h": 48.5,
+      "d": 36.8,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-25-bu-3209523",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3209536": {
+      "w": 5.2,
+      "h": 48.5,
+      "d": 36.8,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-pt-25-pe-3209536",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3211757": {
+      "w": 6.2,
+      "h": 56,
+      "d": 36.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-4-3211757",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3211766": {
+      "w": 6.2,
+      "h": 56,
+      "d": 36.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-pt-4-pe-3211766",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3210567": {
+      "w": 5.2,
+      "h": 68.2,
+      "d": 47.4,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/multi-level-terminal-block-pttb-25-3210567",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3210499": {
+      "w": 5.2,
+      "h": 102.2,
+      "d": 58,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/multi-level-terminal-block-pt-25-3l-3210499",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3030417": {
+      "w": 2.2,
+      "h": 48.6,
+      "d": 29.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-st-25-3030417",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3030420": {
+      "w": 2.2,
+      "h": 55.9,
+      "d": 29,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-st-4-3030420",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3211634": {
+      "w": 2.2,
+      "h": 68,
+      "d": 39.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pttb-25-3211634",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3211647": {
+      "w": 2.2,
+      "h": 102.2,
+      "d": 50.2,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pt-25-3l-3211647",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3022276": {
+      "w": 5.2,
+      "h": 48.6,
+      "d": 37.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-bracket-clipfix-35-5-3022276",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1992110000": {
+      "w": 8.1,
+      "h": 66.5,
+      "d": 46,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-6/p/1992110000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1991810000": {
+      "w": 8.1,
+      "h": 66.5,
+      "d": 46,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-6-pe/p/1991810000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "2490360000": {
+      "w": 10,
+      "h": 80.5,
+      "d": 52.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-10/p/2490360000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "2490440000": {
+      "w": 10,
+      "h": 80.5,
+      "d": 52.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/a2c-10-pe/p/2490440000",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "1991970000": {
+      "w": 2.1,
+      "h": 64.93,
+      "d": 38.1,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aep-2c-6/p/1991970000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "2490380000": {
+      "w": 2.1,
+      "h": 78.83,
+      "d": 44.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/aep-2c-1016/p/2490380000",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3211813": {
+      "w": 8.2,
+      "h": 57.7,
+      "d": 43.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-6-3211813",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3211822": {
+      "w": 8.2,
+      "h": 57.7,
+      "d": 43.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-pt-6-pe-3211822",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3212120": {
+      "w": 10.2,
+      "h": 67.7,
+      "d": 50.5,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/feed-through-terminal-block-pt-10-3212120",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3212131": {
+      "w": 10.2,
+      "h": 67.9,
+      "d": 50.3,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/ground-terminal-block-pt-10-pe-3212131",
+      "basis": "Profunditat al carril DIN de 35 mm / 7,5 mm; comprovar cablejat."
+    },
+    "3212044": {
+      "w": 2.2,
+      "h": 57.7,
+      "d": 36,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pt-6-3212044",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
+    },
+    "3212057": {
+      "w": 2.2,
+      "h": 67.7,
+      "d": 42.6,
+      "zone": "terminal",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-us/products/end-cover-d-pt-10-3212057",
+      "basis": "Cotes de cos; tapa muntada al final del grup."
     }
   }
 }
