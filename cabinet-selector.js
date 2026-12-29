@@ -207,9 +207,9 @@ function fit(q,parts,c,diagnostic=null){
   bestHeight=Math.min(bestHeight,requiredH);
   const rows=[],ducts=[],reserves=[],borders=[];
   let freeHeight=Infinity,usedHeight=0,railMm=0,ductMm=0;
-  const addD=(x,y,w,h,kind)=>{const d=rect(x,y,w,h,kind);if(d){ducts.push(d);ductMm+=kind==='vertical'?h:w}}
+  const addD=(x,y,w,h,kind,col,position,rowIndex=null)=>{const d=rect(x,y,w,h,kind);if(d){ducts.push({...d,col,position,rowIndex});ductMm+=kind==='vertical'?h:w}}
   const addR=(x,y,w,h,kind)=>{const d=rect(x,y,w,h,kind);if(d)reserves.push(d)};
-  for(const panel of panels){borders.push({x:panel.x,y:0,w:panel.w,h:ph});addD(panel.x+c.edge,c.edge,c.sideDuct,interiorH,'vertical');addD(panel.x+panel.w-c.edge-c.sideDuct,c.edge,c.sideDuct,interiorH,'vertical')}
+  for(const panel of panels){borders.push({x:panel.x,y:0,w:panel.w,h:ph});addD(panel.x+c.edge,c.edge,c.sideDuct,interiorH,'vertical','lateral','esquerra');addD(panel.x+panel.w-c.edge-c.sideDuct,c.edge,c.sideDuct,interiorH,'vertical','lateral','dreta')}
   for(const col of cols){
    const t=terminals.find(t=>t.for===col.key)??terminals.find(t=>t.for==='all');
    const terminalBand=t?.band??0,available=interiorH-terminalBand;
@@ -219,8 +219,8 @@ function fit(q,parts,c,diagnostic=null){
    col.topFree=available-col.band;col.usedHeight=col.band;col.terminalBand=terminalBand;
    if(col.rows.length){
     const placed=placeRows(col.rows,col.key,col.x,c.edge,col.w,c.gap,c.rowDuct);rows.push(...placed);
-    addD(col.x,c.edge,col.w,c.rowDuct,'horizontal');
-    for(const r of placed){addD(col.x,r.y+r.height,col.w,c.rowDuct,'horizontal');if(r.mount==='din')railMm+=col.w;}
+    addD(col.x,c.edge,col.w,c.rowDuct,'horizontal',col.key,'superior',1);
+    for(const r of placed){addD(col.x,r.y+r.height,col.w,c.rowDuct,'horizontal',col.key,'inferior',r.index);if(r.mount==='din')railMm+=col.w;}
    }
    addR(col.x+col.usable,c.edge,col.reserved,available,'lateral');
   }
@@ -230,13 +230,13 @@ function fit(q,parts,c,diagnostic=null){
    const start=ph-c.edge-t.actual;
    if(t.rows.length){
     const placed=placeRows(t.rows,t.key,t.x,start,t.w,c.gap,c.rowDuct);rows.push(...placed);
-    addD(t.x,start,t.w,c.rowDuct,'horizontal');
-    for(const r of placed){addD(t.x,r.y+r.height,t.w,c.rowDuct,'horizontal');if(r.mount==='din')railMm+=t.w}
+    addD(t.x,start,t.w,c.rowDuct,'horizontal',t.key,'superior',1);
+    for(const r of placed){addD(t.x,r.y+r.height,t.w,c.rowDuct,'horizontal',t.key,'inferior',r.index);if(r.mount==='din')railMm+=t.w}
    }
    if(t.band>t.actual)addR(t.x,t.y,t.w,t.band-t.actual,'terminal');
    if(t.actual)addR(t.x+t.usable,start,t.reserved,t.actual,'lateral');
   }
-  if(central)addD(central.x,c.edge,central.w,Math.max(0,central.bottom-c.edge),'vertical');
+  if(central)addD(central.x,c.edge,central.w,Math.max(0,central.bottom-c.edge),'vertical','central','central');
   const reserved=cols.reduce((n,x)=>n+x.reserved,0),channelW=cols.reduce((n,x)=>n+x.w,0);
   return {q,rows,doorRows,reserved,usable:channelW-reserved,channelW,usedHeight,requiredDepth,doorDepth,railMm,ductMm,freeHeight:Number.isFinite(freeHeight)?freeHeight:0,columns:cols.map(({rows,...rest})=>rest),terminals:terminals.map(({rows,...rest})=>({...rest,count:rows.reduce((n,r)=>n+r.parts.reduce((k,b)=>k+(b.members?.length??1),0),0)})),ducts,reserves,panels:borders,layout:compact?'rows':wantedSplit?'split':'single',compactPower:c.compactPower===true};
  }
@@ -286,6 +286,42 @@ function fit(q,parts,c,diagnostic=null){
  }
  return fits.sort((a,b)=>a.usedHeight-b.usedHeight||Math.abs(a.columns[0].w-available/2)-Math.abs(b.columns[0].w-available/2)||Math.abs(a.columns[0].usedHeight-a.columns[1].usedHeight)-Math.abs(b.columns[0].usedHeight-b.columns[1].usedHeight))[0]??fail(heightMessage());
 }
+// Produce one record per actual drawn DIN rail or duct rectangle. Coordinates are
+// local to its mounting plate; the rail Y is its axis (not a drill position).
+function cutList(f,partial=true){
+ if(!f||!Array.isArray(f.panels)||!f.panels.length||!Array.isArray(f.rows)||!Array.isArray(f.ducts))return null;
+ const eps=1e-7,finite=(...v)=>v.every(Number.isFinite),positive=(...v)=>finite(...v)&&v.every(n=>n>0);
+ const zoneLabels={...columnLabels,lateral:'Laterals',central:'Separació potència / maniobra','power-terminal':'Borns · esquerra','control-terminal':'Borns · dreta'};
+ const pieces=[];
+ function panelFor(x,y,w,h){
+  if(!finite(x,y,w,h)||w<=0||h<0)return null;
+  const i=f.panels.findIndex(p=>positive(p.w,p.h)&&x>=p.x-eps&&x+w<=p.x+p.w+eps&&y>=p.y-eps&&y+h<=p.y+p.h+eps);
+  return i<0?null:{plate:i+1,localX:x-f.panels[i].x,localY:y-f.panels[i].y};
+ }
+ function rowNo(col,index){const n=f.rows.findIndex(r=>r.col===col&&r.index===index);return n<0?null:n+1;}
+ for(const [i,r] of f.rows.entries()){
+  if(r.mount!=='din')continue;
+  const axis=r.y+r.height/2,panel=panelFor(r.x,axis,r.width,0);if(!panel||!positive(r.width,r.height))return null;
+  pieces.push({id:'R'+String(pieces.length+1).padStart(2,'0'),type:'rail',sourceIndex:i,plate:panel.plate,zone:zoneLabels[r.col]??r.col,position:'Fila '+(i+1),orientation:'Horitzontal',widthMm:null,lengthMm:r.width,x:panel.localX,y:panel.localY,globalX:r.x,globalY:axis,coordinate:'Eix del carril'});
+ }
+ for(const [i,d] of f.ducts.entries()){
+  if(!['vertical','horizontal'].includes(d.kind)||!positive(d.w,d.h))return null;
+  const panel=panelFor(d.x,d.y,d.w,d.h);if(!panel)return null;
+  const vertical=d.kind==='vertical',n=rowNo(d.col,d.rowIndex);
+  if(!vertical&&!n)return null;
+  const position=vertical?(d.col==='central'?'Canaleta central':'Lateral '+d.position):(d.position==='superior'?'Sobre la fila ':'Sota la fila ')+n;
+  pieces.push({id:'C'+String(i+1).padStart(2,'0'),type:'duct',sourceIndex:i,plate:panel.plate,zone:zoneLabels[d.col]??d.col,position,orientation:vertical?'Vertical':'Horitzontal',widthMm:vertical?d.w:d.h,lengthMm:vertical?d.h:d.w,x:panel.localX,y:panel.localY,globalX:d.x,globalY:d.y,coordinate:'Cantonada superior esquerra'});
+ }
+ const rail=pieces.filter(p=>p.type==='rail'),duct=pieces.filter(p=>p.type==='duct'),total=a=>a.reduce((n,p)=>n+p.lengthMm,0),railMm=total(rail),ductMm=total(duct);
+ // Fail closed rather than show a cut schedule that disagrees with the sketch.
+ if(!finite(f.railMm,f.ductMm)||Math.abs(railMm-f.railMm)>eps||Math.abs(ductMm-f.ductMm)>eps)return null;
+ const groups=new Map();
+ for(const p of pieces){
+  const k=[p.type,p.widthMm,p.lengthMm].join('|'),g=groups.get(k)??{type:p.type,widthMm:p.widthMm,lengthMm:p.lengthMm,qty:0,ids:[]};g.qty++;g.ids.push(p.id);groups.set(k,g);
+ }
+ const grouped=[...groups.values()].sort((a,b)=>a.type===b.type?(a.widthMm??0)-(b.widthMm??0)||b.lengthMm-a.lengthMm:a.type==='rail'?-1:1);
+ return {pieces,grouped,railMm,ductMm,railCount:rail.length,ductCount:duct.length,partial:partial===true,panels:f.panels.length,plateSizes:f.panels.map((p,i)=>({plate:i+1,widthMm:p.w,heightMm:p.h})),plateWidthMm:Number(f.q.plateWidthMm),plateHeightMm:Number(f.q.plateHeightMm),cabinet:f.q.model,reference:f.q.ref??''};
+}
 function thermal(items,config){
  if(!config.thermal)return {enabled:false};
  const missing=items.filter(x=>x.lossW===null||!Number.isInteger(x.qty)||x.qty<=0).map(x=>x.ref);
@@ -330,5 +366,5 @@ function choose(catalog,entries,materials,raw,upstreamPartial=false){
  const complete=!!fits[0]&&!d.missing.length&&!d.issues.length&&config.confirmed===true&&!upstreamPartial&&parts.length>0;
  return {...d,thermal:t,config:c,parts,selected:fits[0]??null,alternatives:fits.slice(1,4),diagnostics,complete,upstreamPartial,addToBOM:complete&&!!fits[0]?.q.ref};
 }
-return {choose,fit,thermal,dimensions,combineAuxiliaries,defaults,labels,columnLabels,roleLabels};
+return {choose,fit,cutList,thermal,dimensions,combineAuxiliaries,defaults,labels,columnLabels,roleLabels};
 });

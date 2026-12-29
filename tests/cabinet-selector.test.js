@@ -159,3 +159,48 @@ test('manual failure reasons distinguish missing door, width and height, depth a
  assert.match(C.choose([],sm,sampleMaterials,{...gm,manualH:250}).diagnostics.join(' '),/Alçada insuficient/);
  assert.match(C.choose([],sm,sampleMaterials,{...gm,manualW:350}).diagnostics.join(' '),/Amplada insuficient|regleta/i);
 });
+
+function checkCuts(f,p){
+ assert.ok(p);assert.equal(p.railCount,f.rows.filter(r=>r.mount==='din').length);assert.equal(p.ductCount,f.ducts.length);
+ assert.equal(p.pieces.length,p.railCount+p.ductCount);assert.equal(new Set(p.pieces.map(x=>x.id)).size,p.pieces.length);
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,a+' != '+b);
+ close(p.railMm,f.railMm);close(p.ductMm,f.ductMm);close(p.pieces.filter(x=>x.type==='rail').reduce((n,x)=>n+x.lengthMm,0),f.railMm);close(p.pieces.filter(x=>x.type==='duct').reduce((n,x)=>n+x.lengthMm,0),f.ductMm);
+ assert.equal(p.grouped.reduce((n,g)=>n+g.qty,0),p.pieces.length);
+ assert.deepEqual(p.grouped.flatMap(g=>g.ids).sort(),p.pieces.map(x=>x.id).sort());
+ for(const x of p.pieces){
+  const panel=f.panels[x.plate-1];assert.ok(panel);assert.ok(x.x>=-1e-7&&x.y>=-1e-7&&x.lengthMm>0);
+  close(x.globalX,x.x+panel.x);close(x.globalY,x.y+panel.y);
+  if(x.type==='rail'){const r=f.rows[x.sourceIndex];assert.equal(r.mount,'din');assert.equal(x.widthMm,null);close(x.lengthMm,r.width);close(x.globalY,r.y+r.height/2);assert.ok(x.x+x.lengthMm<=panel.w+1e-7);}
+  else{const d=f.ducts[x.sourceIndex],v=d.kind==='vertical';close(x.lengthMm,v?d.h:d.w);close(x.widthMm,v?d.w:d.h);assert.ok(x.x+d.w<=panel.w+1e-7&&x.y+d.h<=panel.h+1e-7);assert.equal(x.orientation,v?'Vertical':'Horitzontal');}
+ }
+}
+test('cut list matches every actual DIN row and duct in split mode, respects differing duct widths and positions',()=>{
+ const r=C.choose([],sm,sampleMaterials,{...gm,sideDuct:40,centralDuct:80,rowDuct:50,split:'60'}),f=r.selected;assert.ok(f);
+ const p=C.cutList(f,!r.complete);checkCuts(f,p);
+ assert.ok(p.pieces.some(x=>x.zone==='Separació potència / maniobra'&&x.widthMm===80&&x.orientation==='Vertical'));
+ assert.equal(p.pieces.filter(x=>x.zone==='Laterals').length,2);
+ assert.ok(p.pieces.some(x=>x.position==='Sobre la fila 1'&&x.widthMm===50));
+ assert.ok(p.pieces.some(x=>x.type==='rail'&&x.zone==='Borns · inferior'));
+ assert.equal(p.partial,false);
+});
+test('two-plate cuts use local origins, never cross boundaries or invent a central duct',()=>{
+ const f=C.choose([],sm,sampleMaterials,{...gm,mode:'two-plates',manualLeftW:650,manualRightW:700,manualH:1300}).selected;assert.ok(f);
+ const p=C.cutList(f,true);checkCuts(f,p);assert.equal(p.panels,2);assert.ok(p.pieces.some(x=>x.plate===2&&x.globalX>x.x));
+ assert.equal(p.pieces.filter(x=>x.zone==='Laterals').length,4);assert.ok(!p.pieces.some(x=>x.zone==='Separació potència / maniobra'));
+ assert.equal(p.partial,true);
+});
+test('zero-width ducts do not generate cuts; only real rails and no fabricated terminals in reserved area',()=>{
+ const f=C.choose([],sm,{C:sampleMaterials.C},{...gm,manualW:500,manualH:700,sideDuct:0,rowDuct:0,terminalReserve:100}).selected;assert.ok(f);
+ const p=C.cutList(f);checkCuts(f,p);assert.equal(p.ductCount,0);assert.equal(p.railCount,1);assert.ok(!p.pieces.some(x=>x.zone.includes('Borns')));
+});
+test('door devices never contribute DIN rails or duct to main cut plan; missing material is partial',()=>{
+ const r=C.choose(cat,entries,{...m(ref),...m('cMT2078X'),...m('unknown')},{...gm,manualW:1100,manualH:1400,manualD:400,manualDoorW:600,manualDoorH:1000});
+ const f=r.selected;assert.ok(f&&f.doorRows.length);const p=C.cutList(f,!r.complete);checkCuts(f,p);assert.equal(p.partial,true);assert.ok(!p.pieces.some(x=>x.zone==='Porta'));
+});
+test('cut extraction fails closed for absent or inconsistent layout geometry',()=>{
+ assert.equal(C.cutList(null),null);
+ const f=C.choose([],sm,sampleMaterials,gm).selected;
+ assert.equal(C.cutList({...f,railMm:f.railMm+1}),null);
+ const bad={...f,ducts:f.ducts.map((d,i)=>i===0?{...d,x:-100}:d)};
+ assert.equal(C.cutList(bad),null);
+});

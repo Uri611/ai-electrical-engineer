@@ -485,3 +485,24 @@ test('manual invalid remote assignment leaves no PLC or stale remote quantities'
  const p={...qaProjects[0],plcConfig:{...qaProjects[0].plcConfig,remoteMode:'manual',remoteStations:[{DI:999,DO:1,AI:0,AO:0}]}},app=createApp([p]);app.run('openSaved(0)');await app.run('calculate()');
  assert.match(app.nodes.get('plc').innerHTML,/no poden superar|quantitats/);assert.equal(app.run('selectedRemotePLC'),null);assert.equal(app.run('selectedHmiCPU'),null);assert.equal(app.run('bomPartial()'),true);
 });
+
+for(const [i,p] of qaProjects.entries())test('cut plan QA '+(i+1)+' matches sketch and exports separately, with no BOM or storage changes',async()=>{
+ const app=createApp([p,legacy]);app.run('openSaved(0)');await app.run('calculate()');
+ const plan=JSON.parse(app.run('JSON.stringify(cabCutPlan)'));assert.ok(plan?.pieces.length);assert.equal(plan.partial,true);if(process.env.AEE_QA_REPORT)console.log('Tall QA '+(i+1),{railCount:plan.railCount,railMm:plan.railMm,ductCount:plan.ductCount,ductMm:plan.ductMm});
+ assert.equal(plan.railCount,plan.pieces.filter(x=>x.type==='rail').length);assert.equal(plan.ductCount,plan.pieces.filter(x=>x.type==='duct').length);
+ const f=JSON.parse(await app.run(`(async()=>{const p=read(),[catalog,dims]=await loadCabData(),a=AEECabinet.combineAuxiliaries(materials,dims,p.cabinetConfig.rows);return JSON.stringify(AEECabinet.choose(catalog,a.entries,a.materials,p.cabinetConfig,true).selected)})()`));
+ assert.equal(plan.railMm,f.railMm);assert.equal(plan.ductMm,f.ductMm);
+ const html=app.nodes.get('cabinetResults').innerHTML;assert.match(html,/Llista de tall orientativa/);assert.match(html,/Mostrar IDs de tall/);assert.ok(plan.pieces.every(x=>html.includes(x.id)));assert.equal(app.nodes.get('exportCuts').disabled,false);
+ app.run('cabToggleCutLabels()');assert.equal(app.nodes.get('cabCutToggle').textContent,'Ocultar IDs de tall');app.run('cabToggleCutLabels()');assert.equal(app.nodes.get('cabCutToggle').textContent,'Mostrar IDs de tall');
+ const before=app.run('JSON.stringify(bomRows())');app.run('exportCutCSV()');assert.equal(app.downloads.length,1);const csv=await app.downloads[0].blob.text();assert.match(app.downloads[0].filename,/^talls-.*-orientatius-parcial\.csv$/);assert.match(csv,/Longitud peça \(mm\)/);assert.equal(csv.split('\r\n').length,plan.pieces.length+1);assert.ok(plan.pieces.every(x=>csv.includes('"'+x.id+'"')));assert.ok(csv.includes('PARCIAL'));
+ app.run('exportExcel()');const bytes=Buffer.from(await app.downloads[1].blob.arrayBuffer());assert.ok(bytes.includes(Buffer.from('Tall carrils i canaletes')));assert.ok(bytes.includes(Buffer.from('Resum de tall')));assert.ok(bytes.includes(Buffer.from('TOTAL CARRILS')));assert.ok(bytes.includes(Buffer.from('Longitud peça (mm)')));if(process.env.AEE_CUT_XLSX&&i===0)fs.writeFileSync(process.env.AEE_CUT_XLSX,bytes);
+ assert.equal(app.run('JSON.stringify(bomRows())'),before);assert.equal(app.storage.get('aee_projects'),JSON.stringify([p,legacy]));assert.deepEqual(app.writes,[]);
+ // A new/failed calculation must never export the previous project's cut list.
+ app.run('openSaved(1)');await app.run('calculate()');assert.equal(app.run('cabCutPlan'),null);app.run('exportCutCSV()');assert.equal(app.downloads.length,2);
+});
+test('cut plan uses separate plate labels, refuses impossible layout and escapes spreadsheet formulas',async()=>{
+ const p={...qaProjects[0],name:'=1+1',cabinetConfig:{...qaProjects[0].cabinetConfig,mode:'two-plates',manualLeftW:650,manualRightW:700,manualH:1400,manualD:400}},app=createApp([p]);
+ app.run('openSaved(0)');await app.run('calculate()');const plan=JSON.parse(app.run('JSON.stringify(cabCutPlan)'));assert.equal(plan.panels,2);assert.deepEqual(plan.plateSizes.map(p=>p.widthMm),[650,700]);
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/Placa 2 · dreta/);app.run('exportCutCSV()');assert.match(await app.downloads[0].blob.text(),/"'=1\+1"/);
+ app.nodes.get('cabManualD').value='10';await app.run('calculate()');assert.equal(app.run('cabCutPlan'),null);app.run('exportCutCSV()');assert.equal(app.downloads.length,1);
+});
