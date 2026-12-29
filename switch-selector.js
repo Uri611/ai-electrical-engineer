@@ -36,6 +36,11 @@ function count(cfg,ctx={}){
   const s=ctx.plcConfig??{};
   if(!int(s.pnExtra??0,0,1000)||!int(s.ethernetExtra??0,0,1000))issues.push('Dispositius addicionals del PLC no vàlids.');
   else{pn+=Number(s.pnExtra??0);eip+=Number(s.ethernetExtra??0);add('Equips físics PROFINET addicionals del PLC',Number(s.pnExtra??0));add('Equips físics EtherNet/IP addicionals del PLC',Number(s.ethernetExtra??0));}
+  if(ctx.remoteNetwork){
+   const r=ctx.remoteNetwork;
+   if(![r.pn,r.eip,r.ethercat].every(n=>int(n,0,4)))issues.push('Recompte d’estacions remotes no vàlid.');
+   else{pn+=r.pn;eip+=r.eip;add('Estacions remotes PROFINET',r.pn);add('Estacions remotes EtherNet/IP',r.eip);}
+  }
   if(ctx.hmi?.enabled){
    if(ctx.hmi.ref&&int(ctx.hmi.qty,1,20)){add('HMI '+ctx.hmi.ref,Number(ctx.hmi.qty));if(ctx.hmi.driver==='omron-eip')eip+=Number(ctx.hmi.qty);}
    else{add('HMI · selecció/protocol pendent',null);issues.push('Acaba la selecció HMI compatible abans de dimensionar la xarxa del projecte.');}
@@ -45,6 +50,11 @@ function count(cfg,ctx={}){
  }else if(cfg.mode==='manual'){
   if(!int(cfg.endpoints,1,1000))issues.push('Indica el nombre total de dispositius físics RJ45, incloent PLC/HMI/variadors.');
   else add('Dispositius Ethernet físics declarats (total)',Number(cfg.endpoints));
+  if(ctx.remoteNetwork){
+   const r=ctx.remoteNetwork;
+   if(![r.pn,r.eip,r.ethercat].every(n=>int(n,0,4)))issues.push('Recompte d’estacions remotes no vàlid.');
+   else{pn=r.pn;eip=r.eip;if(Number(cfg.endpoints)<1+pn+eip)issues.push('El total manual ha d’incloure almenys el PLC i les estacions remotes Ethernet.');}
+  }
  }else issues.push('Mode de recompte desconegut.');
  if(!int(cfg.uplinks,0,1000))issues.push('Declara les connexions RJ45 d’enllaç, encara que siguin zero.');
  else add('Uplinks / connexions a altres xarxes',Number(cfg.uplinks));

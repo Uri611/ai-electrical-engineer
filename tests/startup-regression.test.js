@@ -459,3 +459,29 @@ test('cabinet actual frontend explains missing door dimensions without falsely s
  assert.match(app.nodes.get('cabinetResults').innerHTML,/Falten l’amplada i\/o l’alçada útils de la porta.*cMT2078X/);
  assert.doesNotMatch(app.nodes.get('cabinetResults').innerHTML,/Croquis de distribució a escala/);
 });
+
+test('remote automatic mode solves QA3, keeps same machine signals, includes station in network and BOM, not main cabinet',async()=>{
+ const p={...qaProjects[2],plcConfig:{...qaProjects[2].plcConfig,remoteMode:'auto'}},app=createApp([p,legacy]);app.run('openSaved(0)');await app.run('calculate()');
+ const r=JSON.parse(app.run('JSON.stringify(selectedRemotePLC)'));assert.ok(r.localResult.selected);
+ assert.equal(r.stations.length,1);assert.equal(r.network.eip,1);assert.deepEqual(r.localBase.map((n,i)=>n+r.remoteBase[i]),[68,52,8,4]);
+ const rows=JSON.parse(app.run('JSON.stringify(bomRows())')),head=rows.find(x=>x.ref==='TM3BCEIP');assert.equal(head.qty,1);assert.match(head.usage,/Estació remota 1/);
+ assert.match(app.nodes.get('plc').innerHTML,/Estació 1 · Modicon TM3/);assert.match(app.nodes.get('switchResults').innerHTML,/Estacions remotes EtherNet\/IP<\/td><td>1/);
+ assert.match(app.nodes.get('power').innerHTML,/fonts de les estacions remotes/);
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/No s’inclouen 1 estacions remotes/);assert.doesNotMatch(app.nodes.get('cabinetResults').innerHTML,/TM3BCEIP/);
+ assert.equal(app.run('bomPartial()'),true);app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/TM3BCEIP.*Estació remota 1/);
+ assert.deepEqual(app.writes,[]);assert.equal(app.storage.get('aee_projects'),JSON.stringify([p,legacy]));
+});
+test('remote manual two stations survive saving and reopening; local-only legacy stays unchanged',async()=>{
+ const p={...qaProjects[1],plcConfig:{...qaProjects[1].plcConfig,remoteMode:'manual',remoteStations:[{DI:12,DO:8,AI:2,AO:1},{DI:12,DO:8,AI:2,AO:1}]}},app=createApp([p,legacy]);app.run('openSaved(0)');
+ assert.equal(app.nodes.get('plcRemoteMode').value,'manual');assert.equal(app.nodes.get('plcRemoteCount').value,'2');assert.equal(Number(app.nodes.get('plcRemote2DI').value),12);await app.run('calculate()');
+ const r=JSON.parse(app.run('JSON.stringify(selectedRemotePLC)'));assert.deepEqual(r.localBase,[2,2,0,0]);assert.equal(r.stations.length,2);
+ const m=JSON.parse(app.run('JSON.stringify(materials)'));assert.equal(m['6ES7155-6AU30-0CN0'].n,2);assert.equal(m['6ES7155-6AU30-0CN0'].remoteQty,2);
+ assert.match(app.nodes.get('switchResults').innerHTML,/Estacions remotes PROFINET<\/td><td>2/);
+ app.run('save()');const saved=JSON.parse(app.storage.get('aee_projects'));assert.deepEqual(saved[1],legacy);
+ const restored=createApp(saved);restored.run('openSaved(0)');await restored.run('calculate()');assert.deepEqual(JSON.parse(restored.run('JSON.stringify(selectedRemotePLC)')).remoteBase,r.remoteBase);
+ restored.run('openSaved(1)');await restored.run('calculate()');assert.equal(restored.nodes.get('plcRemoteMode').value,'local');assert.equal(restored.run('selectedRemotePLC'),null);
+});
+test('manual invalid remote assignment leaves no PLC or stale remote quantities',async()=>{
+ const p={...qaProjects[0],plcConfig:{...qaProjects[0].plcConfig,remoteMode:'manual',remoteStations:[{DI:999,DO:1,AI:0,AO:0}]}},app=createApp([p]);app.run('openSaved(0)');await app.run('calculate()');
+ assert.match(app.nodes.get('plc').innerHTML,/no poden superar|quantitats/);assert.equal(app.run('selectedRemotePLC'),null);assert.equal(app.run('selectedHmiCPU'),null);assert.equal(app.run('bomPartial()'),true);
+});
