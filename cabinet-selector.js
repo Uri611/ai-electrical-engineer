@@ -33,12 +33,13 @@ function dimensions(materials,entries,rows){
   if(raw.type==='override'){
    const key=Object.keys(materials).find(k=>k.toUpperCase()===ref.toUpperCase());
    if(!key){issues.push('Referència manual no present a la llista: '+ref);continue;}
+   if(materials[key].hostMounted){issues.push('Accessori muntat sobre born: no té dimensions independents: '+ref);continue;}
    if(overrides.has(key)){issues.push('Referència duplicada: '+ref);continue;}
    overrides.set(key,raw);
-  }else if(raw.type==='extra'){if(Object.entries(materials).some(([k,v])=>k.toUpperCase()===ref.toUpperCase()&&v.layoutTerminalKind)){issues.push('Born o accessori ja inclòs al selector: '+ref+'; no es duplica al croquis.');continue;}const qty=num(raw.qty,1,1000);if(!Number.isInteger(qty)){issues.push('Quantitat incorrecta: '+ref);continue;}extras.push({ref,desc:'Material addicional',qty,raw});}
+  }else if(raw.type==='extra'){if(Object.entries(materials).some(([k,v])=>k.toUpperCase()===ref.toUpperCase()&&(v.layoutTerminalKind||v.layoutGroup==='Relés d’interfície'))){issues.push('Material ja inclòs al selector: '+ref+'; no es duplica al croquis.');continue;}const qty=num(raw.qty,1,1000);if(!Number.isInteger(qty)){issues.push('Quantitat incorrecta: '+ref);continue;}extras.push({ref,desc:'Material addicional',qty,raw});}
   else issues.push('Tipus de fila manual desconegut: '+ref);
  }
- for(const [ref,m] of Object.entries(materials))items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref),layoutGroup:m.layoutGroup,layoutZone:m.layoutZone,layoutTerminalKind:m.layoutTerminalKind,layoutUsages:m.layoutUsages??[]});
+ for(const [ref,m] of Object.entries(materials))if(!m.hostMounted)items.push({ref,desc:m.desc,qty:m.n,raw:overrides.get(ref),layoutGroup:m.layoutGroup,layoutZone:m.layoutZone,layoutTerminalKind:m.layoutTerminalKind,layoutUsages:m.layoutUsages??[]});
  items.push(...extras);
  for(const x of items){
   const found=x.desc==='Material addicional'?{}:(entries[x.ref]??{}),raw=x.raw??{}, manual=!!x.raw;

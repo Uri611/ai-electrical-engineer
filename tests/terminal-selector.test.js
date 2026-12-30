@@ -47,3 +47,37 @@ test('large terminals use manufacturer-specific closed housings, correct end sup
  assert.equal(out.parts.length,5);assert.ok(out.selected);
  for(const g of r.groups){const b=out.parts.find(x=>x.usage===g.group);assert.ok(b);assert.equal(b.members.length,g.qty+(g.p.endCoverRequired?3:2));assert.equal(b.members[0].ref,g.p.endClamp);assert.equal(b.members.at(-1).ref,g.p.endClamp);}
 });
+
+test('panel accessories have exact catalog refs and hosted footprint, relays precise dimensions',()=>{
+ const a=require('../catalog/panel-accessories.json').products;
+ assert.deepEqual(T.accessoryProducts,a.filter(x=>x.hostMounted));
+ assert.deepEqual(T.relayProducts.slice(0,8),a.filter(x=>x.category==='rele'));
+ assert.equal(T.relayProducts.length,10);
+ for(const p of T.relayProducts){const d=dims[p.ref];assert.ok(p.coilNominalmA>0);assert.equal(p.coilVoltageVDC,24);if(a.find(x=>x.ref===p.ref))assert.deepEqual([d.w,d.h,d.d],[p.widthMm,p.heightMm,p.depthMm]);}
+ for(const p of T.accessoryProducts){assert.equal(p.hostMounted,true);assert.ok(!dims[p.ref]);assert.ok(p.compatibleRefs.every(ref=>T.types.some(t=>t.ref===ref&&t.manufacturer===p.manufacturer)));}
+});
+test('compatible bridges and marker quantities are exact, without adding terminal rail width',()=>{
+ const w={...row('Weidmüller','1521850000',14),bridge10:1,bridge2:2,markers:14},p={...row('Phoenix Contact','3209510',15),bridge10:1,bridge3:1,bridge2:1,markers:15};
+ const r=T.select({enabled:true,confirmed:true,rows:[w,p]});
+ assert.equal(r.complete,true);
+ assert.deepEqual(r.groups[0].parts.filter(x=>x.product.hostMounted).map(x=>[x.product.ref,x.qty]),[['1527540000',2],['1527690000',1],['1609801044',14]]);
+ assert.deepEqual(r.groups[1].parts.filter(x=>x.product.hostMounted).map(x=>[x.product.ref,x.qty]),[['3030161',1],['3030174',1],['3030213',1],['1050004',2]]);
+ assert.equal(r.groups[0].width,T.select({enabled:true,confirmed:true,rows:[row('Weidmüller','1521850000',14)]}).groups[0].width);
+ const m={};for(const g of r.groups)for(const {product:q,qty} of g.parts){const v=m[q.ref]??={desc:q.model,n:0,layoutTerminalKind:q.terminalKind,hostMounted:q.hostMounted,layoutUsages:[]};v.n+=qty;v.layoutUsages.push(...Array(qty).fill(g.group));}
+ const opt={...C.defaults,mode:'manual',manualW:800,manualH:700,manualD:300,confirmed:true};
+ const out=C.choose([],dims,m,opt,false);assert.ok(out.selected);assert.equal(out.parts.length,2);
+ assert.ok(out.parts.every(b=>b.members.every(x=>!m[x.ref].hostMounted)));
+ const dup=C.choose([],dims,m,{...opt,rows:[{type:'extra',ref:'1527540000',qty:1,zone:'terminal',mount:'din',w:10,h:5,d:5}]},false);
+ assert.ok(dup.issues.some(x=>x.includes('no es duplica')));
+});
+test('unsupported, oversized or noninteger accessories stay pending, never silently substitute',()=>{
+ for(const r of [{...row('Weidmüller','1521850000',8),bridge10:1},{...row('Weidmüller','1521680000',12),bridge2:1,markers:1},{...row('Weidmüller','1547610000',12),bridge2:1},{...row('Weidmüller','1521850000',8),markers:17},{...row('Weidmüller','1521850000',8),bridge2:1.5}]){
+ const x=T.select({enabled:true,confirmed:true,rows:[r]});assert.equal(x.complete,false);assert.ok(x.groups[0].parts.every(a=>!a.product.hostMounted));}
+});
+test('interface relay count and simultaneous nominal coil loads, invalid and legacy configurations',()=>{
+ const r=T.selectRelays({relayEnabled:true,relayConfirmed:true,relayRows:[{name:'K1',ref:'2618000000',qty:8},{name:'K2',ref:'2900299',qty:2},{name:'K3',ref:'2618400000',qty:3}]});
+ assert.equal(r.complete,true);assert.equal(r.total,13);assert.equal(r.amps,.172);
+ assert.equal(T.selectRelays({}).active,false);
+ assert.equal(T.selectRelays({relayEnabled:true,relayRows:[{ref:'INVALID',qty:1}]}).amps,null);
+ assert.equal(T.selectRelays({relayEnabled:true,relayRows:[{ref:'2618000000',qty:1}]}).complete,false);
+});

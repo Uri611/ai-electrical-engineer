@@ -752,6 +752,79 @@
       "mount": "din",
       "source": "https://www.phoenixcontact.com/en-us/products/end-block-eal-ns-35-1201662",
       "basis": "Profunditat al carril DIN NS 35/7,5 segons fitxa; comprovar cablejat. Topall reforçat per UKH 50–240; validar carril i fixació."
+    },
+    "1122770000": {
+      "w": 6.4,
+      "h": 89.6,
+      "d": 87.8,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/trs-24vdc-1co/p/1122770000",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "2618000000": {
+      "w": 6.4,
+      "h": 89.4,
+      "d": 87.8,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/trp-24vdc-1co/p/2618000000",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "2618100000": {
+      "w": 12.8,
+      "h": 89.4,
+      "d": 87.8,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/trp-24vdc-1co-16a/p/2618100000",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "2618400000": {
+      "w": 12.8,
+      "h": 89.4,
+      "d": 87.8,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://eshop.weidmueller.com/en/trp-24vdc-2co/p/2618400000",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "2966171": {
+      "w": 6.2,
+      "h": 80,
+      "d": 94,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rsc-24dc21-2966171",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "2900299": {
+      "w": 6.2,
+      "h": 80,
+      "d": 94,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rpt-24dc21-2900299",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "3RQ4018-2AB00": {
+      "w": 6.2,
+      "h": 93,
+      "d": 84.5,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://docs.rs-online.com/2166/A700000014080672.pdf",
+      "basis": "Conjunt complet de relé d’interfície; verificar marges i desclassificació."
+    },
+    "RSL1PRBU": {
+      "w": 6.2,
+      "h": 78.6,
+      "d": 101,
+      "zone": "control",
+      "mount": "din",
+      "source": "https://shop.se.com/pro/ae/en/product/rsl1prbu-slim-interface-pre-assembled-plug-in-relay-with-socket-harmony-electromechanical-relays-6a-1co-with-led-spring-terminal-24v-ac-dc/",
+      "basis": "Conjunt complet de relé d’interfície; 0,5 mm de separació per a la dada tèrmica de 6 A. Verificar càrrega i desclassificació.",
+      "side": 0.5
     }
   }
 }

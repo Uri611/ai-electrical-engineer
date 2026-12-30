@@ -320,7 +320,11 @@
     {
       "path": "terminals.json",
       "count": 62
+    },
+    {
+      "path": "panel-accessories.json",
+      "count": 22
     }
   ],
-  "total": 3123
+  "total": 3145
 }

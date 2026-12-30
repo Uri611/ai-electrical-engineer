@@ -40,9 +40,9 @@ test('new cabinet settings save and reopen the same project without affecting ot
 test('catalog loads the expanded physical dimensions and does not change saved projects',async()=>{
  const app=createApp([legacy]);
  const [c,e]=await app.run('loadCabData()');
- assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3063);
+ assert.equal(c.length,28);assert.equal(Object.values(e).filter(x=>[x.w,x.h,x.d].every(n=>Number.isFinite(n)&&n>0)).length,3071);
  await app.run('loadCatalog()');
- assert.match(app.nodes.get('catalogCount').textContent,/3091 amb cotes/);
+ assert.match(app.nodes.get('catalogCount').textContent,/3099 amb cotes/);
  app.nodes.get('catalogSearch').value='5SL6114-7';app.run('catalogReset()');
  assert.match(app.nodes.get('catalogVerified').innerHTML,/18 × 90 × 70 mm/);
  assert.equal(app.storage.get('aee_projects'),JSON.stringify([legacy]));assert.deepEqual(app.writes,[]);
@@ -505,4 +505,17 @@ test('cut plan uses separate plate labels, refuses impossible layout and escapes
  app.run('openSaved(0)');await app.run('calculate()');const plan=JSON.parse(app.run('JSON.stringify(cabCutPlan)'));assert.equal(plan.panels,2);assert.deepEqual(plan.plateSizes.map(p=>p.widthMm),[650,700]);
  assert.match(app.nodes.get('cabinetResults').innerHTML,/Placa 2 · dreta/);app.run('exportCutCSV()');assert.match(await app.downloads[0].blob.text(),/"'=1\+1"/);
  app.nodes.get('cabManualD').value='10';await app.run('calculate()');assert.equal(app.run('cabCutPlan'),null);app.run('exportCutCSV()');assert.equal(app.downloads.length,1);
+});
+test('new cabinet accessories appear in BOM and export, relays on the plate and hosted accessories not on DIN rail, legacy saved project stays untouched',async()=>{
+ const p={...qaProjects[0],terminalConfig:{enabled:true,confirmed:true,rows:[{name:'24V',brand:'Weidmüller',ref:'1521850000',mode:'bodies',qty:12,spare:0,bridge10:1,bridge2:1,markers:12}],relayEnabled:true,relayConfirmed:true,relayRows:[{name:'K',ref:'2618000000',qty:8},{name:'K2',ref:'2900299',qty:2}]},cabinetConfig:{...qaProjects[0].cabinetConfig,mode:'manual',manualW:1200,manualH:1400,manualD:400}};
+ const app=createApp([p,legacy]);app.run('openSaved(0)');await app.run('calculate()');
+ const rows=JSON.parse(app.run('JSON.stringify(bomRows())'));
+ for(const [ref,qty,host] of [['2618000000',8,false],['2900299',2,false],['1527690000',1,true],['1527540000',1,true],['1609801044',12,true]]){const b=rows.find(x=>x.ref===ref);assert.ok(b,ref);assert.equal(b.qty,qty);assert.equal(b.hostMounted,host);}
+ assert.match(app.nodes.get('terminalResults').innerHTML,/110 mA/);
+ assert.match(app.nodes.get('cabinetResults').innerHTML,/2618000000/);assert.doesNotMatch(app.nodes.get('cabinetResults').innerHTML,/1527690000/);
+ app.run('exportCSV()');assert.match(await app.downloads[0].blob.text(),/1527690000.*Muntat sobre born/);
+ assert.deepEqual(app.writes,[]);assert.equal(app.storage.get('aee_projects'),JSON.stringify([p,legacy]));
+ app.run('save()');const saved=JSON.parse(app.storage.get('aee_projects'));assert.deepEqual(saved[1],legacy);
+ const restored=createApp(saved);restored.run('openSaved(0)');assert.equal(restored.nodes.get('trbridge100').value,'1');assert.equal(restored.nodes.get('irqty0').value,'8');
+ restored.run('openSaved(1)');assert.equal(restored.nodes.get('relayEnabled').value,'no');
 });

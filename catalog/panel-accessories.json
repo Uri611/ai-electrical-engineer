@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "scope": "Mòduls de relé d’interfície estàndard 24 V, ponts i marcadors muntats sobre borns concrets; no és selecció de seguretat.",
+  "products": [
+    {
+      "ref": "1122770000",
+      "manufacturer": "Weidmüller",
+      "model": "TRS 24VDC 1CO",
+      "family": "TERMSERIES",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/trs-24vdc-1co/p/1122770000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/trs-24vdc-1co/p/1122770000",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 11.5,
+      "widthMm": 6.4,
+      "heightMm": 89.6,
+      "depthMm": 87.8,
+      "connectionTechnology": "Cargol",
+      "assembly": "Relé i sòcol inclosos"
+    },
+    {
+      "ref": "2618000000",
+      "manufacturer": "Weidmüller",
+      "model": "TRP 24VDC 1CO",
+      "family": "TERMSERIES",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/trp-24vdc-1co/p/2618000000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/trp-24vdc-1co/p/2618000000",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 11.5,
+      "widthMm": 6.4,
+      "heightMm": 89.4,
+      "depthMm": 87.8,
+      "connectionTechnology": "Push-in",
+      "assembly": "Relé i sòcol inclosos"
+    },
+    {
+      "ref": "2618100000",
+      "manufacturer": "Weidmüller",
+      "model": "TRP 24VDC 1CO 16A",
+      "family": "TERMSERIES",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/trp-24vdc-1co-16a/p/2618100000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/trp-24vdc-1co-16a/p/2618100000",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 16,
+      "coilNominalmA": 21,
+      "widthMm": 12.8,
+      "heightMm": 89.4,
+      "depthMm": 87.8,
+      "connectionTechnology": "Push-in",
+      "assembly": "Relé i sòcol inclosos"
+    },
+    {
+      "ref": "2618400000",
+      "manufacturer": "Weidmüller",
+      "model": "TRP 24VDC 2CO",
+      "family": "TERMSERIES",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/trp-24vdc-2co/p/2618400000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/trp-24vdc-2co/p/2618400000",
+      "co": 2,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 8,
+      "coilNominalmA": 20.5,
+      "widthMm": 12.8,
+      "heightMm": 89.4,
+      "depthMm": 87.8,
+      "connectionTechnology": "Push-in",
+      "assembly": "Relé i sòcol inclosos"
+    },
+    {
+      "ref": "2966171",
+      "manufacturer": "Phoenix Contact",
+      "model": "PLC-RSC-24DC/21",
+      "family": "PLC-INTERFACE",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rsc-24dc21-2966171",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rsc-24dc21-2966171",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 9,
+      "widthMm": 6.2,
+      "heightMm": 80,
+      "depthMm": 94,
+      "connectionTechnology": "Cargol",
+      "assembly": "Relé i sòcol inclosos",
+      "dc13A24V": 2
+    },
+    {
+      "ref": "2900299",
+      "manufacturer": "Phoenix Contact",
+      "model": "PLC-RPT-24DC/21",
+      "family": "PLC-INTERFACE",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rpt-24dc21-2900299",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/relay-module-plc-rpt-24dc21-2900299",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 9,
+      "widthMm": 6.2,
+      "heightMm": 80,
+      "depthMm": 94,
+      "connectionTechnology": "Push-in",
+      "assembly": "Relé i sòcol inclosos",
+      "dc13A24V": 2
+    },
+    {
+      "ref": "3RQ4018-2AB00",
+      "manufacturer": "Siemens",
+      "model": "3RQ4 24V AC/DC 1CO",
+      "family": "SIRIUS 3RQ4",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://docs.rs-online.com/2166/A700000014080672.pdf",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://sieportal.siemens.com/en-ww/products-services/detail/3RQ4018-2AB00",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 12.5,
+      "widthMm": 6.2,
+      "heightMm": 93,
+      "depthMm": 84.5,
+      "connectionTechnology": "Push-in",
+      "assembly": "Relé integrat no extraïble",
+      "dc13A24V": 1
+    },
+    {
+      "ref": "RSL1PRBU",
+      "manufacturer": "Schneider Electric",
+      "model": "Harmony RSL 24V AC/DC 1CO",
+      "family": "Harmony RSL",
+      "category": "rele",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://shop.se.com/pro/ae/en/product/rsl1prbu-slim-interface-pre-assembled-plug-in-relay-with-socket-harmony-electromechanical-relays-6a-1co-with-led-spring-terminal-24v-ac-dc/",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.se.com/es/es/product/RSL1PRBU/",
+      "co": 1,
+      "coilVoltageVDC": 24,
+      "thermalMaxA": 6,
+      "coilNominalmA": 7.1,
+      "widthMm": 6.2,
+      "heightMm": 78.6,
+      "depthMm": 101,
+      "connectionTechnology": "Molla",
+      "assembly": "Relé i sòcol inclosos"
+    },
+    {
+      "ref": "1527540000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 2.5N/2",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-2-5n2/p/1527540000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-2-5n2/p/1527540000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "1521850000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-2-5/p/1521850000/relations/accessories?page=0",
+      "poles": 2,
+      "pitchMm": 5.1,
+      "ratedA": 24
+    },
+    {
+      "ref": "1527570000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 2.5N/3",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-2-5n3/p/1527570000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-2-5n3/p/1527570000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "1521850000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-2-5/p/1521850000/relations/accessories?page=1",
+      "poles": 3,
+      "pitchMm": 5.1,
+      "ratedA": 24
+    },
+    {
+      "ref": "1527690000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 2.5N/10",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-2-5n10/p/1527690000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-2-5n10/p/1527690000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "1521850000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-2-5/p/1521850000/relations/accessories?page=3",
+      "poles": 10,
+      "pitchMm": 5.1,
+      "ratedA": 24
+    },
+    {
+      "ref": "1527930000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 4N/2",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-4n2/p/1527930000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-4n2/p/1527930000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "2051180000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-4/p/2051180000/relations/accessories?page=0",
+      "poles": 2,
+      "pitchMm": 6.1,
+      "ratedA": 32
+    },
+    {
+      "ref": "1527940000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 4N/3",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-4n3/p/1527940000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-4n3/p/1527940000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "2051180000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-4/p/2051180000/relations/accessories?page=0",
+      "poles": 3,
+      "pitchMm": 6.1,
+      "ratedA": 32
+    },
+    {
+      "ref": "1528090000",
+      "manufacturer": "Weidmüller",
+      "model": "ZQV 4N/10",
+      "family": "Klippon Connect",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/zqv-4n10/p/1528090000",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/zqv-4n10/p/1528090000",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "2051180000"
+      ],
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-4/p/2051180000/relations/accessories?page=0",
+      "poles": 10,
+      "pitchMm": 6.1,
+      "ratedA": 32
+    },
+    {
+      "ref": "3030161",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 2-5",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-2-5-3030161",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-2-5-3030161",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3209510",
+        "3209523"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-25-3209510",
+      "poles": 2,
+      "pitchMm": 5.2,
+      "ratedA": 24
+    },
+    {
+      "ref": "3030174",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 3-5",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-3-5-3030174",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-3-5-3030174",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3209510",
+        "3209523"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-25-3209510",
+      "poles": 3,
+      "pitchMm": 5.2,
+      "ratedA": 24
+    },
+    {
+      "ref": "3030213",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 10-5",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-10-5-3030213",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-10-5-3030213",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3209510",
+        "3209523"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-25-3209510",
+      "poles": 10,
+      "pitchMm": 5.2,
+      "ratedA": 24
+    },
+    {
+      "ref": "3030336",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 2-6",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-2-6-3030336",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-2-6-3030336",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3211757"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-4-3211757",
+      "poles": 2,
+      "pitchMm": 6.2,
+      "ratedA": 32
+    },
+    {
+      "ref": "3030242",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 3-6",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-3-6-3030242",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-3-6-3030242",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3211757"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-4-3211757",
+      "poles": 3,
+      "pitchMm": 6.2,
+      "ratedA": 32
+    },
+    {
+      "ref": "3030271",
+      "manufacturer": "Phoenix Contact",
+      "model": "FBS 10-6",
+      "family": "CLIPLINE PT",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-10-6-3030271",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/jumper-fbs-10-6-3030271",
+      "terminalKind": "bridge",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3211757"
+      ],
+      "compatibilitySource": "https://www.phoenixcontact.com/en-gb/products/feed-through-terminal-block-pt-4-3211757",
+      "poles": 10,
+      "pitchMm": 6.2,
+      "ratedA": 32
+    },
+    {
+      "ref": "1609801044",
+      "manufacturer": "Weidmüller",
+      "model": "DEK 5/5 MC NE WS",
+      "family": "Dekafix",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://eshop.weidmueller.com/en/dek-55-mc-ne-ws/p/1609801044",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://eshop.weidmueller.com/en/dek-55-mc-ne-ws/p/1609801044",
+      "terminalKind": "marker",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "1521850000"
+      ],
+      "labelsPerUnit": 1,
+      "unitLabel": "marcadors individuals (envàs 1000)",
+      "compatibilitySource": "https://eshop.weidmueller.com/en/a2c-2-5/p/1521850000/relations/accessories?page=5"
+    },
+    {
+      "ref": "1050004",
+      "manufacturer": "Phoenix Contact",
+      "model": "ZB 5 :UNBEDRUCKT",
+      "family": "Zack",
+      "category": "accessori-born",
+      "priceEUR": null,
+      "verification": "manufacturer_catalog_or_manual",
+      "source": {
+        "url": "https://www.phoenixcontact.com/en-gb/products/terminal-marking-zb-5-unbedruckt-1050004",
+        "checkedOn": "2026-12-30"
+      },
+      "productUrl": "https://www.phoenixcontact.com/en-gb/products/terminal-marking-zb-5-unbedruckt-1050004",
+      "terminalKind": "marker",
+      "hostMounted": true,
+      "compatibleRefs": [
+        "3209510",
+        "3209523"
+      ],
+      "labelsPerUnit": 10,
+      "unitLabel": "tires de 10 etiquetes",
+      "compatibilitySource": "https://www.phoenixcontact.com/assets/2018/interactive_ed/101_141803/epaper/CAT_3_2019_EN_LoRes.pdf#page=154"
+    }
+  ]
+}
